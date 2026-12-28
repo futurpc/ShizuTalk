@@ -31,4 +31,6 @@ interface ICaptureService {
     boolean allowSettings() = 13;
 
     boolean relaunch(String token) = 14;
+
+    void watchCalls() = 15;
 }

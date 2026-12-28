@@ -1,7 +1,7 @@
 package app.shizutalk.shell
 
 class SilentCall(
-    private val quietAfterMs: Long = 1_500,
+    private val quietAfterMs: Long = PHONE_CALL_QUIET_MS,
     private val backAfterMs: Long = 100,
     private val trustAfterMs: Long = 3_000,
     private val checkEveryMs: Long = 500,
@@ -43,6 +43,8 @@ class SilentCall(
 
     companion object {
         const val SILENCE = 2
+        const val APP_CALL_QUIET_MS = 600L
+        const val PHONE_CALL_QUIET_MS = 1_500L
     }
 }
 

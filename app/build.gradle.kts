@@ -24,8 +24,8 @@ android {
 
         minSdk = 34
         targetSdk = 37
-        versionCode = 32
-        versionName = "2.16"
+        versionCode = 33
+        versionName = "2.17"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += "arm64-v8a" }
         externalNativeBuild {
@@ -172,6 +172,9 @@ dependencies {
     implementation(libs.shizuku.api)
     implementation(libs.shizuku.provider)
     implementation(libs.boringssl)
+    implementation(libs.glance.appwidget)
+    implementation(libs.glance.material3)
+    implementation(libs.work.runtime)
     implementation(libs.genai.prompt)
     implementation(libs.media3.exoplayer)
     implementation(libs.media3.session)

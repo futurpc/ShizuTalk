@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Ligações recentes</string>
+    <string name="widget_description">Suas últimas ligações. Reproduza uma ou abra a transcrição dela.</string>
+    <string name="widget_locked">O ShizuTalk está bloqueado. Abra-o para ver suas ligações.</string>
+</resources>

@@ -27,9 +27,10 @@ Android does not let regular apps hear calls, and built-in recorders announce th
 - **Both sides, on their own channels**, so the transcript knows who said what.
 - **Offline transcripts** in 75 languages, from English, Spanish and Hebrew to Hindi, Chinese and Japanese.
 - **Summaries on the phone:** one sentence with the key details, plus a few words in the call list.
-- **You choose which calls:** contacts, other numbers and hidden numbers, incoming and outgoing, with always and never exceptions, and which apps' calls (WhatsApp, Meet and others) are recorded, separately for a work profile.
+- **You choose which calls:** contacts, other numbers and hidden numbers, incoming and outgoing, with always and never exceptions, and which apps' calls (WhatsApp, Telegram, Signal, Meet and others) are recorded, separately for a work profile.
 - **Any other call** can be recorded from the notification or from an optional floating button, both on the lock screen too. The button is allowed in one tap.
-- **Easy to find:** contact photos, the app's name on WhatsApp, Meet and other app calls, with who called when the app shows it, Incoming, Outgoing and Pinned filters, categories with your own icons and colors, in your own order, that can fill themselves by rules (contacts, words said in the call, phone or app, direction, length), and search across every transcript and every setting. Swipe a call to pin, delete, back up or share it, or long press and drag to select several.
+- **Easy to find:** contact photos, the app's name on WhatsApp, Telegram and other app calls, with who called when the app shows it, Incoming, Outgoing and Pinned filters, categories with your own icons and colors, in your own order, that can fill themselves by rules (contacts, words said in the call, phone or app, direction, length), and search across every transcript and every setting. Swipe a call to pin, delete, back up or share it, or long press and drag to select several.
+- **Home screen widget:** your recent calls. Tap one to open its transcript, or press play. With the app lock on, it shows no names or numbers.
 - **AI search (optional):** find a call by what it was about, even when you don't remember the words. Write it as you would say it, in English or Hebrew, with who, when or how long: "long call with Mom last month about the car". It runs on the phone after a 417 MB download.
 - **Your files:** Opus, AAC or MP3; share a whole call in an instant, several calls at once, or just a part, save its summary and transcript as a text file, or import audio from the phone.
 - **Optional Google Drive backup:** recordings, transcripts and summaries go to your own Drive, with a text file of each transcript you can read on a computer. Back up the calls you pick at any time, free up space on the phone and still play and transcribe them, and bring them back on a new phone. ShizuTalk sees only the files it puts there.
@@ -148,7 +149,7 @@ In some places everyone on a call must agree to be recorded. Follow the law wher
 
 ## Status
 
-Version 2.16 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Two parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, and Wi-Fi calls on Samsung phones. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
+Version 2.17 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Three parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, Wi-Fi calls on Samsung phones, and calls in apps that do not report them to Android, such as Telegram. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
 
 ## Building
 
@@ -175,7 +176,7 @@ Release builds are signed only when a `signing.properties` file with `storeFile`
 - [BGE-M3](https://huggingface.co/BAAI/bge-m3) (MIT) for AI search, also with llama.cpp
 - [LAME](https://lame.sourceforge.io/) (LGPL) for MP3
 - [AndroidX Media3](https://github.com/androidx/media) (Apache-2.0) for playback
-- Jetpack Compose with Material 3 Expressive
+- Jetpack Compose with Material 3 Expressive, and Jetpack Glance for the widget
 
 ## License
 

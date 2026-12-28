@@ -18,6 +18,7 @@ open class CaptureService : ICaptureService.Stub {
     private val context: Context?
     private var capture: CallCapture? = null
     private var retired = false
+    private var calls: CallModeWatch? = null
 
     @Suppress("unused")
     constructor() {
@@ -114,6 +115,12 @@ open class CaptureService : ICaptureService.Stub {
     override fun allowSettings(): Boolean = ShellCommands.run(OwnRights.secureSettings(callingUser())) != null
 
     override fun relaunch(token: String?): Boolean = false
+
+    @Synchronized
+    override fun watchCalls() {
+        if (calls != null) return
+        calls = CallCapture.shellContext(context)?.let { CallModeWatch(it, callingUser()) }
+    }
 
     private fun callingUser(): Int = Binder.getCallingUid() / OwnRights.PER_USER_RANGE
 }

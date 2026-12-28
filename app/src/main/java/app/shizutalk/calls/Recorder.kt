@@ -46,8 +46,9 @@ object Recorder {
     fun newId(now: Long = System.currentTimeMillis()): String =
         SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date(now))
 
-    suspend fun start(context: Context, direction: Direction, number: String?, discardable: Boolean = false): String? = lock.withLock {
+    suspend fun start(context: Context, direction: Direction, number: String?, discardable: Boolean = false, appCall: Boolean = false): String? = lock.withLock {
         val settings = Settings.get(context)
+        if (appCall && !settings.appCall) return null
         CallStore.init(context)
         settings.activeCallId?.let { active ->
             val running = runCatching { Access.capture(context).isRecording }.getOrDefault(false)
@@ -72,6 +73,7 @@ object Recorder {
             putString(CaptureOptions.FORMAT, AudioQuality.captureFormat(format))
             putInt(CaptureOptions.QUALITY, AudioQuality.captureQuality(format, settings.recordQuality))
             putBoolean(CaptureOptions.MONO, settings.recordMono)
+            putBoolean(CaptureOptions.APP_CALL, settings.appCall)
             if (BuildConfig.DEBUG) {
                 val test = runCatching { File(context.filesDir, "debug/silent-line").readText().trim().split(' ').map { it.toInt() } }.getOrDefault(emptyList())
                 putInt(CaptureOptions.TEST_LINE_SILENT_MS, test.getOrElse(0) { 0 })
@@ -201,6 +203,7 @@ object Recorder {
             appPackage = outcome.appPackage,
         )
         CallStore.save(saved)
+        AppCalls.watch(context)
         return saved
     }
 }

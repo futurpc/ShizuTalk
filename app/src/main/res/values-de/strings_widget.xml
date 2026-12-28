@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Letzte Anrufe</string>
+    <string name="widget_description">Deine letzten Anrufe. Gib einen wieder oder öffne sein Transkript.</string>
+    <string name="widget_locked">ShizuTalk ist gesperrt. Öffne die App, um deine Anrufe zu sehen.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">المكالمات الأخيرة</string>
+    <string name="widget_description">أحدث مكالماتك. يمكنك تشغيل مكالمة أو فتح نصها.</string>
+    <string name="widget_locked">ShizuTalk مقفل. يمكنك فتحه لعرض مكالماتك.</string>
+</resources>

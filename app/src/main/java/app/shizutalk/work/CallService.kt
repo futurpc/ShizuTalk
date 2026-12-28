@@ -71,6 +71,7 @@ class CallService : Service() {
         private const val ACTION_HEADLINES = "headlines"
         private const val EXTRA_IDS = "ids"
         private const val EXTRA_DISCARDABLE = "discardable"
+        private const val EXTRA_APP_CALL = "appCall"
         private const val EXTRA_WAIT = "wait"
         private const val EXTRA_LOOKUP = "lookup"
         private const val EXTRA_TOKEN = "token"
@@ -95,8 +96,8 @@ class CallService : Service() {
             Intent(context, CallService::class.java).setAction(ACTION_START).putExtra(EXTRA_DIRECTION, direction.name).putExtra(EXTRA_NUMBER, number)
                 .putExtra(EXTRA_DISCARDABLE, discardable)
 
-        fun startRecording(context: Context, direction: Direction, number: String?, discardable: Boolean = false) =
-            context.startForegroundService(startIntent(context, direction, number, discardable))
+        fun startRecording(context: Context, direction: Direction, number: String?, discardable: Boolean = false, appCall: Boolean = false) =
+            context.startForegroundService(startIntent(context, direction, number, discardable).putExtra(EXTRA_APP_CALL, appCall))
 
         fun stopRecording(context: Context) = send(context, Intent(ACTION_STOP))
 
@@ -238,9 +239,10 @@ class CallService : Service() {
                 val direction = runCatching { Direction.valueOf(intent.getStringExtra(EXTRA_DIRECTION)!!) }.getOrDefault(Direction.UNKNOWN)
                 val number = intent.getStringExtra(EXTRA_NUMBER)
                 val discardable = intent.getBooleanExtra(EXTRA_DISCARDABLE, false)
+                val appCall = intent.getBooleanExtra(EXTRA_APP_CALL, false)
                 scope.launch {
                     val error = try {
-                        Recorder.start(this@CallService, direction, number, discardable)
+                        Recorder.start(this@CallService, direction, number, discardable, appCall)
                     } finally {
                         load.startEnds()
                     }

@@ -22,7 +22,7 @@ https://github.com/dkaraush/tinyasr
 Copyright (c) the tinyasr authors
 GNU General Public License, version 3 or later
 
-Android Jetpack, Jetpack Compose and Material Components
+Android Jetpack, Jetpack Compose, Jetpack Glance, WorkManager and Material Components
 Copyright (c) The Android Open Source Project
 Apache License 2.0
 

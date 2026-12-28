@@ -108,6 +108,20 @@ public class EchoSplitTest {
     }
 
     @Test
+    public void myVoiceComingBackEarlyInTheirsDoesNotMuteMe() {
+        int n = 1200;
+        float[] mine = talk(n, 0, 600, 0.1f, 11);
+        float[] theirVoice = talk(n, 650, 1200, 0.02f, 12);
+        float[] them = sum(echo(mine, 6, 0.004f), theirVoice);
+        Crosstalk.Echo e = Crosstalk.echo(mine, n, them, n);
+        assertNotNull(e);
+        assertFalse(e.intoMine);
+        boolean[][] s = Crosstalk.split(mine, n, them, n);
+        assertEquals(0, marked(s[0], mine, 0, n, 1e-4f));
+        assertTrue(marked(s[1], theirVoice, 650, 1200, 1e-4f) < loud(theirVoice, 650, 1200, 1e-4f) * 0.05);
+    }
+
+    @Test
     public void findsMyVoiceComingBackLateInTheirs() {
         int n = 1200;
         float[] mine = talk(n, 0, 600, 0.1f, 7);

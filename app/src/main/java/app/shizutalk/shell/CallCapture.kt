@@ -177,7 +177,7 @@ class CallCapture(
         var reopens = 0
         val silence = ShortArray(FRAME * channels)
         val internet = InternetCall(ctx) { running }
-        val route = SilentCall()
+        val route = SilentCall(if (options.getBoolean(CaptureOptions.APP_CALL)) SilentCall.APP_CALL_QUIET_MS else SilentCall.PHONE_CALL_QUIET_MS)
         var wifiAt = -1L
         var lineClosed = false
         var probeMs = Long.MAX_VALUE

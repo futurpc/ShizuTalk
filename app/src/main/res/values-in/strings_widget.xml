@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Panggilan terbaru</string>
+    <string name="widget_description">Panggilan terakhir Anda. Putar salah satu atau buka transkripnya.</string>
+    <string name="widget_locked">ShizuTalk terkunci. Buka untuk melihat panggilan Anda.</string>
+</resources>

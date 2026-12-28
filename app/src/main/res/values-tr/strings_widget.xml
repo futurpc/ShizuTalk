@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Son aramalar</string>
+    <string name="widget_description">En son aramalarınız. Birini oynatın veya transkriptini açın.</string>
+    <string name="widget_locked">ShizuTalk kilitli. Aramalarınızı görmek için uygulamayı açın.</string>
+</resources>

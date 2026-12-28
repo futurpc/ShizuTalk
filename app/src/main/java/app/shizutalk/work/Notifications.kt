@@ -21,6 +21,7 @@ import app.shizutalk.wireless.WirelessNotices
 import app.shizutalk.MainActivity
 import app.shizutalk.security.AppLock
 import app.shizutalk.R
+import app.shizutalk.ui.PlayRequest
 import app.shizutalk.calls.CallLogLookup
 import app.shizutalk.data.Direction
 import app.shizutalk.calls.CallDecision
@@ -63,12 +64,17 @@ object Notifications {
         }
     }
 
-    fun openApp(context: Context, callId: String? = null): PendingIntent {
+    fun openIntent(context: Context, callId: String? = null, play: Boolean = false): Intent {
         val intent = Intent(context, MainActivity::class.java)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
         if (callId != null) intent.putExtra(MainActivity.EXTRA_CALL_ID, callId)
+        if (play) intent.putExtra(MainActivity.EXTRA_PLAY, PlayRequest.key(context))
+        return intent
+    }
+
+    fun openApp(context: Context, callId: String? = null): PendingIntent {
         return PendingIntent.getActivity(
-            context, callId?.hashCode() ?: 0, intent,
+            context, callId?.hashCode() ?: 0, openIntent(context, callId),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
     }

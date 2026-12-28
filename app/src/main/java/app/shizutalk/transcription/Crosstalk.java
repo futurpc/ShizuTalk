@@ -21,6 +21,7 @@ final class Crosstalk {
     static final double MIN_CORRELATION = 0.15;
     static final double MIN_PEAK = 0.12;
     static final int EARLIEST_ECHO = -12;
+    static final double BACKWARDS_GAIN = 10;
     static final int MIN_RETURN_LAG = 15;
     static final int TAIL_FRAMES = 20;
     static final double TAIL_DECAY = 0.7;
@@ -103,7 +104,9 @@ final class Crosstalk {
         boolean mineFound = found(intoMine, mineBest);
         boolean theirsFound = found(intoTheirs, theirsBest);
         if (mineFound && (!theirsFound || intoMine[mineBest] >= intoTheirs[theirsBest])) {
-            return new Echo(mineBest - MAX_ECHO_LAG, intoMine[mineBest], true);
+            int lag = mineBest - MAX_ECHO_LAG;
+            boolean backwards = lag < 0 && gain(mine, mineFrames, theirs, theirsFrames, lag) > BACKWARDS_GAIN;
+            return new Echo(backwards ? -lag : lag, intoMine[mineBest], !backwards);
         }
         if (theirsFound) return new Echo(theirsBest - MAX_ECHO_LAG, intoTheirs[theirsBest], false);
         return null;
@@ -133,9 +136,20 @@ final class Crosstalk {
 
     static double[] echoLevel(float[] own, int ownFrames, float[] other, int otherFrames, int lag) {
         double[] predicted = predicted(other, otherFrames, ownFrames, lag);
+        double gain = gain(own, ownFrames, predicted);
+        if (gain < 0) return null;
+        for (int f = 0; f < ownFrames; f++) predicted[f] *= gain;
+        return predicted;
+    }
+
+    private static double gain(float[] own, int ownFrames, float[] other, int otherFrames, int lag) {
+        return gain(own, ownFrames, predicted(other, otherFrames, ownFrames, lag));
+    }
+
+    private static double gain(float[] own, int ownFrames, double[] predicted) {
         int active = 0;
         for (double v : predicted) if (v > 0) active++;
-        if (active < 20) return null;
+        if (active < 20) return -1;
         double[] on = new double[active];
         int k = 0;
         for (double v : predicted) if (v > 0) on[k++] = v;
@@ -145,10 +159,8 @@ final class Crosstalk {
         for (int f = 0; f < ownFrames; f++) {
             if (predicted[f] > 0 && predicted[f] >= half && own[f] >= FLOOR) ratios[r++] = own[f] / predicted[f];
         }
-        if (r < 20) return null;
-        double gain = percentile(ratios, r, GAIN_PERCENTILE);
-        for (int f = 0; f < ownFrames; f++) predicted[f] *= gain;
-        return predicted;
+        if (r < 20) return -1;
+        return percentile(ratios, r, GAIN_PERCENTILE);
     }
 
     static double[] predicted(float[] other, int otherFrames, int frames, int lag) {

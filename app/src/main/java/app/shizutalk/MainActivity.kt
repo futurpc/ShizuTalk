@@ -44,6 +44,7 @@ import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.Stop
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import app.shizutalk.calls.AppCalls
 import app.shizutalk.data.CallRecord
 import app.shizutalk.data.Direction
 import app.shizutalk.ui.AppLanguage
@@ -55,6 +56,8 @@ import app.shizutalk.ui.floatingNavPadding
 import app.shizutalk.ui.SearchSession
 import app.shizutalk.ui.SearchScreen
 import app.shizutalk.ui.CallJump
+import app.shizutalk.ui.PlayRequest
+import app.shizutalk.widget.WidgetPreview
 import app.shizutalk.ui.onboarding.OnboardingScreen
 import app.shizutalk.work.Notifications
 import androidx.compose.runtime.rememberCoroutineScope
@@ -93,6 +96,7 @@ import app.shizutalk.access.Access
 class MainActivity : ComponentActivity() {
     companion object {
         const val EXTRA_CALL_ID = "callId"
+        const val EXTRA_PLAY = "play"
         const val EXTRA_SETUP = "setup"
         const val EXTRA_PAGE = "settingsPage"
         const val PAGE_STORAGE = "storage"
@@ -109,18 +113,26 @@ class MainActivity : ComponentActivity() {
         if (themeMode.forcesLight) setTheme(R.style.Theme_ShizuTalk_ChosenLight)
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        if (savedInstanceState == null) openCall.value = intent.getStringExtra(EXTRA_CALL_ID)
+        if (savedInstanceState == null) openCallFrom(intent)
         openSetup.value = savedInstanceState == null && intent.getBooleanExtra(EXTRA_SETUP, false)
         if (savedInstanceState == null && intent.getBooleanExtra(UpdateNotice.EXTRA_UPDATE, false)) UpdateNotice.requested.value = true
         if (savedInstanceState == null) openPage.value = intent.getStringExtra(EXTRA_PAGE)
         CallRecord.unknownTitle = getString(R.string.unknown_number)
         CallRecord.appCallTitle = getString(R.string.app_call_title)
+        WidgetPreview.publish(this)
         val uiRtl = AppLanguage.isRtl(this)
         setContent {
             CompositionLocalProvider(LocalLayoutDirection provides if (uiRtl) LayoutDirection.Rtl else LayoutDirection.Ltr) {
                 ShizuTalkTheme { LockGate { AppRoot(openCall, openSetup, openPage) } }
             }
         }
+    }
+
+    private fun openCallFrom(intent: Intent) {
+        val id = intent.getStringExtra(EXTRA_CALL_ID) ?: return
+        val reopened = intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0
+        PlayRequest.callId.value = id.takeIf { !reopened && PlayRequest.allowed(this, intent.getStringExtra(EXTRA_PLAY)) }
+        openCall.value = id
     }
 
     override fun onConfigurationChanged(newConfig: Configuration) {
@@ -161,7 +173,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
-        intent.getStringExtra(EXTRA_CALL_ID)?.let { openCall.value = it }
+        openCallFrom(intent)
         if (intent.getBooleanExtra(EXTRA_SETUP, false)) openSetup.value = true
         if (intent.getBooleanExtra(UpdateNotice.EXTRA_UPDATE, false)) UpdateNotice.requested.value = true
         intent.getStringExtra(EXTRA_PAGE)?.let { openPage.value = it }
@@ -418,10 +430,12 @@ private fun reconcile(context: android.content.Context) {
         settings.callDirection = null
         Notifications.cancelOffer(context)
     }
-    if (settings.activeCallId != null && idle) {
+    val appCall = AppCalls.going(context)
+    if (settings.activeCallId != null && idle && !appCall) {
         CallService.stopRecording(context)
         return
     }
+    AppCalls.watch(context)
     AiSearch.wake()
     CallService.resumeWaiting(context)
     queueNanoWork(context)

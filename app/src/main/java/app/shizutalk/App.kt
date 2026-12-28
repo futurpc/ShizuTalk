@@ -10,6 +10,7 @@ import app.shizutalk.drive.DriveSync
 import app.shizutalk.search.AiSearch
 import app.shizutalk.transcription.Speech
 import app.shizutalk.update.UpdateNotice
+import app.shizutalk.widget.WidgetRefresh
 import app.shizutalk.work.Notifications
 import app.shizutalk.work.ShizukuWatch
 import kotlin.concurrent.thread
@@ -28,6 +29,7 @@ class App : Application() {
         UpdateNotice.schedule(this)
         Access.install(this)
         ShizukuWatch.install(this)
+        WidgetRefresh.install(this)
         thread(name = "old-speech-models") { Speech.dropOldModels(this) }
     }
 
@@ -37,5 +39,6 @@ class App : Application() {
         CallRecord.appCallTitle = getString(R.string.app_call_title)
         Notifications.createChannels(this)
         UpdateNotice.createChannel(this)
+        WidgetRefresh.request()
     }
 }

@@ -30,7 +30,7 @@ class SettingsResetTest {
         s.storageFolder, s.storageFolderSince,
         s.lastUpdateCheck, s.skippedVersion, s.notifiedUpdate,
         s.onboardingDone, s.disclaimerAccepted, s.editTipSeen, s.pinTipSeen,
-        s.packId, s.usedPacks, s.packLostAt, s.summaryModel, s.useNano, s.aiSearchOfferDone,
+        s.packId, s.usedPacks, s.packLostAt, s.appCall, s.summaryModel, s.useNano, s.aiSearchOfferDone,
         s.lastPhoneState, s.ringingNumber, s.decisionPending, s.offhookNumber, s.callDirection, s.activeCallId,
         r.floatingButton, r.floatingRight, r.floatingY,
     )
@@ -90,6 +90,7 @@ class SettingsResetTest {
         settings.offhookNumber = "+15550101"
         settings.callDirection = Direction.INCOMING
         settings.activeCallId = "call-1"
+        settings.appCall = true
         rulesStore.values[RuleList.ALWAYS.name] = """[{"number":"+15550102","name":"Dana"}]"""
         rulesStore.values[RuleList.NEVER.name] = """[{"number":"+15550103"}]"""
         rules.floatingButton = true

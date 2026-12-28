@@ -175,13 +175,15 @@ object CallApps {
         return AppKey(app.packageName, work)
     }
 
+    private fun callServices(context: Context): List<String> = try {
+        context.packageManager.queryIntentServices(Intent(ConnectionService.SERVICE_INTERFACE), PackageManager.ResolveInfoFlags.of(0))
+            .mapNotNull { it.serviceInfo?.packageName }
+    } catch (e: RuntimeException) {
+        emptyList()
+    }
+
     fun choices(context: Context): Choices {
-        val services = try {
-            context.packageManager.queryIntentServices(Intent(ConnectionService.SERVICE_INTERFACE), PackageManager.ResolveInfoFlags.of(0))
-                .mapNotNull { it.serviceInfo?.packageName }
-        } catch (e: RuntimeException) {
-            emptyList()
-        }
+        val services = callServices(context)
         val ignored = ignored(context)
         fun list(services: List<String>, work: Boolean) =
             CallAppRules.choices(CallAppNames.knownPackages(), services, { installed(context, AppKey(it, work)) }, ignored) { name(context, it) }
@@ -190,6 +192,9 @@ object CallApps {
     }
 
     fun cachedChoices(): Choices? = lastChoices
+
+    fun makesCalls(context: Context, packageName: String): Boolean =
+        packageName in CallAppNames.knownPackages() || packageName in callServices(context)
 
     private fun installed(context: Context, app: AppKey): Boolean {
         val work = workProfile(context)

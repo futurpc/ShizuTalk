@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Недавние звонки</string>
+    <string name="widget_description">Ваши последние звонки. Воспроизведите звонок или откройте его расшифровку.</string>
+    <string name="widget_locked">ShizuTalk заблокирован. Откройте его, чтобы увидеть звонки.</string>
+</resources>

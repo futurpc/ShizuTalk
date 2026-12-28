@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">हाल की कॉल</string>
+    <string name="widget_description">आपकी सबसे नई कॉल। किसी कॉल को चलाएं या उसका ट्रांसक्रिप्ट खोलें।</string>
+    <string name="widget_locked">ShizuTalk लॉक है। अपनी कॉल देखने के लिए इसे खोलें।</string>
+</resources>

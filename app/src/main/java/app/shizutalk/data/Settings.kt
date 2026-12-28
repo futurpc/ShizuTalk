@@ -293,7 +293,11 @@ class Settings internal constructor(private val prefs: SharedPreferences) {
         get() = if (callDirection == Direction.INCOMING) ringingNumber else offhookNumber
 
     val inCall: Boolean
-        get() = lastPhoneState == "OFFHOOK"
+        get() = lastPhoneState == "OFFHOOK" || appCall
+
+    var appCall: Boolean
+        get() = prefs.getBoolean("appCall", false)
+        set(v) { prefs.edit().putBoolean("appCall", v).commit(); changed() }
 
     var activeCallId: String?
         get() = prefs.getString("activeCallId", null)

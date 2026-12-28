@@ -12,6 +12,7 @@ import app.shizutalk.data.Settings
 import app.shizutalk.access.Access
 import app.shizutalk.access.AccessStatus
 import app.shizutalk.access.AccessWay
+import app.shizutalk.calls.AppCalls
 import app.shizutalk.wireless.QuietStart
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -63,6 +64,7 @@ object ShizukuWatch {
 
     fun show(context: Context, status: AccessStatus) {
         val settings = Settings.get(context)
+        if (status == AccessStatus.READY) AppCalls.watch(context)
         if (status == AccessStatus.READY || !settings.notifyShizuku || !settings.disclaimerAccepted) {
             Notifications.cancelAccess(context)
         } else {

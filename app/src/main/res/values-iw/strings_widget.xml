@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">שיחות אחרונות</string>
+    <string name="widget_description">השיחות האחרונות שלך. אפשר להפעיל שיחה או לפתוח את התמליל שלה.</string>
+    <string name="widget_locked">ShizuTalk נעול. כדי לראות את השיחות, צריך לפתוח אותו.</string>
+</resources>

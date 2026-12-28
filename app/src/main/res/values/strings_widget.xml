@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Recent calls</string>
+    <string name="widget_description">Your latest calls. Play one or open its transcript.</string>
+    <string name="widget_locked">ShizuTalk is locked. Open it to see your calls.</string>
+</resources>

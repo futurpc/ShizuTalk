@@ -292,6 +292,7 @@ fun CallScreen(
     var nano by remember { mutableStateOf<Summarizer.Availability?>(null) }
     LaunchedEffect(Unit) { nano = Summarizer.availability() }
     val player = rememberPlayer(call)
+    PlayWhenAsked(call.id, player)
     var menu by remember { mutableStateOf(false) }
     var more by remember { mutableStateOf(false) }
     var renaming by remember { mutableStateOf(false) }

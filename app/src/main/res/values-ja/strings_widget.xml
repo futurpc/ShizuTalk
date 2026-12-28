@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">最近の通話</string>
+    <string name="widget_description">最新の通話を表示します。再生したり、文字起こしを開いたりできます。</string>
+    <string name="widget_locked">ShizuTalk はロックされています。通話を見るにはアプリを開いてください。</string>
+</resources>

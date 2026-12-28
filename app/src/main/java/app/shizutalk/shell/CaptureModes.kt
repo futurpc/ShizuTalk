@@ -18,6 +18,7 @@ object CaptureOptions {
     const val FORMAT = "format"
     const val QUALITY = "quality"
     const val MONO = "mono"
+    const val APP_CALL = "appCall"
     const val TEST_LINE_SILENT_MS = "testLineSilentMs"
     const val TEST_MIC_SILENT_STEPS = "testMicSilentSteps"
 }

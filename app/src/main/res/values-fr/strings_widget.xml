@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Appels récents</string>
+    <string name="widget_description">Vos derniers appels. Écoutez un appel ou ouvrez sa transcription.</string>
+    <string name="widget_locked">ShizuTalk est verrouillé. Ouvrez-le pour voir vos appels.</string>
+</resources>

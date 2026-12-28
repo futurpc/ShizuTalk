@@ -60,6 +60,13 @@ private val Dark = darkColorScheme(
     inverseSurface = Color(0xFFDEE3E5), inverseOnSurface = Color(0xFF2B3133), inversePrimary = Color(0xFF00687A),
 )
 
+object BrandColors {
+    val light = Light
+    val dark = Dark
+    val lightCalls get() = LightCalls
+    val darkCalls get() = DarkCalls
+}
+
 @Immutable
 class CallColors(val incoming: Color, val outgoing: Color)
 
