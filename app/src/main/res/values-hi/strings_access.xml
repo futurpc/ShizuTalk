@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">वाई-फ़ाई पर, जोड़ें पर टैप करें। वायरलेस डीबगिंग चालू करें, उसे खोलें और जोड़ने के कोड से डिवाइस जोड़ने के विकल्प पर टैप करें। फिर ShizuTalk की सूचना में कोड डालें।</string>
     <string name="built_in_pair">जोड़ें</string>
     <string name="built_in_start">शुरू करें</string>
-    <string name="built_in_start_text">जोड़ा जा चुका है, लेकिन चल नहीं रहा। वाई-फ़ाई से कनेक्ट करें और शुरू करें पर टैप करें। फ़ोन को हर बार रीस्टार्ट करने के बाद इसे फिर से शुरू करना होता है।</string>
+    <string name="built_in_start_text">जोड़ा जा चुका है, लेकिन चल नहीं रहा। वाई-फ़ाई से कनेक्ट करें और शुरू करें पर टैप करें।</string>
     <string name="built_in_ready_text">चल रहा है। यूएसबी डीबग करना चालू रहता है, क्योंकि इसके बिना वाई-फ़ाई डिसकनेक्ट होने पर Android रिकॉर्डिंग का ऐक्सेस रोक देता है।</string>
     <string name="built_in_auto">रीस्टार्ट के बाद शुरू करें</string>
     <string name="built_in_auto_hint">जिस वाई-फ़ाई पर आपने इसे पहले इस्तेमाल किया है, उस पर यह अपने-आप शुरू होता है। ShizuTalk कुछ पल के लिए वायरलेस डीबगिंग चालू करता है और Android को एक हफ़्ते बाद जोड़े गए डिवाइस भूलने से रोकता है। यह इस फ़ोन से जोड़े गए हर कंप्यूटर पर लागू होता है। इसे बंद करने पर यह बदलाव हट जाता है।</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">वायरलेस डीबगिंग से जोड़ना</string>
     <string name="nothing_opens_this">इस फ़ोन का कोई ऐप इसे नहीं खोल सकता।</string>
     <string name="built_in_state_running">चल रहा है</string>
-    <string name="built_in_state_stopped">नहीं चल रहा। फ़ोन को हर बार रीस्टार्ट करने के बाद इसे फिर से शुरू करना होता है।</string>
+    <string name="built_in_state_stopped">नहीं चल रहा।</string>
     <string name="built_in_state_not_paired">इस फ़ोन से अभी जोड़ा नहीं गया है</string>
     <string name="built_in_note_not_running">रिकॉर्डिंग का ऐक्सेस नहीं चल रहा है। वाई-फ़ाई से कनेक्ट करें और शुरू करें पर टैप करें, ताकि ShizuTalk आपकी कॉल रिकॉर्ड कर सके।</string>
     <string name="built_in_note_not_paired">ShizuTalk अभी इस फ़ोन की वायरलेस डीबगिंग से जुड़ा नहीं है। सेटअप पूरा करने के लिए ShizuTalk खोलें।</string>

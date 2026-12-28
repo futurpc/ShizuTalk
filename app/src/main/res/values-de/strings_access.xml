@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">Tippe im WLAN auf „Koppeln“. Schalte „Debugging über WLAN“ ein, öffne es und tippe auf „Gerät über einen Kopplungscode koppeln“. Gib dann den Code in der Benachrichtigung von ShizuTalk ein.</string>
     <string name="built_in_pair">Koppeln</string>
     <string name="built_in_start">Starten</string>
-    <string name="built_in_start_text">Gekoppelt, läuft aber nicht. Verbinde dich mit einem WLAN und tippe auf „Starten“. Nach jedem Neustart des Smartphones muss es wieder gestartet werden.</string>
+    <string name="built_in_start_text">Gekoppelt, läuft aber nicht. Verbinde dich mit einem WLAN und tippe auf „Starten“.</string>
     <string name="built_in_ready_text">Läuft. USB-Debugging bleibt eingeschaltet, denn ohne es beendet Android den Aufnahmezugriff, wenn die WLAN-Verbindung getrennt wird.</string>
     <string name="built_in_auto">Nach einem Neustart starten</string>
     <string name="built_in_auto_hint">Startet von selbst in WLANs, in denen du das schon genutzt hast. ShizuTalk schaltet das Debugging über WLAN kurz ein und verhindert, dass Android gekoppelte Geräte nach einer Woche vergisst. Das gilt für alle Computer, die mit diesem Smartphone gekoppelt sind. Beim Ausschalten wird es rückgängig gemacht.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">Kopplung für Debugging über WLAN</string>
     <string name="nothing_opens_this">Keine App auf diesem Smartphone kann das öffnen.</string>
     <string name="built_in_state_running">Läuft</string>
-    <string name="built_in_state_stopped">Läuft nicht. Nach jedem Neustart des Smartphones muss es wieder gestartet werden.</string>
+    <string name="built_in_state_stopped">Läuft nicht.</string>
     <string name="built_in_state_not_paired">Noch nicht mit diesem Smartphone gekoppelt</string>
     <string name="built_in_note_not_running">Der Aufnahmezugriff läuft nicht. Verbinde dich mit einem WLAN und tippe auf „Starten“, damit ShizuTalk deine Anrufe aufnehmen kann.</string>
     <string name="built_in_note_not_paired">ShizuTalk ist noch nicht mit dem Debugging über WLAN dieses Smartphones gekoppelt. Öffne ShizuTalk, um die Einrichtung abzuschließen.</string>

@@ -88,7 +88,6 @@
     <string name="offer_manual">कॉल सिर्फ़ तब रिकॉर्ड होती हैं, जब आप चुनते हैं। इस कॉल को रिकॉर्ड करने के लिए \"रिकॉर्ड करें\" पर टैप करें।</string>
     <string name="action_record">रिकॉर्ड करें</string>
     <string name="pack_download">डाउनलोड करें</string>
-    <string name="pack_multilingual">बहुभाषी</string>
     <string name="empty_title">अभी कोई रिकॉर्डिंग नहीं है</string>
     <string name="day_today">आज</string>
     <string name="day_yesterday">कल</string>
@@ -182,20 +181,14 @@
     <string name="language_packs">भाषा</string>
     <string name="language_pick_title">स्पीच मॉडल की भाषा</string>
     <string name="language_other">दूसरी भाषा</string>
-    <string name="languages_info">इस मॉडल की भाषाएं</string>
     <plurals name="languages_title">
         <item quantity="one">%d भाषा</item>
         <item quantity="other">%d भाषाएं</item>
     </plurals>
     <string name="intro_replay">परिचय फिर से देखें</string>
     <string name="intro_replay_hint">ShizuTalk क्या करता है, इसकी एक छोटी झलक</string>
-    <plurals name="pack_multilingual_long">
-        <item quantity="one">बहुभाषी (%d यूरोपीय भाषा)</item>
-        <item quantity="other">बहुभाषी (%d यूरोपीय भाषाएं)</item>
-    </plurals>
     <string name="pack_installed">डाउनलोड हो गया · %1$s</string>
     <string name="pack_size">%1$s डाउनलोड</string>
-    <string name="pack_too_big">इसके लिए इस फ़ोन से ज़्यादा मेमोरी चाहिए</string>
     <string name="pack_delete">मिटाएं</string>
     <string name="pack_download_short">डाउनलोड करें</string>
     <string name="section_summaries">सारांश</string>
@@ -215,7 +208,7 @@
     <string name="about_updates">अपडेट और सुझाव</string>
     <string name="about_updates_hint">GitHub पर नए वर्शन और गड़बड़ी की रिपोर्ट</string>
     <string name="about_credits">इनकी मदद से बना</string>
-    <string name="about_credits_text">Shizuku (Apache-2.0) · कॉल कैप्चर scrcpy (Apache-2.0) पर आधारित · sherpa-onnx (Apache-2.0) · tinyasr (GPL-3.0) · BoringSSL (Apache-2.0) · llama.cpp (MIT) · LAME (LGPL) · स्पीच मॉडल: NVIDIA Parakeet और FastConformer (CC BY 4.0), ivrit.ai Zipformer (CC BY 4.0), Sber GigaAM (MIT), Moondream Parakeet Ultra (CC BY 4.0), Reson8 Rumble-2-Flash (Apache-2.0), Third Intelligence Haas-ja (Apache-2.0) · TinyASR (GPL-3.0) · Gemma, Qwen (Apache-2.0) · BGE-M3 (MIT) · ML Kit के ज़रिए Gemini Nano</string>
+    <string name="about_credits_text">Shizuku (Apache-2.0) · कॉल कैप्चर scrcpy (Apache-2.0) पर आधारित · tinyasr (GPL-3.0) · BoringSSL (Apache-2.0) · llama.cpp (MIT) · LAME (LGPL) · स्पीच मॉडल: TinyASR (GPL-3.0) · Gemma, Qwen (Apache-2.0) · BGE-M3 (MIT) · ML Kit के ज़रिए Gemini Nano</string>
     <string name="about_licenses">लाइसेंस</string>
     <string name="about_licenses_hint">तीसरे पक्ष के सॉफ़्टवेयर और स्पीच मॉडल</string>
     <string name="about_law">रिकॉर्डिंग से जुड़े कानून</string>

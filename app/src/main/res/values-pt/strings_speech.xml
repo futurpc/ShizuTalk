@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pack_update_available">Atualização disponível · %1$s</string>
-    <string name="pack_update">Atualizar</string>
-    <string name="transcripts_summary_update">%1$s, atualização disponível</string>
     <string name="pack_delete_shared_title">Excluir o modelo de voz?</string>
     <string name="pack_delete_shared_text">%1$s usam o mesmo modelo de voz, então excluir o modelo remove todos esses idiomas.</string>
+    <string name="language_search">Pesquisar idiomas</string>
+    <string name="language_none">Nenhum idioma corresponde</string>
 </resources>

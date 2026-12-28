@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">No Wi-Fi, toque em Parear. Ative a Depuração por Wi-Fi, abra e toque em Parear o dispositivo com um código de pareamento. Depois digite o código na notificação do ShizuTalk.</string>
     <string name="built_in_pair">Parear</string>
     <string name="built_in_start">Iniciar</string>
-    <string name="built_in_start_text">Pareado, mas parado. Conecte-se ao Wi-Fi e toque em Iniciar. É preciso iniciar de novo sempre que o celular for reiniciado.</string>
+    <string name="built_in_start_text">Pareado, mas parado. Conecte-se ao Wi-Fi e toque em Iniciar.</string>
     <string name="built_in_ready_text">Em execução. A depuração USB fica ativada, porque sem ela o Android interrompe o acesso para gravar quando o Wi-Fi desconecta.</string>
     <string name="built_in_auto">Iniciar após reiniciar</string>
     <string name="built_in_auto_hint">Inicia sozinho nas redes Wi-Fi em que você já usou isto. O ShizuTalk ativa a depuração por Wi-Fi por um momento e impede que o Android esqueça os dispositivos pareados depois de uma semana. Isso vale para todos os computadores pareados com este celular. Desativar esta opção desfaz isso.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">Pareamento da depuração por Wi-Fi</string>
     <string name="nothing_opens_this">Nenhum app deste celular pode abrir isto.</string>
     <string name="built_in_state_running">Em execução</string>
-    <string name="built_in_state_stopped">Parado. É preciso iniciar de novo sempre que o celular for reiniciado.</string>
+    <string name="built_in_state_stopped">Parado.</string>
     <string name="built_in_state_not_paired">Ainda não pareado com este celular</string>
     <string name="built_in_note_not_running">O acesso para gravar está parado. Conecte-se ao Wi-Fi e toque em Iniciar para que o ShizuTalk possa gravar suas ligações.</string>
     <string name="built_in_note_not_paired">O ShizuTalk ainda não está pareado com a depuração por Wi-Fi deste celular. Abra o ShizuTalk para concluir a configuração.</string>

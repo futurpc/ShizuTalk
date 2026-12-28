@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">Deleted %1$s</string>
     <string name="storage_summary_keep">Kept until you delete them</string>
 
-    <string name="language_packs_note">Calls are transcribed with the selected model. Delete the ones you do not use to free space.</string>
-    <string name="pack_multilingual_short">Multilingual</string>
+    <string name="language_packs_note">Calls are transcribed in the selected language. Some languages share one model, so they need only one download. Delete the models you do not use to free space.</string>
     <string name="transcripts_summary_missing">%1$s, not downloaded</string>
 
     <string name="summaries_summary_needs_model">Needs the summary model</string>

@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pack_update_available">アップデートあり · %1$s</string>
-    <string name="pack_update">アップデート</string>
-    <string name="transcripts_summary_update">%1$s、アップデートあり</string>
     <string name="pack_delete_shared_title">音声モデルを削除しますか？</string>
     <string name="pack_delete_shared_text">%1$sは同じ音声モデルを使っています。削除すると、これらの言語はすべて使えなくなります。</string>
+    <string name="language_search">言語を検索</string>
+    <string name="language_none">一致する言語がありません</string>
 </resources>

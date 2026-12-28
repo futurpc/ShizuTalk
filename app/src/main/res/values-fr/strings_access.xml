@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">En Wi-Fi, appuyez sur Associer. Activez Débogage sans fil, ouvrez-le et appuyez sur Associer l\'appareil avec un code d\'association. Saisissez ensuite le code dans la notification de ShizuTalk.</string>
     <string name="built_in_pair">Associer</string>
     <string name="built_in_start">Démarrer</string>
-    <string name="built_in_start_text">Associé, mais inactif. Connectez-vous au Wi-Fi et appuyez sur Démarrer. Il faut le relancer à chaque redémarrage du téléphone.</string>
+    <string name="built_in_start_text">Associé, mais inactif. Connectez-vous au Wi-Fi et appuyez sur Démarrer.</string>
     <string name="built_in_ready_text">Actif. Le débogage USB reste activé, car sans lui Android coupe l\'accès à l\'enregistrement quand le Wi-Fi se déconnecte.</string>
     <string name="built_in_auto">Démarrer après un redémarrage</string>
     <string name="built_in_auto_hint">Démarre tout seul sur les réseaux Wi-Fi où vous l\'avez déjà utilisé. ShizuTalk active le débogage sans fil un court instant et empêche Android d\'oublier les appareils associés au bout d\'une semaine. Cela concerne tous les ordinateurs associés à ce téléphone. Désactiver cette option annule ce réglage.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">Association du débogage sans fil</string>
     <string name="nothing_opens_this">Aucune application de ce téléphone ne peut ouvrir ceci.</string>
     <string name="built_in_state_running">Actif</string>
-    <string name="built_in_state_stopped">Inactif. Il faut le relancer à chaque redémarrage du téléphone.</string>
+    <string name="built_in_state_stopped">Inactif.</string>
     <string name="built_in_state_not_paired">Pas encore associé à ce téléphone</string>
     <string name="built_in_note_not_running">L\'accès à l\'enregistrement est inactif. Connectez-vous au Wi-Fi et appuyez sur Démarrer pour que ShizuTalk puisse enregistrer vos appels.</string>
     <string name="built_in_note_not_paired">ShizuTalk n\'est pas encore associé au débogage sans fil de ce téléphone. Ouvrez ShizuTalk pour terminer la configuration.</string>

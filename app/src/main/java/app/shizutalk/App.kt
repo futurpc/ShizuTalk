@@ -8,9 +8,11 @@ import app.shizutalk.data.CallRecord
 import app.shizutalk.data.CallStore
 import app.shizutalk.drive.DriveSync
 import app.shizutalk.search.AiSearch
+import app.shizutalk.transcription.Speech
 import app.shizutalk.update.UpdateNotice
 import app.shizutalk.work.Notifications
 import app.shizutalk.work.ShizukuWatch
+import kotlin.concurrent.thread
 
 class App : Application() {
     override fun onCreate() {
@@ -26,6 +28,7 @@ class App : Application() {
         UpdateNotice.schedule(this)
         Access.install(this)
         ShizukuWatch.install(this)
+        thread(name = "old-speech-models") { Speech.dropOldModels(this) }
     }
 
     override fun onConfigurationChanged(newConfig: Configuration) {

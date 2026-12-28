@@ -133,7 +133,7 @@ fun SetupScreen(readiness: Readiness, packJob: Jobs.Progress?, onBack: () -> Uni
                 }
             }
             item {
-                val name = if (readiness.pack.isMultilingual) stringResource(R.string.pack_multilingual) else packTitle(readiness.pack)
+                val name = packTitle(readiness.pack)
                 Step(
                     6, stringResource(R.string.step_pack_title), stringResource(R.string.step_pack_text, name, formatBytes(readiness.pack.bytes())), readiness.packInstalled,
                     always = { TextButton(onClick = { pickLanguage = true }) { Text(stringResource(R.string.language_other)) } },

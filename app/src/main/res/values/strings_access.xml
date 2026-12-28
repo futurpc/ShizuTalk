@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">On Wi-Fi, tap Pair. Turn on Wireless debugging, open it and tap Pair device with pairing code. Then type the code in the notification from ShizuTalk.</string>
     <string name="built_in_pair">Pair</string>
     <string name="built_in_start">Start</string>
-    <string name="built_in_start_text">Paired, but not running. Connect to Wi-Fi and tap Start. It has to start again after every restart of the phone.</string>
+    <string name="built_in_start_text">Paired, but not running. Connect to Wi-Fi and tap Start.</string>
     <string name="built_in_ready_text">Running. USB debugging stays on, because without it Android stops the recording access when Wi-Fi disconnects.</string>
     <string name="built_in_auto">Start after a restart</string>
     <string name="built_in_auto_hint">Starts by itself on Wi-Fi you have used for this before. ShizuTalk turns on wireless debugging for a moment and stops Android from forgetting paired devices after a week. This covers every computer paired with this phone. Turning this off undoes it.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">Wireless debugging pairing</string>
     <string name="nothing_opens_this">No app on this phone can open this.</string>
     <string name="built_in_state_running">Running</string>
-    <string name="built_in_state_stopped">Not running. It has to start again after every restart of the phone.</string>
+    <string name="built_in_state_stopped">Not running.</string>
     <string name="built_in_state_not_paired">Not paired with this phone yet</string>
     <string name="built_in_note_not_running">Recording access is not running. Connect to Wi-Fi and tap Start so ShizuTalk can record your calls.</string>
     <string name="built_in_note_not_paired">ShizuTalk is not paired with this phone\'s wireless debugging yet. Open ShizuTalk to finish setting up.</string>

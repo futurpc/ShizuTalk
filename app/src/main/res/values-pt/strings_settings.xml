@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">Excluídas %1$s</string>
     <string name="storage_summary_keep">Sem exclusão automática</string>
 
-    <string name="language_packs_note">As ligações são transcritas com o modelo selecionado. Exclua os que você não usa para liberar espaço.</string>
-    <string name="pack_multilingual_short">Multilíngue</string>
+    <string name="language_packs_note">As ligações são transcritas no idioma selecionado. Alguns idiomas usam o mesmo modelo, então basta um download. Exclua os modelos que você não usa para liberar espaço.</string>
     <string name="transcripts_summary_missing">%1$s, não baixado</string>
 
     <string name="summaries_summary_needs_model">Falta o modelo de resumo</string>

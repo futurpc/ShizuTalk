@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">נמחקות %1$s</string>
     <string name="storage_summary_keep">נשמרות עד שמוחקים אותן</string>
 
-    <string name="language_packs_note">השיחות מתומללות עם המודל שנבחר. כדי לפנות מקום, אפשר למחוק מודלים שלא בשימוש.</string>
-    <string name="pack_multilingual_short">רב-לשוני</string>
+    <string name="language_packs_note">השיחות מתומללות בשפה שנבחרה. יש שפות שחולקות מודל אחד, ולכן מספיקה להן הורדה אחת. כדי לפנות מקום, אפשר למחוק מודלים שלא בשימוש.</string>
     <string name="transcripts_summary_missing">%1$s, לא מותקן</string>
 
     <string name="summaries_summary_needs_model">צריך את מודל הסיכום</string>

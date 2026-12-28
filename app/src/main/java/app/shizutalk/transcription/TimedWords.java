@@ -22,7 +22,7 @@ final class TimedWords {
     private static final double MARGIN = 0.3;
     private static final double LONG = 15;
     private static final double LONGEST = 25;
-    private static final String SENTENCE_ENDS = ".?!\u061F\u0964\u3002\uFF1F\uFF01";
+    private static final String SENTENCE_ENDS = ".?!\u061F\u06D4\u0589\u0964\u104B\u1362\u17D4\u3002\uFF1F\uFF01";
 
     private TimedWords() {
     }

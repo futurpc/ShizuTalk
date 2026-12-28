@@ -108,7 +108,6 @@
     <string name="offer_manual">Звонки записываются, только когда вы этого хотите. Нажмите «Записать», чтобы записать этот звонок.</string>
     <string name="action_record">Записать</string>
     <string name="pack_download">Скачать</string>
-    <string name="pack_multilingual">многоязычная</string>
     <string name="empty_title">Записей пока нет</string>
     <string name="day_today">Сегодня</string>
     <string name="day_yesterday">Вчера</string>
@@ -208,7 +207,6 @@
     <string name="language_packs">Язык</string>
     <string name="language_pick_title">Язык речевой модели</string>
     <string name="language_other">Другой язык</string>
-    <string name="languages_info">Языки этой модели</string>
     <plurals name="languages_title">
         <item quantity="one">%d язык</item>
         <item quantity="few">%d языка</item>
@@ -217,15 +215,8 @@
     </plurals>
     <string name="intro_replay">Показать обзор ещё раз</string>
     <string name="intro_replay_hint">Краткий обзор возможностей ShizuTalk</string>
-    <plurals name="pack_multilingual_long">
-        <item quantity="one">Многоязычная (%d европейский язык)</item>
-        <item quantity="few">Многоязычная (%d европейских языка)</item>
-        <item quantity="many">Многоязычная (%d европейских языков)</item>
-        <item quantity="other">Многоязычная (%d европейских языков)</item>
-    </plurals>
     <string name="pack_installed">Скачано · %1$s</string>
     <string name="pack_size">Размер: %1$s</string>
-    <string name="pack_too_big">Нужно больше памяти, чем есть на этом телефоне</string>
     <string name="pack_delete">Удалить</string>
     <string name="pack_download_short">Скачать</string>
     <string name="section_summaries">Сводки</string>
@@ -245,7 +236,7 @@
     <string name="about_updates">Обновления и отзывы</string>
     <string name="about_updates_hint">Новые версии и сообщения об ошибках на GitHub</string>
     <string name="about_credits">Создано с помощью</string>
-    <string name="about_credits_text">Shizuku (Apache-2.0) · захват звонков на основе scrcpy (Apache-2.0) · sherpa-onnx (Apache-2.0) · tinyasr (GPL-3.0) · BoringSSL (Apache-2.0) · llama.cpp (MIT) · LAME (LGPL) · речевые модели: NVIDIA Parakeet и FastConformer (CC BY 4.0), ivrit.ai Zipformer (CC BY 4.0), Sber GigaAM (MIT), Moondream Parakeet Ultra (CC BY 4.0), Reson8 Rumble-2-Flash (Apache-2.0), Third Intelligence Haas-ja (Apache-2.0) · TinyASR (GPL-3.0) · Gemma, Qwen (Apache-2.0) · BGE-M3 (MIT) · Gemini Nano через ML Kit</string>
+    <string name="about_credits_text">Shizuku (Apache-2.0) · захват звонков на основе scrcpy (Apache-2.0) · tinyasr (GPL-3.0) · BoringSSL (Apache-2.0) · llama.cpp (MIT) · LAME (LGPL) · речевые модели: TinyASR (GPL-3.0) · Gemma, Qwen (Apache-2.0) · BGE-M3 (MIT) · Gemini Nano через ML Kit</string>
     <string name="about_licenses">Лицензии</string>
     <string name="about_licenses_hint">Стороннее ПО и речевые модели</string>
     <string name="about_law">Законы о записи звонков</string>

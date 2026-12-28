@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pack_update_available">يتوفر تحديث · %1$s</string>
-    <string name="pack_update">تحديث</string>
-    <string name="transcripts_summary_update">%1$s، يتوفر تحديث</string>
     <string name="pack_delete_shared_title">حذف نموذج الكلام؟</string>
     <string name="pack_delete_shared_text">تستخدم %1$s نموذج الكلام نفسه، لذا سيؤدي حذفه إلى إزالة كل هذه اللغات.</string>
+    <string name="language_search">البحث عن لغة</string>
+    <string name="language_none">لا توجد لغة مطابقة</string>
 </resources>

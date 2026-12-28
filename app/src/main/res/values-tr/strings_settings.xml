@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">%1$s silinir</string>
     <string name="storage_summary_keep">Silene kadar saklanır</string>
 
-    <string name="language_packs_note">Aramaların transkripti seçili modelle oluşturulur. Yer açmak için kullanmadığınız modelleri silin.</string>
-    <string name="pack_multilingual_short">Çok dilli</string>
+    <string name="language_packs_note">Aramaların transkripti seçili dilde oluşturulur. Bazı diller aynı modeli kullanır, bu yüzden tek indirme yeterlidir. Yer açmak için kullanmadığınız modelleri silin.</string>
     <string name="transcripts_summary_missing">%1$s, indirilmedi</string>
 
     <string name="summaries_summary_needs_model">Özet modeli gerekiyor</string>

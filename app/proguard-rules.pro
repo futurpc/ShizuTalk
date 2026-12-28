@@ -1,5 +1,3 @@
--keep class com.k2fsa.sherpa.onnx.** { *; }
-
 -keep class app.shizutalk.shell.CaptureService { *; }
 -keep class app.shizutalk.shell.** { *; }
 

@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pack_update_available">Update available · %1$s</string>
-    <string name="pack_update">Update</string>
-    <string name="transcripts_summary_update">%1$s, update available</string>
     <string name="pack_delete_shared_title">Delete the speech model?</string>
     <string name="pack_delete_shared_text">%1$s share one speech model, so deleting it removes all of these languages.</string>
+    <string name="language_search">Search languages</string>
+    <string name="language_none">No language matches</string>
 </resources>

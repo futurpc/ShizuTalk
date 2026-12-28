@@ -16,7 +16,7 @@
     <string name="onb_modes_title">Tú eliges qué llamadas</string>
     <string name="onb_modes_body">Elige qué llamadas se graban automáticamente: contactos, números fuera de tus contactos o números ocultos, entrantes o salientes. Graba cualquier otra llamada con el botón Grabar.</string>
     <string name="onb_language_title">Transcripciones en tu idioma</string>
-    <string name="onb_language_body">Elige inglés, hebreo, alemán, ruso, árabe, hindi, indonesio, japonés, turco o 25 idiomas europeos. El modelo de voz se descarga una vez y funciona sin conexión.</string>
+    <string name="onb_language_body">Elige entre 75 idiomas, desde español, inglés y hebreo hasta hindi, chino y japonés. El modelo de voz se descarga una vez y funciona sin conexión.</string>
 
     <string name="onb_demo_name">Miguel Torres</string>
     <string name="onb_demo_contact">Lucía</string>

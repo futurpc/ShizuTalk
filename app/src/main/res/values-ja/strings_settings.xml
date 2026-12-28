@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">%1$sに削除</string>
     <string name="storage_summary_keep">削除するまで保持</string>
 
-    <string name="language_packs_note">通話は選択したモデルで文字起こしされます。使わないモデルを削除すると、空き容量を増やせます。</string>
-    <string name="pack_multilingual_short">多言語</string>
+    <string name="language_packs_note">通話は選択した言語で文字起こしされます。同じモデルを使う言語は、一度のダウンロードで済みます。使わないモデルを削除すると、空き容量を増やせます。</string>
     <string name="transcripts_summary_missing">%1$s、未ダウンロード</string>
 
     <string name="summaries_summary_needs_model">要約モデルが必要</string>

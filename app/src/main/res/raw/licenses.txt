@@ -17,18 +17,10 @@ https://boringssl.googlesource.com/boringssl
 Copyright (c) The OpenSSL Project Authors, Copyright (c) Google LLC and the BoringSSL authors
 Apache License 2.0
 
-sherpa-onnx
-Copyright (c) Xiaomi Corporation and the k2-fsa authors
-Apache License 2.0
-
-tinyasr (runs the speech models for Arabic, English, German, Hebrew, Hindi, Indonesian, Polish, Turkish and Ukrainian)
+tinyasr (runs the speech models)
 https://github.com/dkaraush/tinyasr
 Copyright (c) the tinyasr authors
 GNU General Public License, version 3 or later
-
-ONNX Runtime
-Copyright (c) Microsoft Corporation
-MIT License
 
 Android Jetpack, Jetpack Compose and Material Components
 Copyright (c) The Android Open Source Project
@@ -61,45 +53,12 @@ Copyright (c) Google LLC
 Used under the ML Kit Terms of Service: https://developers.google.com/ml-kit/terms
 
 SPEECH MODELS
-Downloaded only when you choose a language. All but the TinyASR models were converted to ONNX and quantized for sherpa-onnx.
+Downloaded only when you choose a language.
 
-TinyASR models (Arabic, English, German, Hebrew, Hindi, Indonesian, Polish, Turkish and Ukrainian)
+TinyASR models (75 languages)
 https://huggingface.co/TelegramMessenger/TinyASR
 Copyright (c) the tinyasr authors
 GNU General Public License, version 3 or later
-
-NVIDIA Parakeet TDT CTC 110M (English)
-https://huggingface.co/nvidia/parakeet-tdt_ctc-110m
-Copyright (c) NVIDIA Corporation
-Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
-
-Parakeet Ultra (25 European languages), trained by Moondream from NVIDIA Parakeet TDT 0.6B v3
-https://huggingface.co/moondream/parakeet-ultra
-https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
-Copyright (c) Moondream, Copyright (c) NVIDIA Corporation
-CC BY 4.0
-
-NVIDIA STT German FastConformer Hybrid Large (German)
-https://huggingface.co/nvidia/stt_de_fastconformer_hybrid_large_pc
-Copyright (c) NVIDIA Corporation
-CC BY 4.0
-
-GigaAM v4 (Russian and English)
-https://huggingface.co/ai-sage/GigaAM-v4
-https://github.com/salute-developers/GigaAM
-Copyright (c) 2026 Giga
-MIT License
-
-Rumble-2-Flash (Arabic, Hindi, Indonesian and Turkish), based on Qwen3-ASR-0.6B
-https://huggingface.co/Reson8/Rumble-2-Flash
-https://huggingface.co/Qwen/Qwen3-ASR-0.6B
-Copyright (c) Reson8, Copyright (c) Alibaba Cloud (Qwen team)
-Apache License 2.0
-
-Haas-ja v1.0 (Japanese)
-https://huggingface.co/third-intelligence/Haas-ja-v1.0
-Copyright (c) Third Intelligence
-Apache License 2.0
 
 Gemma 4 E2B (summary model, downloaded only if you choose it; quantized to GGUF)
 https://huggingface.co/google/gemma-4-E2B-it
@@ -122,11 +81,6 @@ https://huggingface.co/BAAI/bge-m3
 https://huggingface.co/gpustack/bge-m3-GGUF
 Copyright (c) Beijing Academy of Artificial Intelligence (BAAI)
 MIT License
-
-ivrit.ai Zipformer (Hebrew)
-https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he
-Copyright (c) ivrit.ai
-CC BY 4.0
 
 
 MIT LICENSE

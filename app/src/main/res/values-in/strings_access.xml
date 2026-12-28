@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">Di Wi-Fi, ketuk Sambungkan. Aktifkan Proses debug nirkabel, buka, lalu ketuk Sambungkan perangkat dengan kode penyambungan. Kemudian ketik kodenya di notifikasi dari ShizuTalk.</string>
     <string name="built_in_pair">Sambungkan</string>
     <string name="built_in_start">Mulai</string>
-    <string name="built_in_start_text">Sudah tersambung, tetapi tidak berjalan. Hubungkan ke Wi-Fi dan ketuk Mulai. Harus dimulai lagi setiap kali ponsel dimulai ulang.</string>
+    <string name="built_in_start_text">Sudah tersambung, tetapi tidak berjalan. Hubungkan ke Wi-Fi dan ketuk Mulai.</string>
     <string name="built_in_ready_text">Berjalan. Mode debug USB tetap aktif, karena tanpanya Android menghentikan akses perekaman saat Wi-Fi terputus.</string>
     <string name="built_in_auto">Mulai setelah ponsel dimulai ulang</string>
     <string name="built_in_auto_hint">Dimulai sendiri di Wi-Fi yang pernah Anda pakai untuk ini. ShizuTalk mengaktifkan proses debug nirkabel sebentar dan mencegah Android melupakan perangkat yang tersambung setelah seminggu. Ini berlaku untuk semua komputer yang disambungkan dengan ponsel ini. Menonaktifkannya akan membatalkannya.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">Penyambungan proses debug nirkabel</string>
     <string name="nothing_opens_this">Tidak ada aplikasi di ponsel ini yang dapat membukanya.</string>
     <string name="built_in_state_running">Berjalan</string>
-    <string name="built_in_state_stopped">Tidak berjalan. Harus dimulai lagi setiap kali ponsel dimulai ulang.</string>
+    <string name="built_in_state_stopped">Tidak berjalan.</string>
     <string name="built_in_state_not_paired">Belum tersambung dengan ponsel ini</string>
     <string name="built_in_note_not_running">Akses perekaman tidak berjalan. Hubungkan ke Wi-Fi dan ketuk Mulai agar ShizuTalk dapat merekam panggilan Anda.</string>
     <string name="built_in_note_not_paired">ShizuTalk belum tersambung dengan proses debug nirkabel ponsel ini. Buka ShizuTalk untuk menyelesaikan penyiapan.</string>

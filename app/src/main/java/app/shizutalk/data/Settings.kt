@@ -217,7 +217,18 @@ class Settings internal constructor(private val prefs: SharedPreferences) {
 
     var packId: String?
         get() = prefs.getString("packId", null)
-        set(v) { prefs.edit().putString("packId", v).apply(); changed() }
+        set(v) {
+            val used = usedPacks + listOfNotNull(packId, v)
+            prefs.edit().putString("packId", v).putString("usedPacks", used.distinct().joinToString(",")).apply()
+            changed()
+        }
+
+    val usedPacks: List<String>
+        get() = prefs.getString("usedPacks", null)?.split(',').orEmpty().filter { it.isNotEmpty() }
+
+    var packLostAt: Long
+        get() = prefs.getLong("packLostAt", 0L)
+        set(v) { prefs.edit().putLong("packLostAt", v).apply() }
 
     var summaryModel: SummaryModel?
         get() = SummaryModel.byId(prefs.getString("summaryModel", null))

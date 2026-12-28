@@ -853,15 +853,19 @@ class LanguageDemo(context: Context, col: DemoColors) : Demo(context, col, 7_800
     private val language = context.getString(R.string.language_packs)
     private val download = context.getString(R.string.pack_download_short)
     private val delete = context.getString(R.string.pack_delete)
-    private val packs = arrayOf(SpeechPack.ENGLISH, SpeechPack.MULTILINGUAL, SpeechPack.GERMAN, SpeechPack.RUSSIAN, SpeechPack.HEBREW)
+    private val packs = arrayOf(SpeechPack.ENGLISH, SpeechPack.SPANISH, SpeechPack.GERMAN, SpeechPack.HEBREW)
     private val titles = packs.map { packTitle(context, it) }.toTypedArray()
     private val sizes = packs.map { context.getString(R.string.pack_size, formatBytes(it.bytes())) }.toTypedArray()
     private val installed = packs.map { context.getString(R.string.pack_installed, formatBytes(it.bytes())) }.toTypedArray()
-    private val infoTitle = SpeechPack.MULTILINGUAL.langs.size.let { context.resources.getQuantityString(R.plurals.languages_title, it, it) }
-    private val names = SpeechPack.MULTILINGUAL.langs.map { SpeechPack.displayName(it, ui) }.sortedWith(Collator.getInstance(ui)).take(16).toTypedArray()
-    private val shown = Array(5) { Label("", 0f) }
-    private val sizesShown = Array(5) { Label("", 0f) }
-    private val installedShown = Array(5) { Label("", 0f) }
+    private val other = context.getString(R.string.language_other)
+    private val infoTitle = SpeechPack.languages().let { context.resources.getQuantityString(R.plurals.languages_title, it, it) }
+    private val names = listOf(
+        SpeechPack.ARABIC, SpeechPack.CHINESE, SpeechPack.DUTCH, SpeechPack.ENGLISH, SpeechPack.FRENCH, SpeechPack.GERMAN, SpeechPack.HEBREW, SpeechPack.HINDI,
+        SpeechPack.INDONESIAN, SpeechPack.ITALIAN, SpeechPack.JAPANESE, SpeechPack.KOREAN, SpeechPack.PORTUGUESE, SpeechPack.RUSSIAN, SpeechPack.SPANISH, SpeechPack.TURKISH,
+    ).map { packTitle(context, it) }.sortedWith(Collator.getInstance(ui)).toTypedArray()
+    private val shown = Array(4) { Label("", 0f) }
+    private val sizesShown = Array(4) { Label("", 0f) }
+    private val installedShown = Array(4) { Label("", 0f) }
     private val namesShown = Array(names.size) { Label("", 0f) }
     private var settingsShown = Label("", 0f)
     private var sectionShown = Label("", 0f)
@@ -869,6 +873,8 @@ class LanguageDemo(context: Context, col: DemoColors) : Demo(context, col, 7_800
     private var downloadShown = Label("", 0f)
     private var deleteShown = Label("", 0f)
     private var infoTitleShown = Label("", 0f)
+    private var otherShown = Label("", 0f)
+    private var countShown = Label("", 0f)
     private val clock = clockText(context, 10, 45)
     private var zf = 1f
     private var zInfo = 1f
@@ -881,11 +887,13 @@ class LanguageDemo(context: Context, col: DemoColors) : Demo(context, col, 7_800
         deleteShown = fit(delete, 12.5f, medium, 110f)
         val button = max(widthOf(downloadShown.text, downloadShown.size, medium), widthOf(deleteShown.text, deleteShown.size, medium))
         for (i in titles.indices) {
-            shown[i] = fit(titles[i], 14f, regular, 292f - 64f - button - 12f - if (packs[i].isMultilingual) 28f else 0f)
+            shown[i] = fit(titles[i], 14f, regular, 292f - 64f - button - 12f)
             sizesShown[i] = fit(sizes[i], 11f, regular, 292f - 64f - button - 8f)
             installedShown[i] = fit(installed[i], 11f, regular, 292f - 64f - button - 8f)
         }
         infoTitleShown = fit(infoTitle, 17f, medium, 228f)
+        otherShown = fit(other, 14f, medium, 256f)
+        countShown = fit(infoTitle, 11f, regular, 256f)
         for (i in names.indices) namesShown[i] = fit(names[i], 12.5f, regular, 118f)
         zf = min(zoomFor(300 * su, 300 * su), 1.6f)
         zInfo = min(zoomFor(272 * su, 260 * su), 1.7f)
@@ -912,19 +920,15 @@ class LanguageDemo(context: Context, col: DemoColors) : Demo(context, col, 7_800
         val doneHebrew = t >= 3_450f
         for (i in packs.indices) {
             val yc = 196f + i * 54f
-            val on = when (i) { 0 -> 1 - move; 4 -> move; else -> 0f }
+            val on = when (i) { 0 -> 1 - move; 3 -> move; else -> 0f }
             drawRadio(c, sx(42f), sy(yc), on)
             drawStart(c, shown[i], 64f, yc - 3f, col.onSurface)
-            if (i == 1) {
-                val w = widthOf(shown[i].text, shown[i].size, regular)
-                infoGlyph(c, sx(64f + w + 14f), sy(yc - 8f))
-            }
             when {
                 i == 0 -> {
                     drawStart(c, installedShown[0], 64f, yc + 14f, col.onSurfaceVariant)
                     drawEnd(c, deleteShown, 292f, yc + 4f, col.primary, medium)
                 }
-                i == 4 && t >= 1_650f && !doneHebrew -> {
+                i == 3 && t >= 1_650f && !doneHebrew -> {
                     box(rect, 64f, yc + 9f, 160f, 4f)
                     fill.color = ColorUtils.setAlphaComponent(col.primary, 0x40)
                     c.drawRoundRect(rect, 2 * su, 2 * su, fill)
@@ -932,8 +936,8 @@ class LanguageDemo(context: Context, col: DemoColors) : Demo(context, col, 7_800
                     fill.color = col.primary
                     c.drawRoundRect(rect, 2 * su, 2 * su, fill)
                 }
-                i == 4 && doneHebrew -> {
-                    drawStart(c, installedShown[4], 64f, yc + 14f, col.onSurfaceVariant)
+                i == 3 && doneHebrew -> {
+                    drawStart(c, installedShown[3], 64f, yc + 14f, col.onSurfaceVariant)
                     drawEnd(c, deleteShown, 292f, yc + 4f, col.primary, medium)
                 }
                 else -> {
@@ -942,22 +946,14 @@ class LanguageDemo(context: Context, col: DemoColors) : Demo(context, col, 7_800
                 }
             }
         }
-        drawTouch(c, sx(268f), sy(196f + 4 * 54f + 4f), phase(t, 1_350f, 1_850f), 30 * su)
-        val iw = widthOf(shown[1].text, shown[1].size, regular)
-        drawTouch(c, sx(64f + iw + 14f), sy(196f + 54f - 8f), phase(t, 3_950f, 4_450f), 26 * su)
+        drawStart(c, otherShown, 32f, 196f + 4 * 54f - 3f, col.onSurface, medium)
+        drawStart(c, countShown, 32f, 196f + 4 * 54f + 14f, col.onSurfaceVariant)
+        drawTouch(c, sx(268f), sy(196f + 3 * 54f + 4f), phase(t, 1_350f, 1_850f), 30 * su)
+        drawTouch(c, sx(120f), sy(196f + 4 * 54f + 2f), phase(t, 3_950f, 4_450f), 26 * su)
         infoDialog(c, t)
         drawLoopFade(c, t, col.background)
         c.restore()
         c.restore()
-    }
-
-    private fun infoGlyph(c: Canvas, cx: Float, cy: Float) {
-        stroke.color = col.onSurfaceVariant
-        stroke.strokeWidth = 1.5f * su
-        c.drawCircle(cx, cy, 7 * su, stroke)
-        c.drawLine(cx, cy - 1 * su, cx, cy + 3.5f * su, stroke)
-        fill.color = col.onSurfaceVariant
-        c.drawCircle(cx, cy - 3.5f * su, 0.9f * su, fill)
     }
 
     private fun infoDialog(c: Canvas, t: Float) {

@@ -16,7 +16,7 @@
     <string name="onb_modes_title">Du entscheidest, welche Anrufe</string>
     <string name="onb_modes_body">Wähle, welche Anrufe automatisch aufgenommen werden: Kontakte, Nummern, die nicht in deinen Kontakten sind, oder unterdrückte Nummern, eingehend oder ausgehend. Jeden anderen Anruf nimmst du mit der Taste „Aufnehmen“ auf.</string>
     <string name="onb_language_title">Transkripte in deiner Sprache</string>
-    <string name="onb_language_body">Wähle Englisch, Hebräisch, Deutsch, Russisch, Arabisch, Hindi, Indonesisch, Japanisch, Türkisch oder 25 europäische Sprachen. Das Sprachmodell wird einmal heruntergeladen und funktioniert offline.</string>
+    <string name="onb_language_body">Wähle aus 75 Sprachen, von Deutsch, Englisch und Hebräisch bis Hindi, Chinesisch und Japanisch. Das Sprachmodell wird einmal heruntergeladen und funktioniert offline.</string>
 
     <string name="onb_demo_name">Jonas Becker</string>
     <string name="onb_demo_contact">Lena</string>

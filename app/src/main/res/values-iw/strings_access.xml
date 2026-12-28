@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">כשמחוברים ל-Wi-Fi, מקישים על \"התאמה\". מפעילים את \"ניפוי באגים אלחוטי\", פותחים אותו ומקישים על \"התאמת מכשיר באמצעות קוד התאמה\". אחר כך מקלידים את הקוד בהתראה של ShizuTalk.</string>
     <string name="built_in_pair">התאמה</string>
     <string name="built_in_start">הפעלה</string>
-    <string name="built_in_start_text">ההתאמה בוצעה, אבל הגישה לא פועלת. צריך להתחבר ל-Wi-Fi ולהקיש על \"הפעלה\". אחרי כל הפעלה מחדש של הטלפון צריך להפעיל אותה שוב.</string>
+    <string name="built_in_start_text">ההתאמה בוצעה, אבל הגישה לא פועלת. צריך להתחבר ל-Wi-Fi ולהקיש על \"הפעלה\".</string>
     <string name="built_in_ready_text">פועל. ניפוי באגים ב-USB נשאר מופעל, כי בלעדיו Android עוצר את הגישה להקלטה כשה-Wi-Fi מתנתק.</string>
     <string name="built_in_auto">הפעלה אחרי הפעלה מחדש</string>
     <string name="built_in_auto_hint">מופעל מעצמו ברשתות Wi-Fi שכבר שימשו לכך. ShizuTalk מפעיל ניפוי באגים אלחוטי לרגע, ומונע מ-Android לשכוח מכשירים מותאמים אחרי שבוע. זה חל על כל המחשבים שהותאמו לטלפון הזה. כיבוי האפשרות מבטל את זה.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">התאמה לניפוי באגים אלחוטי</string>
     <string name="nothing_opens_this">אין בטלפון הזה אפליקציה שיכולה לפתוח את זה.</string>
     <string name="built_in_state_running">פועל</string>
-    <string name="built_in_state_stopped">לא פועל. אחרי כל הפעלה מחדש של הטלפון צריך להפעיל אותו שוב.</string>
+    <string name="built_in_state_stopped">לא פועל.</string>
     <string name="built_in_state_not_paired">עדיין לא מותאם לטלפון הזה</string>
     <string name="built_in_note_not_running">הגישה להקלטה לא פועלת. צריך להתחבר ל-Wi-Fi ולהקיש על \"הפעלה\" כדי ש-ShizuTalk יוכל להקליט שיחות.</string>
     <string name="built_in_note_not_paired">ShizuTalk עדיין לא מותאם לניפוי הבאגים האלחוטי של הטלפון הזה. צריך לפתוח את ShizuTalk כדי לסיים את ההגדרה.</string>

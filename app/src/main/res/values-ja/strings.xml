@@ -78,7 +78,6 @@
     <string name="offer_manual">通話は選んだときだけ録音されます。この通話を録音するには「録音」をタップしてください。</string>
     <string name="action_record">録音</string>
     <string name="pack_download">ダウンロード</string>
-    <string name="pack_multilingual">多言語</string>
     <string name="empty_title">録音はまだありません</string>
     <string name="day_today">今日</string>
     <string name="day_yesterday">昨日</string>
@@ -169,18 +168,13 @@
     <string name="language_packs">言語</string>
     <string name="language_pick_title">音声モデルの言語</string>
     <string name="language_other">他の言語</string>
-    <string name="languages_info">このモデルの対応言語</string>
     <plurals name="languages_title">
         <item quantity="other">%d 言語</item>
     </plurals>
     <string name="intro_replay">紹介をもう一度見る</string>
     <string name="intro_replay_hint">ShizuTalk でできることを簡単にご紹介します</string>
-    <plurals name="pack_multilingual_long">
-        <item quantity="other">多言語（ヨーロッパの %d 言語）</item>
-    </plurals>
     <string name="pack_installed">ダウンロード済み · %1$s</string>
     <string name="pack_size">ダウンロード: %1$s</string>
-    <string name="pack_too_big">このスマートフォンではメモリが足りません</string>
     <string name="pack_delete">削除</string>
     <string name="pack_download_short">ダウンロード</string>
     <string name="section_summaries">要約</string>
@@ -200,7 +194,7 @@
     <string name="about_updates">アップデートとフィードバック</string>
     <string name="about_updates_hint">GitHub で新しいバージョンの入手とバグの報告ができます</string>
     <string name="about_credits">使用している技術</string>
-    <string name="about_credits_text">Shizuku (Apache-2.0) · 通話キャプチャは scrcpy (Apache-2.0) を改変して使用 · sherpa-onnx (Apache-2.0) · tinyasr (GPL-3.0) · BoringSSL (Apache-2.0) · llama.cpp (MIT) · LAME (LGPL) · 音声モデル: NVIDIA Parakeet、FastConformer (CC BY 4.0)、ivrit.ai Zipformer (CC BY 4.0)、Sber GigaAM (MIT)、Moondream Parakeet Ultra (CC BY 4.0)、Reson8 Rumble-2-Flash (Apache-2.0)、Third Intelligence Haas-ja (Apache-2.0) · TinyASR (GPL-3.0) · Gemma, Qwen (Apache-2.0) · BGE-M3 (MIT) · ML Kit 経由の Gemini Nano</string>
+    <string name="about_credits_text">Shizuku (Apache-2.0) · 通話キャプチャは scrcpy (Apache-2.0) を改変して使用 · tinyasr (GPL-3.0) · BoringSSL (Apache-2.0) · llama.cpp (MIT) · LAME (LGPL) · 音声モデル: TinyASR (GPL-3.0) · Gemma, Qwen (Apache-2.0) · BGE-M3 (MIT) · ML Kit 経由の Gemini Nano</string>
     <string name="about_licenses">ライセンス</string>
     <string name="about_licenses_hint">サードパーティのソフトウェアと音声モデル</string>
     <string name="about_law">録音に関する法律</string>

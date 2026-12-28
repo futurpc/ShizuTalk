@@ -425,9 +425,6 @@ private fun reconcile(context: android.content.Context) {
     AiSearch.wake()
     CallService.resumeWaiting(context)
     queueNanoWork(context)
-    if (!settings.autoTranscribe || !Speech.isInstalled(context, Speech.pack(context))) return
-    val day = 24 * 3600_000L
-    CallStore.calls.value
-        .filter { !it.inProgress && !it.audioDeleted && it.transcript == JobState.NONE && it.durationMs > 0 && (it.imported || System.currentTimeMillis() - it.endedAt < day) }
-        .forEach { CallService.process(context, it.id, transcribe = true, summarize = settings.autoSummarize) }
+    CallService.replaceLostPack(context)
+    CallService.transcribeMissed(context)
 }

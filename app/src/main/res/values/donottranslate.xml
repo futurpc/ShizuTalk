@@ -16,7 +16,6 @@
     <string name="onb_demo_unknown_number" translatable="false">+1 555 0187</string>
     <string name="settings_android" translatable="false">Android</string>
     <string name="quality_summary" translatable="false">%1$s · %2$s · %3$s</string>
-    <string name="pack_two_languages" translatable="false">%1$s + %2$s</string>
     <string name="lang_en" translatable="false">English</string>
     <string name="lang_es" translatable="false">Español</string>
     <string name="lang_pt" translatable="false">Português</string>

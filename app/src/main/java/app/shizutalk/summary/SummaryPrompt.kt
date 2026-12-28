@@ -10,7 +10,9 @@ object SummaryPrompt {
     fun languageName(code: String): String? {
         if (code == "auto" || code.isBlank()) return null
         val c = if (code == "iw") "he" else code
-        return Locale.forLanguageTag(c).getDisplayLanguage(Locale.ENGLISH).takeIf { it.isNotBlank() }
+        val locale = Locale.forLanguageTag(c)
+        val name = if (locale.script.isEmpty()) locale.getDisplayLanguage(Locale.ENGLISH) else locale.getDisplayName(Locale.ENGLISH)
+        return name.takeIf { it.isNotBlank() }
     }
 
     private fun languageRule(language: String?) = if (language != null) {

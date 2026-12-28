@@ -22,7 +22,7 @@ final class PackDownloader {
     private PackDownloader() {
     }
 
-    static void download(SpeechModel model, File root, Progress progress, Object speechLock) throws IOException {
+    static void download(SpeechModel model, File root, Progress progress) throws IOException {
         File dir = model.dir(root);
         if (!dir.isDirectory() && !dir.mkdirs()) throw new IOException("Cannot create " + dir);
 
@@ -59,12 +59,6 @@ final class PackDownloader {
                 target.delete();
             if (!part.renameTo(target)) throw new IOException("Cannot rename " + part);
             before += size;
-        }
-        File old = model.previousDir(root);
-        if (old != null) {
-            synchronized (speechLock) {
-                deleteTree(old);
-            }
         }
         progress.onProgress(total, total);
     }
@@ -133,8 +127,16 @@ final class PackDownloader {
 
     static void delete(SpeechModel model, File root) {
         deleteTree(model.dir(root));
-        File old = model.previousDir(root);
-        if (old != null) deleteTree(old);
+    }
+
+    static boolean deleteUnknown(File root) {
+        boolean deleted = false;
+        File[] children = root.listFiles();
+        if (children != null) for (File c : children) if (!SpeechModel.isKnown(c.getName())) {
+            deleteTree(c);
+            deleted = true;
+        }
+        return deleted;
     }
 
     private static void deleteTree(File f) {

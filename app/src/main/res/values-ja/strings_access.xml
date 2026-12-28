@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">Wi-Fi に接続して「ペア設定」をタップします。「ワイヤレス デバッグ」をオンにして開き、「専用コードによるデバイスのペア設定」をタップします。その後、ShizuTalk の通知にコードを入力してください。</string>
     <string name="built_in_pair">ペア設定</string>
     <string name="built_in_start">起動</string>
-    <string name="built_in_start_text">ペア設定済みですが、実行されていません。Wi-Fi に接続して「起動」をタップしてください。スマートフォンを再起動するたびに、もう一度起動する必要があります。</string>
+    <string name="built_in_start_text">ペア設定済みですが、実行されていません。Wi-Fi に接続して「起動」をタップしてください。</string>
     <string name="built_in_ready_text">実行中です。USB デバッグはオンのままになります。オフにすると、Wi-Fi が切断されたときに Android が録音アクセスを停止するためです。</string>
     <string name="built_in_auto">再起動後に起動</string>
     <string name="built_in_auto_hint">以前に使ったことのある Wi-Fi では自動で起動します。ShizuTalk はワイヤレス デバッグを短い間だけオンにし、ペア設定したデバイスを Android が 1 週間で忘れないようにします。これは、このスマートフォンとペア設定したすべてのパソコンに適用されます。オフにすると元に戻ります。</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">ワイヤレス デバッグのペア設定</string>
     <string name="nothing_opens_this">これを開けるアプリがこのスマートフォンにありません。</string>
     <string name="built_in_state_running">実行中</string>
-    <string name="built_in_state_stopped">実行されていません。スマートフォンを再起動するたびに、もう一度起動する必要があります。</string>
+    <string name="built_in_state_stopped">実行されていません。</string>
     <string name="built_in_state_not_paired">まだこのスマートフォンとペア設定されていません</string>
     <string name="built_in_note_not_running">録音アクセスが実行されていません。ShizuTalk で通話を録音できるよう、Wi-Fi に接続して「起動」をタップしてください。</string>
     <string name="built_in_note_not_paired">ShizuTalk はまだこのスマートフォンのワイヤレス デバッグとペア設定されていません。ShizuTalk を開いてセットアップを完了してください。</string>

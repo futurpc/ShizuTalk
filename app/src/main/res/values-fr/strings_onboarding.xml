@@ -16,7 +16,7 @@
     <string name="onb_modes_title">Vous choisissez les appels</string>
     <string name="onb_modes_body">Choisissez les appels enregistrés automatiquement : contacts, numéros hors de vos contacts ou numéros masqués, entrants ou sortants. Enregistrez tout autre appel avec le bouton Enregistrer.</string>
     <string name="onb_language_title">Des transcriptions dans votre langue</string>
-    <string name="onb_language_body">Choisissez l\'anglais, l\'hébreu, l\'allemand, le russe, l\'arabe, l\'hindi, l\'indonésien, le japonais, le turc ou 25 langues européennes. Le modèle vocal se télécharge une seule fois et fonctionne hors connexion.</string>
+    <string name="onb_language_body">Choisissez parmi 75 langues, du français, de l\'anglais et de l\'hébreu à l\'hindi, au chinois et au japonais. Le modèle vocal se télécharge une seule fois et fonctionne hors connexion.</string>
 
     <string name="onb_demo_name">Marc Lefèvre</string>
     <string name="onb_demo_contact">Julie</string>

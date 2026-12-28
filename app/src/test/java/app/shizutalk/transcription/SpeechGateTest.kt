@@ -94,4 +94,13 @@ class SpeechGateTest {
         assertTrue(SpeechGate.clean(lines, durationMs = 60_000) { 20f }.isEmpty())
         assertTrue(SpeechGate.clean(lines) { 20f }.isEmpty())
     }
+
+    @Test fun languagesWithoutSpacesStillCountWords() {
+        assertEquals(2, SpeechGate.words("hello there"))
+        assertEquals(3, SpeechGate.words("שלום, מה נשמע"))
+        assertTrue(SpeechGate.words("明日の午後三時に会いましょう。") >= SpeechGate.MIN_WORDS)
+        assertTrue(SpeechGate.words("明天下午三点见面吧") >= SpeechGate.MIN_WORDS)
+        assertTrue(SpeechGate.words("พรุ่งนี้เจอกันตอนบ่ายสาม") >= SpeechGate.MIN_WORDS)
+        assertEquals(1, SpeechGate.words("はい"))
+    }
 }

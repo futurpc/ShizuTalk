@@ -21,6 +21,7 @@ import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -28,17 +29,18 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalLocale
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import app.shizutalk.R
 import app.shizutalk.transcription.Speech
 import app.shizutalk.transcription.SpeechPack
-import app.shizutalk.ui.LanguagesInfoButton
-import app.shizutalk.ui.LanguagesInfoDialog
+import app.shizutalk.ui.LanguagePickerDialog
 import app.shizutalk.ui.Readiness
+import app.shizutalk.ui.packStatus
 import app.shizutalk.ui.packTitle
-import app.shizutalk.ui.formatBytes
+import app.shizutalk.ui.packsByTitle
+import app.shizutalk.ui.packsForPhone
 import app.shizutalk.ui.formatPercent
 import app.shizutalk.work.CallService
 import app.shizutalk.work.Jobs
@@ -50,10 +52,10 @@ import kotlinx.coroutines.withContext
 fun TranscriptsPage(jobs: Map<String, Jobs.Progress>, onChanged: () -> Unit) {
     val context = LocalContext.current
     val settings = observedSettings()
-    var info by remember { mutableStateOf<SpeechPack?>(null) }
+    var picking by remember { mutableStateOf(false) }
     var tick by remember { mutableStateOf(0) }
-    info?.let { LanguagesInfoDialog(it) { info = null } }
     fun changed() { tick++; onChanged() }
+    fun select(pack: SpeechPack) { settings.packId = pack.id; changed() }
 
     Group {
         SwitchRow(stringResource(R.string.auto_transcribe), stringResource(R.string.auto_transcribe_hint), settings.autoTranscribe) {
@@ -64,59 +66,46 @@ fun TranscriptsPage(jobs: Map<String, Jobs.Progress>, onChanged: () -> Unit) {
     Section(stringResource(R.string.language_packs))
     @Suppress("UNUSED_EXPRESSION") tick
     val current = Speech.pack(context)
+    if (picking) LanguagePickerDialog(current, onPick = { picking = false; select(it) }, onDismiss = { picking = false })
+    val used = settings.usedPacks.mapNotNull { SpeechPack.bySavedId(it, null) }
+    val shown = SpeechPack.listed(current, packsForPhone(context), used, Speech.modelsRoot(context))
+    val count = SpeechPack.languages()
     Group {
-        (listOf(current) + SpeechPack.ordered(LocalLocale.current.platformLocale).filter { it != current }).forEach { pack ->
-            PackRow(pack, selected = pack == current, job = jobs[pack.jobKey()], onSelect = {
-                settings.packId = pack.id
-                changed()
-            }, onInfo = { info = pack }, onChanged = { changed() })
+        shown.forEach { pack ->
+            key(pack.id) {
+                PackRow(pack, selected = pack == current, job = jobs[pack.jobKey()], onSelect = { select(pack) }, onChanged = { changed() })
+            }
         }
+        ClickRow(stringResource(R.string.language_other), pluralStringResource(R.plurals.languages_title, count, count)) { picking = true }
     }
     Note(stringResource(R.string.language_packs_note))
 }
 
 @Composable
-private fun PackRow(pack: SpeechPack, selected: Boolean, job: Jobs.Progress?, onSelect: () -> Unit, onInfo: () -> Unit, onChanged: () -> Unit) {
+private fun PackRow(pack: SpeechPack, selected: Boolean, job: Jobs.Progress?, onSelect: () -> Unit, onChanged: () -> Unit) {
     val context = LocalContext.current
     val installed = Speech.isInstalled(context, pack)
-    val update = installed && Speech.hasUpdate(context, pack)
-    val fits = Speech.fits(context, pack)
-    val title = packTitle(pack)
     var confirmDelete by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     val delete: () -> Unit = { scope.launch { withContext(Dispatchers.IO) { Speech.delete(context, pack) }; onChanged() } }
     Row(
-        Modifier.tile().clickable(enabled = fits, onClick = onSelect).heightIn(min = 64.dp).padding(start = 4.dp, end = 8.dp, top = 6.dp, bottom = 6.dp),
+        Modifier.tile().clickable(onClick = onSelect).heightIn(min = 64.dp).padding(start = 4.dp, end = 8.dp, top = 6.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        RadioButton(selected = selected, onClick = onSelect, enabled = fits)
+        RadioButton(selected = selected, onClick = onSelect)
         Column(Modifier.weight(1f).padding(start = 4.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(title, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f, fill = false))
-                if (pack.isMultilingual) LanguagesInfoButton(onInfo)
-            }
-            val sub = when {
-                !fits -> stringResource(R.string.pack_too_big)
-                update -> stringResource(R.string.pack_update_available, formatBytes(pack.bytes()))
-                installed -> stringResource(R.string.pack_installed, formatBytes(pack.bytes()))
-                else -> stringResource(R.string.pack_size, formatBytes(pack.bytes()))
-            }
-            Text(sub, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            if (job != null) {
-                val f = job.fraction
-                AppProgress(f, Modifier.fillMaxWidth().padding(top = 6.dp, end = 8.dp))
-            }
+            Text(packTitle(pack), style = MaterialTheme.typography.bodyLarge)
+            Text(packStatus(pack), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (job != null) AppProgress(job.fraction, Modifier.fillMaxWidth().padding(top = 6.dp, end = 8.dp))
         }
-        if (job != null) {
-            job.fraction?.let { Text(formatPercent(it), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary) }
-        } else if (fits) {
-            if (update) ActionButton(stringResource(R.string.pack_update), onClick = { CallService.download(context, pack) }, icon = Icons.Rounded.Download)
-            else if (installed) DangerButton(stringResource(R.string.pack_delete), onClick = { if (Speech.sharing(context, pack).size > 1) confirmDelete = true else delete() })
-            else ActionButton(stringResource(R.string.pack_download_short), onClick = { CallService.download(context, pack); onSelect() }, icon = Icons.Rounded.Download)
+        when {
+            job != null -> job.fraction?.let { Text(formatPercent(it), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary) }
+            installed -> DangerButton(stringResource(R.string.pack_delete), onClick = { if (pack.sharing().size > 1) confirmDelete = true else delete() })
+            else -> ActionButton(stringResource(R.string.pack_download_short), onClick = { CallService.download(context, pack); onSelect() }, icon = Icons.Rounded.Download)
         }
     }
     if (confirmDelete) {
-        val languages = ListFormatter.getInstance(AppLanguage.ui(context)).format(Speech.sharing(context, pack).map { packTitle(context, it) })
+        val languages = ListFormatter.getInstance(AppLanguage.ui(context)).format(packsByTitle(context, pack.sharing()).map { it.second })
         AlertDialog(
             onDismissRequest = { confirmDelete = false },
             title = { Text(stringResource(R.string.pack_delete_shared_title)) },
@@ -130,14 +119,8 @@ private fun PackRow(pack: SpeechPack, selected: Boolean, job: Jobs.Progress?, on
 @Composable
 fun transcriptsSummary(readiness: Readiness): String {
     val settings = observedSettings()
-    val context = LocalContext.current
-    val pack = readiness.pack
-    val language = if (pack.isMultilingual) stringResource(R.string.pack_multilingual_short) else packTitle(pack)
+    val language = packTitle(readiness.pack)
     val mode = stringResource(if (settings.autoTranscribe) R.string.settings_after_each_call else R.string.settings_when_you_ask)
-    val state = when {
-        !readiness.packInstalled -> stringResource(R.string.transcripts_summary_missing, language)
-        Speech.hasUpdate(context, pack) -> stringResource(R.string.transcripts_summary_update, language)
-        else -> language
-    }
+    val state = if (readiness.packInstalled) language else stringResource(R.string.transcripts_summary_missing, language)
     return "$mode · $state"
 }

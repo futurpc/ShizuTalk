@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pack_update_available">अपडेट उपलब्ध है · %1$s</string>
-    <string name="pack_update">अपडेट करें</string>
-    <string name="transcripts_summary_update">%1$s, अपडेट उपलब्ध है</string>
     <string name="pack_delete_shared_title">स्पीच मॉडल मिटाएं?</string>
     <string name="pack_delete_shared_text">%1$s एक ही स्पीच मॉडल इस्तेमाल करती हैं, इसलिए इसे मिटाने से ये सभी भाषाएं हट जाएंगी।</string>
+    <string name="language_search">भाषाएं खोजें</string>
+    <string name="language_none">कोई भाषा नहीं मिली</string>
 </resources>

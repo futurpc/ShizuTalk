@@ -180,18 +180,4 @@ public class CrosstalkTest {
         assertTrue(count(m[1], 220, 420) < 20);
         assertTrue(count(m[1], 660, 780) < 12);
     }
-
-    @Test
-    public void mutesLeakedFramesBeforeCuttingPieces() {
-        SpeechEngine.Analysis a = new SpeechEngine.Analysis();
-        a.energy = new float[]{0.1f, 0.1f, 0.1f, 0.1f};
-        a.frames = 4;
-        a.samples = 4 * 160;
-        boolean[] leaked = {false, true, true, false};
-        SpeechEngine.Analysis b = SpeechEngine.without(a, leaked);
-        assertEquals(0f, b.energy[1], 0f);
-        assertEquals(0f, b.energy[2], 0f);
-        assertEquals(0.1f, b.energy[0], 0f);
-        assertEquals(0.1f, a.energy[1], 0f);
-    }
 }

@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">عند الاتصال بشبكة Wi-Fi، يجب النقر على \"إقران\". بعد ذلك يجب تفعيل \"تصحيح الأخطاء اللاسلكي\" وفتحه والنقر على \"إقران الجهاز باستخدام رمز الإقران\"، ثم كتابة الرمز في إشعار ShizuTalk.</string>
     <string name="built_in_pair">إقران</string>
     <string name="built_in_start">تشغيل</string>
-    <string name="built_in_start_text">تم الإقران، لكنه لا يعمل. يجب الاتصال بشبكة Wi-Fi والنقر على \"تشغيل\". ويجب تشغيله مرة أخرى بعد كل إعادة تشغيل للهاتف.</string>
+    <string name="built_in_start_text">تم الإقران، لكنه لا يعمل. يجب الاتصال بشبكة Wi-Fi والنقر على \"تشغيل\".</string>
     <string name="built_in_ready_text">يعمل. يبقى تصحيح أخطاء USB مفعّلًا، لأن Android يوقف الوصول إلى التسجيل بدونه عند انقطاع Wi-Fi.</string>
     <string name="built_in_auto">التشغيل بعد إعادة تشغيل الهاتف</string>
     <string name="built_in_auto_hint">يبدأ تلقائيًا على شبكات Wi-Fi التي سبق استخدامها لهذا الغرض. يفعّل ShizuTalk تصحيح الأخطاء اللاسلكي للحظات ويمنع Android من نسيان الأجهزة المقترنة بعد أسبوع. يشمل ذلك كل أجهزة الكمبيوتر المقترنة بهذا الهاتف. يؤدي إيقاف هذا الخيار إلى التراجع عن ذلك.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">إقران تصحيح الأخطاء اللاسلكي</string>
     <string name="nothing_opens_this">لا يوجد تطبيق على هذا الهاتف يمكنه فتح هذا.</string>
     <string name="built_in_state_running">يعمل</string>
-    <string name="built_in_state_stopped">لا يعمل. يجب تشغيله مرة أخرى بعد كل إعادة تشغيل للهاتف.</string>
+    <string name="built_in_state_stopped">لا يعمل.</string>
     <string name="built_in_state_not_paired">غير مقترن بهذا الهاتف بعد</string>
     <string name="built_in_note_not_running">الوصول إلى التسجيل لا يعمل. يجب الاتصال بشبكة Wi-Fi والنقر على \"تشغيل\" ليتمكّن ShizuTalk من تسجيل مكالماتك.</string>
     <string name="built_in_note_not_paired">ShizuTalk غير مقترن بعد بتصحيح الأخطاء اللاسلكي في هذا الهاتف. يجب فتح ShizuTalk لإكمال الإعداد.</string>

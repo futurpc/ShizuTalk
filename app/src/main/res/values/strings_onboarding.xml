@@ -16,7 +16,7 @@
     <string name="onb_modes_title">You choose which calls</string>
     <string name="onb_modes_body">Pick which calls record on their own: contacts, numbers not in your contacts or hidden numbers, incoming or outgoing. Record any other call with the Record button.</string>
     <string name="onb_language_title">Transcripts in your language</string>
-    <string name="onb_language_body">Choose English, Hebrew, German, Russian, Arabic, Hindi, Indonesian, Japanese, Turkish or 25 European languages. The speech model downloads once and works offline.</string>
+    <string name="onb_language_body">Choose from 75 languages, from English, Spanish and Hebrew to Hindi, Chinese and Japanese. The speech model downloads once and works offline.</string>
 
     <string name="onb_demo_name">Mike Carter</string>
     <string name="onb_demo_contact">Dana</string>

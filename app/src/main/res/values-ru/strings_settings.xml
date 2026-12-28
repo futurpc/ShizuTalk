@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">Удаление %1$s</string>
     <string name="storage_summary_keep">Хранятся до удаления</string>
 
-    <string name="language_packs_note">Звонки расшифровываются выбранной моделью. Удалите неиспользуемые модели, чтобы освободить место.</string>
-    <string name="pack_multilingual_short">Многоязычная</string>
+    <string name="language_packs_note">Звонки расшифровываются на выбранном языке. У некоторых языков общая модель, поэтому достаточно одной загрузки. Удалите неиспользуемые модели, чтобы освободить место.</string>
     <string name="transcripts_summary_missing">%1$s, нет модели</string>
 
     <string name="summaries_summary_needs_model">Нужна модель для сводок</string>

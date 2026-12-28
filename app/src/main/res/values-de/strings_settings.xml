@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">Löschung %1$s</string>
     <string name="storage_summary_keep">Bleiben bis zum Löschen</string>
 
-    <string name="language_packs_note">Anrufe werden mit dem ausgewählten Modell transkribiert. Lösche die Modelle, die du nicht nutzt, um Speicherplatz freizugeben.</string>
-    <string name="pack_multilingual_short">Mehrsprachig</string>
+    <string name="language_packs_note">Anrufe werden in der ausgewählten Sprache transkribiert. Manche Sprachen teilen sich ein Modell und brauchen nur einen Download. Lösche die Modelle, die du nicht nutzt, um Speicherplatz freizugeben.</string>
     <string name="transcripts_summary_missing">%1$s, nicht geladen</string>
 
     <string name="summaries_summary_needs_model">Modell erforderlich</string>

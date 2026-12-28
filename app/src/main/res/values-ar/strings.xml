@@ -128,7 +128,6 @@
     <string name="offer_manual">لا يتم تسجيل المكالمات إلا حسب اختيارك. يمكنك النقر على \"تسجيل\" لتسجيل هذه المكالمة.</string>
     <string name="action_record">تسجيل</string>
     <string name="pack_download">تنزيل</string>
-    <string name="pack_multilingual">متعدد اللغات</string>
     <string name="empty_title">لا توجد تسجيلات بعد</string>
     <string name="day_today">اليوم</string>
     <string name="day_yesterday">أمس</string>
@@ -234,7 +233,6 @@
     <string name="language_packs">اللغة</string>
     <string name="language_pick_title">لغة نموذج الكلام</string>
     <string name="language_other">لغة أخرى</string>
-    <string name="languages_info">اللغات في هذا النموذج</string>
     <plurals name="languages_title">
         <item quantity="zero">%d لغة</item>
         <item quantity="one">%d لغة</item>
@@ -245,17 +243,8 @@
     </plurals>
     <string name="intro_replay">عرض المقدمة مرة أخرى</string>
     <string name="intro_replay_hint">جولة قصيرة في ما يفعله ShizuTalk</string>
-    <plurals name="pack_multilingual_long">
-        <item quantity="zero">متعدد اللغات (%d لغة أوروبية)</item>
-        <item quantity="one">متعدد اللغات (%d لغة أوروبية)</item>
-        <item quantity="two">متعدد اللغات (%d لغة أوروبية)</item>
-        <item quantity="few">متعدد اللغات (%d لغات أوروبية)</item>
-        <item quantity="many">متعدد اللغات (%d لغة أوروبية)</item>
-        <item quantity="other">متعدد اللغات (%d لغة أوروبية)</item>
-    </plurals>
     <string name="pack_installed">تم التنزيل · %1$s</string>
     <string name="pack_size">تنزيل بحجم %1$s</string>
-    <string name="pack_too_big">يحتاج إلى ذاكرة أكبر مما في هذا الهاتف</string>
     <string name="pack_delete">حذف</string>
     <string name="pack_download_short">تنزيل</string>
     <string name="section_summaries">الملخّصات</string>
@@ -275,7 +264,7 @@
     <string name="about_updates">التحديثات والملاحظات</string>
     <string name="about_updates_hint">الإصدارات الجديدة والإبلاغ عن الأخطاء على GitHub</string>
     <string name="about_credits">تم إنشاؤه باستخدام</string>
-    <string name="about_credits_text">Shizuku (Apache-2.0) · التقاط المكالمات مقتبس من scrcpy (Apache-2.0) · sherpa-onnx (Apache-2.0) · tinyasr (GPL-3.0) · BoringSSL (Apache-2.0) · llama.cpp (MIT) · LAME (LGPL) · نماذج الكلام: NVIDIA Parakeet وFastConformer (CC BY 4.0)، ivrit.ai Zipformer (CC BY 4.0)، Sber GigaAM (MIT)، Moondream Parakeet Ultra (CC BY 4.0)، Reson8 Rumble-2-Flash (Apache-2.0)، Third Intelligence Haas-ja (Apache-2.0) · TinyASR (GPL-3.0) · Gemma, Qwen (Apache-2.0) · BGE-M3 (MIT) · Gemini Nano عبر ML Kit</string>
+    <string name="about_credits_text">Shizuku (Apache-2.0) · التقاط المكالمات مقتبس من scrcpy (Apache-2.0) · tinyasr (GPL-3.0) · BoringSSL (Apache-2.0) · llama.cpp (MIT) · LAME (LGPL) · نماذج الكلام: TinyASR (GPL-3.0) · Gemma, Qwen (Apache-2.0) · BGE-M3 (MIT) · Gemini Nano عبر ML Kit</string>
     <string name="about_licenses">التراخيص</string>
     <string name="about_licenses_hint">برامج الجهات الخارجية ونماذج الكلام</string>
     <string name="about_law">قوانين التسجيل</string>

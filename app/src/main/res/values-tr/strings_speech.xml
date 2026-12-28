@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pack_update_available">Güncelleme var · %1$s</string>
-    <string name="pack_update">Güncelle</string>
-    <string name="transcripts_summary_update">%1$s, güncelleme var</string>
     <string name="pack_delete_shared_title">Konuşma modeli silinsin mi?</string>
     <string name="pack_delete_shared_text">%1$s aynı konuşma modelini kullanır, bu yüzden silmek bu dillerin hepsini kaldırır.</string>
+    <string name="language_search">Dil ara</string>
+    <string name="language_none">Eşleşen dil yok</string>
 </resources>

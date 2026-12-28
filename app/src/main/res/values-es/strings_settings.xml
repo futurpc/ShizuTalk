@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">Se borran %1$s</string>
     <string name="storage_summary_keep">Sin borrado automático</string>
 
-    <string name="language_packs_note">Las llamadas se transcriben con el modelo seleccionado. Borra los que no uses para liberar espacio.</string>
-    <string name="pack_multilingual_short">Multilingüe</string>
+    <string name="language_packs_note">Las llamadas se transcriben en el idioma seleccionado. Algunos idiomas comparten un modelo, así que basta con una descarga. Borra los modelos que no uses para liberar espacio.</string>
     <string name="transcripts_summary_missing">%1$s, no descargado</string>
 
     <string name="summaries_summary_needs_model">Sin modelo de resumen</string>

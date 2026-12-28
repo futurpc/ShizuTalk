@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">تُحذف %1$s</string>
     <string name="storage_summary_keep">محفوظة حتى الحذف اليدوي</string>
 
-    <string name="language_packs_note">يتم تحويل المكالمات إلى نص باستخدام النموذج المحدد. يمكنك حذف النماذج غير المستخدمة لتوفير مساحة.</string>
-    <string name="pack_multilingual_short">متعدد اللغات</string>
+    <string name="language_packs_note">يتم تحويل المكالمات إلى نص باللغة المحددة. تشترك بعض اللغات في نموذج واحد، لذا يكفيها تنزيل واحد. يمكنك حذف النماذج غير المستخدمة لتوفير مساحة.</string>
     <string name="transcripts_summary_missing">%1$s، لم يتم التنزيل</string>
 
     <string name="summaries_summary_needs_model">يلزم نموذج التلخيص</string>

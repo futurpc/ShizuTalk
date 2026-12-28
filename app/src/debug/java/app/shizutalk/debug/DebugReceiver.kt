@@ -164,7 +164,7 @@ class DebugReceiver : BroadcastReceiver() {
                 "queued ${model.id}"
             }
             "DOWNLOAD_PACK" -> {
-                val pack = SpeechPack.byId(intent.getStringExtra("pack") ?: "", null) ?: error("unknown pack")
+                val pack = SpeechPack.byId(intent.getStringExtra("pack") ?: "") ?: error("unknown pack")
                 CallService.download(context, pack)
                 "queued ${pack.id}"
             }

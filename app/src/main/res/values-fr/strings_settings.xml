@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">Supprimés %1$s</string>
     <string name="storage_summary_keep">Suppression manuelle</string>
 
-    <string name="language_packs_note">Les appels sont transcrits avec le modèle sélectionné. Supprimez ceux que vous n\'utilisez pas pour libérer de l\'espace.</string>
-    <string name="pack_multilingual_short">Multilingue</string>
+    <string name="language_packs_note">Les appels sont transcrits dans la langue sélectionnée. Certaines langues partagent un modèle : un seul téléchargement suffit. Supprimez les modèles que vous n\'utilisez pas pour libérer de l\'espace.</string>
     <string name="transcripts_summary_missing">%1$s, non téléchargé</string>
 
     <string name="summaries_summary_needs_model">Modèle de résumé requis</string>

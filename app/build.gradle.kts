@@ -24,8 +24,8 @@ android {
 
         minSdk = 34
         targetSdk = 37
-        versionCode = 31
-        versionName = "2.15"
+        versionCode = 32
+        versionName = "2.16"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += "arm64-v8a" }
         externalNativeBuild {
@@ -93,7 +93,6 @@ android {
             useLegacyPackaging = false
 
             excludes += listOf(
-                "**/libsherpa-onnx-c-api.so", "**/libsherpa-onnx-cxx-api.so",
                 "**/libggml-cpu-android_armv8.2_1.so", "**/libggml-cpu-android_armv9.*.so",
                 "lib/armeabi-v7a/**", "lib/x86/**", "lib/x86_64/**",
             )
@@ -173,7 +172,6 @@ dependencies {
     implementation(libs.shizuku.api)
     implementation(libs.shizuku.provider)
     implementation(libs.boringssl)
-    implementation(files("libs/sherpa-onnx-2.0.3-8ef94900-arm64.aar"))
     implementation(libs.genai.prompt)
     implementation(libs.media3.exoplayer)
     implementation(libs.media3.session)

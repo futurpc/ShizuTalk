@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">Dihapus %1$s</string>
     <string name="storage_summary_keep">Disimpan sampai dihapus</string>
 
-    <string name="language_packs_note">Panggilan dibuatkan transkrip dengan model yang dipilih. Hapus model yang tidak Anda gunakan untuk mengosongkan ruang.</string>
-    <string name="pack_multilingual_short">Multibahasa</string>
+    <string name="language_packs_note">Panggilan ditranskripsikan dalam bahasa yang dipilih. Beberapa bahasa memakai satu model, jadi cukup satu kali download. Hapus model yang tidak Anda gunakan untuk mengosongkan ruang.</string>
     <string name="transcripts_summary_missing">%1$s, belum didownload</string>
 
     <string name="summaries_summary_needs_model">Perlu model ringkasan</string>

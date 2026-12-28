@@ -16,7 +16,7 @@
     <string name="onb_modes_title">Hangi aramalar, siz seçin</string>
     <string name="onb_modes_body">Hangi aramaların otomatik olarak kaydedileceğini seçin: kişiler, kişilerinizde olmayan numaralar veya gizli numaralar, gelen veya giden. Diğer aramaları Kaydet düğmesiyle kaydedin.</string>
     <string name="onb_language_title">Kendi dilinizde transkriptler</string>
-    <string name="onb_language_body">İngilizce, İbranice, Almanca, Rusça, Arapça, Hintçe, Endonezce, Japonca, Türkçe veya 25 Avrupa dili arasından seçin. Konuşma modeli bir kez indirilir ve çevrimdışı çalışır.</string>
+    <string name="onb_language_body">Türkçe, İngilizce ve İbraniceden Hintçe, Çince ve Japoncaya kadar 75 dil arasından seçin. Konuşma modeli bir kez indirilir ve çevrimdışı çalışır.</string>
 
     <string name="onb_demo_name">Mehmet Kaya</string>
     <string name="onb_demo_contact">Zeynep</string>

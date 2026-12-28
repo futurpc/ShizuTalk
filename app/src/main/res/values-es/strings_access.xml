@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">Con Wi-Fi, toca Emparejar. Activa Depuración inalámbrica, ábrela y toca Emparejar dispositivo con código de sincronización. Luego escribe el código en la notificación de ShizuTalk.</string>
     <string name="built_in_pair">Emparejar</string>
     <string name="built_in_start">Iniciar</string>
-    <string name="built_in_start_text">Emparejado, pero detenido. Conéctate a una red Wi-Fi y toca Iniciar. Hay que volver a iniciarlo cada vez que reinicies el teléfono.</string>
+    <string name="built_in_start_text">Emparejado, pero detenido. Conéctate a una red Wi-Fi y toca Iniciar.</string>
     <string name="built_in_ready_text">En ejecución. La depuración por USB queda activada, porque sin ella Android detiene el acceso para grabar al desconectarse el Wi-Fi.</string>
     <string name="built_in_auto">Iniciar tras un reinicio</string>
     <string name="built_in_auto_hint">Se inicia solo en las redes Wi-Fi donde ya lo has usado. ShizuTalk activa la depuración inalámbrica un momento y evita que Android olvide los dispositivos emparejados al cabo de una semana. Esto afecta a todos los ordenadores emparejados con este teléfono. Al desactivarlo, se deshace.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">Emparejamiento de la depuración inalámbrica</string>
     <string name="nothing_opens_this">Ninguna app de este teléfono puede abrir esto.</string>
     <string name="built_in_state_running">En ejecución</string>
-    <string name="built_in_state_stopped">Detenido. Hay que volver a iniciarlo cada vez que reinicies el teléfono.</string>
+    <string name="built_in_state_stopped">Detenido.</string>
     <string name="built_in_state_not_paired">Aún no está emparejado con este teléfono</string>
     <string name="built_in_note_not_running">El acceso para grabar está detenido. Conéctate a una red Wi-Fi y toca Iniciar para que ShizuTalk pueda grabar tus llamadas.</string>
     <string name="built_in_note_not_paired">ShizuTalk aún no está emparejado con la depuración inalámbrica de este teléfono. Abre ShizuTalk para terminar la configuración.</string>

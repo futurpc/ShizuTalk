@@ -70,8 +70,10 @@ object AppLanguage {
 
     fun chosen(context: Context): Int = indexOf(manager(context)?.applicationLocales?.takeUnless { it.isEmpty }?.get(0))
 
+    fun phoneLocales(context: Context): List<Locale> = manager(context)?.systemLocales?.asList().orEmpty()
+
     fun device(context: Context): Language {
-        val system = manager(context)?.systemLocales?.asList().orEmpty()
+        val system = phoneLocales(context)
         return languages.getOrNull(indexOf(resolve(system, supported(context)))) ?: languages[0]
     }
 

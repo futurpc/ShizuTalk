@@ -16,7 +16,7 @@
     <string name="onb_modes_title">Você escolhe quais ligações</string>
     <string name="onb_modes_body">Escolha quais ligações são gravadas automaticamente: contatos, números fora dos seus contatos ou números ocultos, recebidas ou realizadas. Grave qualquer outra ligação com o botão Gravar.</string>
     <string name="onb_language_title">Transcrições no seu idioma</string>
-    <string name="onb_language_body">Escolha inglês, hebraico, alemão, russo, árabe, hindi, indonésio, japonês, turco ou 25 idiomas europeus. O modelo de voz é baixado uma vez e funciona off-line.</string>
+    <string name="onb_language_body">Escolha entre 75 idiomas, de português, inglês e hebraico a hindi, chinês e japonês. O modelo de voz é baixado uma vez e funciona off-line.</string>
 
     <string name="onb_demo_name">Marcos Silva</string>
     <string name="onb_demo_contact">Júlia</string>

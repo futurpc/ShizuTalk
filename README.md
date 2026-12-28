@@ -25,7 +25,7 @@ No root, no account. Your calls stay on the phone unless you turn on Google Driv
 Android does not let regular apps hear calls, and built-in recorders announce themselves, work in few countries or keep transcripts for the newest phones. ShizuTalk takes another route:
 
 - **Both sides, on their own channels**, so the transcript knows who said what.
-- **Offline transcripts** in 31 languages: English, Hebrew, Arabic, Russian, Hindi, Japanese, Turkish, Indonesian and 23 more European ones.
+- **Offline transcripts** in 75 languages, from English, Spanish and Hebrew to Hindi, Chinese and Japanese.
 - **Summaries on the phone:** one sentence with the key details, plus a few words in the call list.
 - **You choose which calls:** contacts, other numbers and hidden numbers, incoming and outgoing, with always and never exceptions, and which apps' calls (WhatsApp, Meet and others) are recorded, separately for a work profile.
 - **Any other call** can be recorded from the notification or from an optional floating button, both on the lock screen too. The button is allowed in one tap.
@@ -72,7 +72,7 @@ flowchart LR
 |---|---|
 | Phone | Pixel 8 or newer, Android 14 or newer. Other phones may work but are not tested. |
 | Recording access | Either Shizuku 13 or newer, started with **wireless debugging** (not root) and started again after every reboot, or the built-in way, which needs Wi-Fi to pair and to start, and keeps USB debugging on. Before uninstalling, switch to Shizuku in Settings: that puts back the debugging settings ShizuTalk changed, which a removed app can't do. |
-| Transcripts | One speech model, 33 MB to 640 MB depending on the language. |
+| Transcripts | One speech model, 32 to 42 MB depending on the language. |
 | Summaries | Gemini Nano on Pixel 9 and newer (not with an unlocked bootloader), or an optional download: Gemma 4 E2B (2.6 GB) or Qwen3.5 2B (1.6 GB), best with 6 GB of memory or more. |
 | AI search | An optional 417 MB download. |
 
@@ -90,16 +90,49 @@ The APK's signing certificate SHA-256:
 
 ## Languages
 
-The app is in 12 languages; pick one in ShizuTalk under Settings > Appearance > Language. Transcripts use these models:
+The app is in 12 languages; pick one in ShizuTalk under Settings > Appearance > Language. Transcripts use the [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) models (GPL-3.0), 32 to 42 MB each. You pick the language of your calls, and languages in the same row share one download:
 
-| Model | Languages | Download | License |
-|---|---|---|---|
-| [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | Arabic, English, German, Hebrew, Hindi, Indonesian, Polish, Turkish, Ukrainian | 33 to 40 MB each | GPL-3.0 |
-| [Parakeet Ultra](https://huggingface.co/moondream/parakeet-ultra), Moondream's training of [NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | 25 European languages | 640 MB | CC BY 4.0 |
-| [GigaAM v4](https://huggingface.co/ai-sage/GigaAM-v4) | Russian and English | 236 MB | MIT |
-| [Haas-ja v1.0](https://huggingface.co/third-intelligence/Haas-ja-v1.0) | Japanese | 629 MB | Apache-2.0 |
+| Download | Languages |
+|---|---|
+| 35 MB | English, Russian, Ukrainian |
+| 34 MB | Spanish, Italian, Portuguese |
+| 34 MB | French, German |
+| 40 MB | Hebrew |
+| 33 MB | Arabic |
+| 34 MB | Hindi, Marathi, Urdu |
+| 33 MB | Indonesian, Malay |
+| 41 MB | Japanese |
+| 33 MB | Turkish, Azerbaijani |
+| 34 MB | Polish, Czech, Slovak |
+| 40 MB | Dutch, Swedish, Norwegian (Bokmål and Nynorsk), Danish, Icelandic, Afrikaans |
+| 39 MB | Bulgarian, Serbian (Cyrillic and Latin), Croatian, Bosnian, Slovenian, Macedonian |
+| 39 MB | Romanian, Albanian |
+| 40 MB | Hungarian, Finnish, Estonian |
+| 38 MB | Greek |
+| 39 MB | Lithuanian, Latvian |
+| 39 MB | Belarusian |
+| 39 MB | Georgian, Armenian |
+| 40 MB | Kazakh, Kyrgyz |
+| 40 MB | Tatar, Bashkir |
+| 36 MB | Uzbek (Latin and Cyrillic) |
+| 39 MB | Turkmen |
+| 39 MB | Tajik |
+| 39 MB | Mongolian |
+| 38 MB | Persian |
+| 39 MB | Kurdish (Kurmanji and Sorani) |
+| 39 MB | Amharic |
+| 38 MB | Bengali |
+| 40 MB | Gujarati, Punjabi, Sinhala, Odia, Assamese |
+| 41 MB | Tamil, Telugu, Kannada, Malayalam |
+| 39 MB | Thai, Lao |
+| 39 MB | Vietnamese |
+| 32 MB | Khmer |
+| 38 MB | Burmese |
+| 40 MB | Korean |
+| 39 MB | Chinese (Simplified and Traditional) |
+| 42 MB | Cantonese |
 
-Models come from pinned Hugging Face commits, except Qwen3.5 2B, which comes from this project's releases. All are checked against their SHA-256. If you downloaded an earlier model for your language, it keeps working until you tap Update in Settings. Summaries follow the language of the call. AI search uses one model for all languages.
+Models come from pinned Hugging Face commits, except Qwen3.5 2B, which comes from this project's releases. All are checked against their SHA-256. Summaries follow the language of the call. AI search uses one model for all languages.
 
 ## Privacy
 
@@ -115,11 +148,11 @@ In some places everyone on a call must agree to be recorded. Follow the law wher
 
 ## Status
 
-Version 2.15 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Two parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, and Wi-Fi calls on Samsung phones. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
+Version 2.16 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Two parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, and Wi-Fi calls on Samsung phones. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
 
 ## Building
 
-You need macOS or Linux, JDK 17 or newer, the Android SDK (compile SDK 37, NDK 27.0.12077973, CMake 3.22.1), Git, and Rust with the `aarch64-linux-android` target. The first build downloads the pinned tinyasr source from GitHub and compiles it. `app/libs` holds the sherpa-onnx library that the project's own CI built from commit [`8ef9490`](https://github.com/k2-fsa/sherpa-onnx/commit/8ef949004858c96a01d2e951b9711d23e237abf7), cut down to arm64 (SHA-256 `229fd341acf70c0e97e014f9a5612d5e13039993dcbab05de4bbf469632a9983`).
+You need macOS or Linux, JDK 17 or newer, the Android SDK (compile SDK 37, NDK 27.0.12077973, CMake 3.22.1), Git, and Rust with the `aarch64-linux-android` target. The first build downloads the pinned tinyasr source from GitHub and compiles it.
 
 ```bash
 git clone --recurse-submodules https://github.com/yogevx/ShizuTalk
@@ -136,7 +169,7 @@ Release builds are signed only when a `signing.properties` file with `storeFile`
 - [Shizuku](https://github.com/RikkaApps/Shizuku) (Apache-2.0) for shell-level access without root
 - [BoringSSL](https://github.com/google/boringssl) (Apache-2.0) for pairing with the phone's wireless debugging
 - Call capture adapted from [scrcpy](https://github.com/Genymobile/scrcpy) (Apache-2.0)
-- [tinyasr](https://github.com/dkaraush/tinyasr) (GPL-3.0) and [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0) for on-device speech recognition
+- [tinyasr](https://github.com/dkaraush/tinyasr) (GPL-3.0) for on-device speech recognition
 - [ML Kit GenAI Prompt API](https://developers.google.com/ml-kit/genai/prompt/android) for Gemini Nano
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT), [Gemma 4 E2B](https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF) (Apache-2.0) and [Qwen3.5 2B](https://huggingface.co/Qwen/Qwen3.5-2B) (Apache-2.0) for summaries with a downloaded model
 - [BGE-M3](https://huggingface.co/BAAI/bge-m3) (MIT) for AI search, also with llama.cpp

@@ -16,7 +16,7 @@
     <string name="onb_modes_title">Anda yang memilih panggilannya</string>
     <string name="onb_modes_body">Pilih panggilan mana yang direkam otomatis: kontak, nomor yang tidak ada di kontak, atau nomor tersembunyi, masuk atau keluar. Rekam panggilan lainnya dengan tombol Rekam.</string>
     <string name="onb_language_title">Transkrip dalam bahasa Anda</string>
-    <string name="onb_language_body">Pilih bahasa Inggris, Ibrani, Jerman, Rusia, Arab, Hindi, Indonesia, Jepang, Turki, atau 25 bahasa Eropa. Model ucapan didownload sekali dan berfungsi secara offline.</string>
+    <string name="onb_language_body">Pilih dari 75 bahasa, mulai dari Indonesia, Inggris, dan Ibrani hingga Hindi, Tionghoa, dan Jepang. Model ucapan didownload sekali dan berfungsi secara offline.</string>
 
     <string name="onb_demo_name">Budi Santoso</string>
     <string name="onb_demo_contact">Rina</string>

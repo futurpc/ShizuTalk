@@ -20,7 +20,16 @@ object SpeechGate {
         "אה", "אהה", "אמ", "אמם", "הממ", "ממ", "מממ",
     )
 
-    fun words(text: String): Int = wordRe.findAll(text).count()
+    private val unspaced = setOf(
+        Character.UnicodeScript.HAN, Character.UnicodeScript.HIRAGANA, Character.UnicodeScript.KATAKANA,
+        Character.UnicodeScript.THAI, Character.UnicodeScript.LAO, Character.UnicodeScript.KHMER, Character.UnicodeScript.MYANMAR,
+    )
+
+    fun words(text: String): Int {
+        val letters = text.codePoints().filter { Character.isLetter(it) && Character.UnicodeScript.of(it) in unspaced }.count().toInt()
+        val spaced = wordRe.findAll(text).count { m -> m.value.codePoints().noneMatch { Character.UnicodeScript.of(it) in unspaced } }
+        return spaced + (letters + 1) / 2
+    }
 
     fun words(t: Transcript): Int = t.segments.sumOf { words(it.text) }
 

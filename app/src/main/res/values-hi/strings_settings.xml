@@ -16,8 +16,7 @@
     <string name="storage_summary_delete">%1$s मिटती हैं</string>
     <string name="storage_summary_keep">आपके मिटाने तक रखी जाती हैं</string>
 
-    <string name="language_packs_note">कॉल चुने गए मॉडल से ट्रांसक्राइब होती हैं। जगह खाली करने के लिए, जिन मॉडल का आप इस्तेमाल नहीं करते उन्हें मिटा दें।</string>
-    <string name="pack_multilingual_short">बहुभाषी</string>
+    <string name="language_packs_note">कॉल चुनी गई भाषा में ट्रांसक्राइब होती हैं। कुछ भाषाएं एक ही मॉडल इस्तेमाल करती हैं, इसलिए उनके लिए एक ही डाउनलोड काफ़ी है। जगह खाली करने के लिए, जिन मॉडल का आप इस्तेमाल नहीं करते उन्हें मिटा दें।</string>
     <string name="transcripts_summary_missing">%1$s, डाउनलोड नहीं है</string>
 
     <string name="summaries_summary_needs_model">सारांश मॉडल चाहिए</string>

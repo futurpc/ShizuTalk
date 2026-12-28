@@ -16,7 +16,7 @@
     <string name="onb_modes_title">אילו שיחות? ההחלטה שלך</string>
     <string name="onb_modes_body">אפשר לבחור אילו שיחות יוקלטו אוטומטית: אנשי קשר, מספרים שלא באנשי הקשר או מספרים חסויים, נכנסות או יוצאות. כל שיחה אחרת אפשר להקליט עם הלחצן \"הקלטה\".</string>
     <string name="onb_language_title">תמלילים בשפה שלך</string>
-    <string name="onb_language_body">אפשר לבחור אנגלית, עברית, גרמנית, רוסית, ערבית, הינדי, אינדונזית, יפנית, טורקית או 25 שפות אירופיות. מודל הדיבור יורד פעם אחת ועובד בלי אינטרנט.</string>
+    <string name="onb_language_body">אפשר לבחור מתוך 75 שפות, מעברית, אנגלית וערבית ועד הינדי, סינית ויפנית. מודל הדיבור יורד פעם אחת ועובד בלי אינטרנט.</string>
 
     <string name="onb_demo_name">יוסי לוי</string>
     <string name="onb_demo_contact">דנה</string>

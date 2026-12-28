@@ -13,7 +13,7 @@
     <string name="built_in_pair_text">Kablosuz ağa bağlıyken Eşle\'ye dokunun. Kablosuz hata ayıklamayı açın, içine girin ve Eşleme kodu ile cihaz eşle\'ye dokunun. Ardından kodu ShizuTalk bildirimine yazın.</string>
     <string name="built_in_pair">Eşle</string>
     <string name="built_in_start">Başlat</string>
-    <string name="built_in_start_text">Eşlendi, ancak çalışmıyor. Kablosuz ağa bağlanın ve Başlat\'a dokunun. Telefon her yeniden başlatıldığında tekrar başlatılması gerekir.</string>
+    <string name="built_in_start_text">Eşlendi, ancak çalışmıyor. Kablosuz ağa bağlanın ve Başlat\'a dokunun.</string>
     <string name="built_in_ready_text">Çalışıyor. USB hata ayıklaması açık kalır, çünkü kapalıyken Android kablosuz bağlantı kesildiğinde kayıt erişimini durdurur.</string>
     <string name="built_in_auto">Yeniden başlatmadan sonra başlat</string>
     <string name="built_in_auto_hint">Bunu daha önce kullandığınız kablosuz ağlarda kendiliğinden başlar. ShizuTalk kablosuz hata ayıklamayı kısa süreliğine açar ve Android\'in eşlenen cihazları bir hafta sonra unutmasını engeller. Bu, bu telefonla eşlenen tüm bilgisayarlar için geçerlidir. Bunu kapatmak değişikliği geri alır.</string>
@@ -43,7 +43,7 @@
     <string name="channel_pairing">Kablosuz hata ayıklama eşlemesi</string>
     <string name="nothing_opens_this">Bu telefondaki hiçbir uygulama bunu açamıyor.</string>
     <string name="built_in_state_running">Çalışıyor</string>
-    <string name="built_in_state_stopped">Çalışmıyor. Telefon her yeniden başlatıldığında tekrar başlatılması gerekir.</string>
+    <string name="built_in_state_stopped">Çalışmıyor.</string>
     <string name="built_in_state_not_paired">Henüz bu telefonla eşlenmedi</string>
     <string name="built_in_note_not_running">Kayıt erişimi çalışmıyor. ShizuTalk\'ın aramalarınızı kaydedebilmesi için kablosuz ağa bağlanın ve Başlat\'a dokunun.</string>
     <string name="built_in_note_not_paired">ShizuTalk henüz bu telefonun kablosuz hata ayıklamasıyla eşlenmedi. Kurulumu tamamlamak için ShizuTalk\'ı açın.</string>

@@ -5,6 +5,8 @@ import android.app.Service
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
 import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
@@ -113,6 +115,25 @@ class CallService : Service() {
 
         fun headlines(context: Context, ids: List<String>) {
             if (ids.isNotEmpty()) send(context, Intent(ACTION_HEADLINES).putExtra(EXTRA_IDS, ids.toTypedArray()))
+        }
+
+        fun transcribeMissed(context: Context) {
+            val settings = Settings.get(context)
+            if (!settings.autoTranscribe || !Speech.isInstalled(context, Speech.pack(context))) return
+            val since = Speech.missedSince(System.currentTimeMillis(), settings.packLostAt)
+            CallStore.calls.value
+                .filter { !it.inProgress && !it.audioDeleted && it.transcript == JobState.NONE && it.durationMs > 0 && (it.imported || it.endedAt > since) }
+                .forEach { process(context, it.id, transcribe = true, summarize = settings.autoSummarize) }
+            settings.packLostAt = 0L
+        }
+
+        fun replaceLostPack(context: Context) {
+            val settings = Settings.get(context)
+            val pack = Speech.pack(context)
+            if (settings.packLostAt == 0L || !settings.autoTranscribe || Speech.isInstalled(context, pack)) return
+            val net = context.getSystemService(ConnectivityManager::class.java)
+            val caps = runCatching { net?.activeNetwork?.let(net::getNetworkCapabilities) }.getOrNull()
+            if (caps?.hasCapability(NetworkCapabilities.NET_CAPABILITY_NOT_METERED) == true) download(context, pack)
         }
 
         fun download(context: Context, pack: SpeechPack) = send(context, Intent(ACTION_DOWNLOAD).putExtra(EXTRA_PACK, pack.id))
@@ -294,7 +315,7 @@ class CallService : Service() {
                 }
             }
             ACTION_DOWNLOAD -> {
-                val pack = SpeechPack.byId(intent.getStringExtra(EXTRA_PACK) ?: "", null)
+                val pack = SpeechPack.byId(intent.getStringExtra(EXTRA_PACK) ?: "")
                 if (pack != null && !Jobs.running.value.containsKey(pack.jobKey())) enqueue(Work.Download(pack)) else stopIfIdle()
             }
             else -> stopIfIdle()
@@ -547,6 +568,7 @@ class CallService : Service() {
                     if (!processing) showRaw(getString(R.string.notif_downloading_pack), f)
                 }, { false })
             }
+            if (Settings.get(this).packLostAt > 0) transcribeMissed(this)
         } catch (t: Throwable) {
             Notifications.problem(this, getString(R.string.problem_download), t.shownText(this))
         } finally {
