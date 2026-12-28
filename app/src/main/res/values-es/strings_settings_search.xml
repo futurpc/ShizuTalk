@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">Buscar en la configuración</string>
+    <string name="settings_search_recent">Búsquedas recientes</string>
+    <string name="settings_search_start">Encuentra un ajuste</string>
+    <string name="settings_search_start_text">Busca por el nombre de un ajuste o por lo que hace.</string>
+    <string name="settings_search_none">Ningún ajuste coincide</string>
+    <string name="settings_search_none_text">Prueba con otra palabra.</string>
+</resources>

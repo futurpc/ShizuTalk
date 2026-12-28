@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">रिकॉर्डिंग की क्वालिटी</string>
+    <string name="quality_format">फ़ॉर्मैट</string>
+    <string name="format_opus_hint">सुझाया गया: MP3 के मुकाबले आधे तक छोटा, और बोली उतनी ही साफ़। रिकॉर्डिंग को किसी भी ऐप में खोलने के लिए MP3 चुनें।</string>
+    <string name="format_aac_hint">हर प्लेयर और एडिटर में चलती है। फ़ाइलें करीब दोगुनी बड़ी होती हैं।</string>
+    <string name="quality_level">क्वालिटी</string>
+    <string name="quality_small">छोटी</string>
+    <string name="quality_standard">स्टैंडर्ड</string>
+    <string name="quality_high">हाई</string>
+    <string name="quality_size">हर घंटे की कॉल के लिए करीब %1$s।</string>
+    <string name="quality_channels">दोनों तरफ़ की आवाज़</string>
+    <string name="channels_stereo">स्टीरियो</string>
+    <string name="channels_mono">मोनो</string>
+    <string name="channels_stereo_hint">आप और दूसरा व्यक्ति अलग चैनलों पर, ताकि ट्रांसक्रिप्ट में पता रहे कि किसने क्या कहा।</string>
+    <string name="channels_mono_hint">छोटी फ़ाइलों के लिए दोनों तरफ़ की आवाज़ एक ही चैनल में मिला दी जाती है। ट्रांसक्रिप्ट में यह पता नहीं चलता कि कौन बोला।</string>
+    <string name="quality_next_call">बदलाव अगली कॉल से लागू होते हैं।</string>
+    <string name="rules_always">हमेशा रिकॉर्ड करें</string>
+    <string name="rules_never">कभी रिकॉर्ड न करें</string>
+    <string name="rules_number">फ़ोन नंबर</string>
+    <string name="rules_add">जोड़ें</string>
+    <string name="rules_remove">हटाएं</string>
+    <string name="vibrate_title">रिकॉर्डिंग शुरू और बंद होने पर वाइब्रेट करें</string>
+    <string name="vibrate_hint">शुरू होने पर एक छोटा वाइब्रेशन, रुकने पर दो।</string>
+</resources>

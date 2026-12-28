@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">クリップを共有</string>
+    <string name="share_m4a">M4A で共有</string>
+    <string name="trim">トリミング</string>
+    <string name="clip_title">クリップを共有</string>
+    <string name="trim_title">録音をトリミング</string>
+    <string name="range_hint">両端をドラッグするか、行をタップして範囲を選びます。</string>
+    <string name="range_length">%1$s を選択中</string>
+    <string name="range_lines">行</string>
+    <string name="range_preview">この部分を再生</string>
+    <string name="range_stop">停止</string>
+    <string name="clip_with_text">選択した行をテキストとして追加</string>
+    <string name="clip_as_m4a">M4A で共有</string>
+    <string name="clip_share">クリップを共有</string>
+    <string name="clip_working">クリップを作成しています</string>
+    <string name="trim_keep">この部分だけを残す</string>
+    <string name="trim_remove">この部分を削除</string>
+    <string name="trim_keep_title">この部分だけを残しますか？</string>
+    <string name="trim_remove_title">この部分を削除しますか？</string>
+    <string name="trim_keep_text">%1$s より前と %2$s より後の部分が録音から削除され、文字起こしもそれに合わせてカットされます。この操作は元に戻せません。</string>
+    <string name="trim_remove_text">%1$s～%2$s の部分が録音から削除され、文字起こしもそれに合わせてカットされ、要約は消去されます。この操作は元に戻せません。</string>
+    <string name="trim_copy_note">フォルダ内のコピーは変更されません。</string>
+    <string name="trim_keep_confirm">この部分を残す</string>
+    <string name="trim_remove_confirm">削除</string>
+    <string name="trim_working">トリミングしています</string>
+    <string name="edit_failed">処理に失敗したため、何も変更されていません。</string>
+    <string name="m4a_text">M4A はほとんどのスマートフォンやパソコンで再生できます。</string>
+    <string name="m4a_together">双方をまとめる</string>
+    <string name="m4a_separate">双方を左右の耳に分ける</string>
+    <string name="m4a_working">M4A を作成しています</string>
+    <string name="m4a_share">共有</string>
+    <string name="clip_text_header">%1$s、%2$s～%3$s</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">Speicher</string>
+    <string name="section_privacy_security">Datenschutz und Sicherheit</string>
+    <string name="section_setup">Shizuku und Einrichtung</string>
+    <string name="settings_audio">Audio und Vibration</string>
+    <string name="settings_recordings">Aufnahmen</string>
+    <string name="settings_more">Mehr</string>
+    <string name="settings_good_to_know">Gut zu wissen</string>
+    <string name="settings_after_each_call">Nach jedem Anruf</string>
+    <string name="settings_when_you_ask">Auf Wunsch</string>
+
+    <string name="storage_used">Belegter Speicher</string>
+    <string name="bin_open">Papierkorb öffnen</string>
+    <string name="storage_summary_used">%1$s belegt</string>
+    <string name="storage_summary_delete">Löschung %1$s</string>
+    <string name="storage_summary_keep">Bleiben bis zum Löschen</string>
+
+    <string name="language_packs_note">Anrufe werden mit dem ausgewählten Modell transkribiert. Lösche die Modelle, die du nicht nutzt, um Speicherplatz freizugeben.</string>
+    <string name="pack_multilingual_short">Mehrsprachig</string>
+    <string name="transcripts_summary_missing">%1$s, nicht geladen</string>
+
+    <string name="summaries_summary_needs_model">Modell erforderlich</string>
+
+    <string name="notify_about">Benachrichtigen bei</string>
+    <string name="notify_summary_one">Eine pro Anruf</string>
+    <string name="notify_summary_each">Eine pro Schritt</string>
+    <string name="notify_summary_all">Alle an</string>
+    <string name="notify_summary_none">Alle aus</string>
+    <string name="notify_summary_some">%1$d von %2$d an</string>
+
+    <string name="privacy_summary_lock_off">App-Sperre aus</string>
+    <string name="privacy_summary_lock_now">Sperrt sofort</string>
+    <string name="privacy_summary_lock_1m">Sperrt nach 1 Minute</string>
+    <string name="privacy_summary_lock_5m">Sperrt nach 5 Minuten</string>
+    <string name="privacy_summary_hidden">In Übersicht verborgen</string>
+
+    <string name="setup_open">Einrichtungsschritte</string>
+    <plurals name="setup_open_hint">
+        <item quantity="one">%1$d von %2$d erledigt. Berechtigungen, Akku und Sprachmodell.</item>
+        <item quantity="other">%1$d von %2$d erledigt. Berechtigungen, Akku und Sprachmodell.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku läuft</string>
+    <string name="setup_summary_no_permission">Shizuku nicht zugelassen</string>
+    <string name="setup_summary_not_running">Shizuku läuft nicht</string>
+    <string name="setup_summary_not_installed">Shizuku nicht installiert</string>
+    <string name="setup_summary_too_old">Shizuku braucht Update</string>
+    <string name="setup_summary_done">Alles eingerichtet</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="one">%1$d von %2$d Schritt erledigt</item>
+        <item quantity="other">%1$d von %2$d Schritten erledigt</item>
+    </plurals>
+
+    <string name="about_summary_version">Version %1$s</string>
+    <string name="about_summary_update">Update verfügbar</string>
+</resources>

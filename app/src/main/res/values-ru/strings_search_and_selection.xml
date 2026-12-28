@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">Категория</string>
+    <string name="selection_backup">На Диск</string>
+    <string name="selection_download">Скачать</string>
+    <string name="selection_more">Ещё</string>
+    <string name="search_open">Поиск</string>
+    <string name="search_hint">Поиск по звонкам и расшифровкам</string>
+    <string name="search_clear">Очистить</string>
+    <string name="search_close">Закрыть поиск</string>
+    <string name="search_start_title">Поиск по всему</string>
+    <string name="search_start_text">Имена, номера, описания, сводки и каждое слово, сказанное в ваших звонках.</string>
+    <string name="search_none">Нет подходящих звонков</string>
+    <string name="search_none_text">Попробуйте сократить запрос или сбросить фильтр.</string>
+    <plurals name="search_count">
+        <item quantity="one">%d звонок</item>
+        <item quantity="few">%d звонка</item>
+        <item quantity="many">%d звонков</item>
+        <item quantity="other">%d звонков</item>
+    </plurals>
+    <string name="filter_contact">Контакт</string>
+    <string name="filter_length">Длительность</string>
+    <string name="filter_date">Дата</string>
+    <string name="filter_category">Категория</string>
+    <string name="filter_direction">Направление</string>
+    <string name="filter_clear_all">Сбросить фильтры</string>
+    <string name="filter_incoming">Входящие</string>
+    <string name="filter_outgoing">Исходящие</string>
+    <string name="filter_any">Все</string>
+    <string name="filter_apply">Применить</string>
+    <string name="filter_length_title">Длительность звонка</string>
+    <string name="filter_length_range">От %1$s до %2$s</string>
+    <string name="filter_length_over">Больше %1$s</string>
+    <string name="filter_length_under">Меньше %1$s</string>
+    <plurals name="filter_minutes">
+        <item quantity="one">%d мин</item>
+        <item quantity="few">%d мин</item>
+        <item quantity="many">%d мин</item>
+        <item quantity="other">%d мин</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ мин</string>
+    <string name="filter_date_range">С %1$s по %2$s</string>
+    <string name="match_transcript">%1$s, %2$s</string>
+    <string name="match_transcript_at">В расшифровке на %1$s</string>
+    <string name="match_summary">В сводке</string>
+    <string name="match_description">В описании</string>
+    <string name="match_category">Категория</string>
+    <string name="match_name">Имя</string>
+    <string name="match_number">Номер</string>
+    <string name="row_own_note">Есть ваша заметка</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="one">Удалить и %d закреплённый звонок?</item>
+        <item quantity="few">Удалить и %d закреплённых звонка?</item>
+        <item quantity="many">Удалить и %d закреплённых звонков?</item>
+        <item quantity="other">Удалить и %d закреплённых звонков?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="one">Вы выбрали %d звонок.</item>
+        <item quantity="few">Вы выбрали %d звонка.</item>
+        <item quantity="many">Вы выбрали %d звонков.</item>
+        <item quantity="other">Вы выбрали %d звонков.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="one">%d из них закреплён.</item>
+        <item quantity="few">%d из них закреплены.</item>
+        <item quantity="many">%d из них закреплены.</item>
+        <item quantity="other">%d из них закреплены.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="one">Закреплён %d выбранный звонок.</item>
+        <item quantity="few">Закреплены все %d выбранных звонка.</item>
+        <item quantity="many">Закреплены все %d выбранных звонков.</item>
+        <item quantity="other">Закреплены все %d выбранных звонков.</item>
+    </plurals>
+    <string name="delete_pinned_keep">Кроме закреплённых</string>
+    <string name="delete_pinned_all">Удалить все</string>
+</resources>

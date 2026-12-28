@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">Storage</string>
+    <string name="section_privacy_security">Privacy and security</string>
+    <string name="section_setup">Shizuku and setup</string>
+    <string name="settings_audio">Audio and vibration</string>
+    <string name="settings_recordings">Recordings</string>
+    <string name="settings_more">More</string>
+    <string name="settings_good_to_know">Good to know</string>
+    <string name="settings_after_each_call">After each call</string>
+    <string name="settings_when_you_ask">When you ask</string>
+
+    <string name="storage_used">Space used</string>
+    <string name="bin_open">Open the recycle bin</string>
+    <string name="storage_summary_used">%1$s used</string>
+    <string name="storage_summary_delete">Deleted %1$s</string>
+    <string name="storage_summary_keep">Kept until you delete them</string>
+
+    <string name="language_packs_note">Calls are transcribed with the selected model. Delete the ones you do not use to free space.</string>
+    <string name="pack_multilingual_short">Multilingual</string>
+    <string name="transcripts_summary_missing">%1$s, not downloaded</string>
+
+    <string name="summaries_summary_needs_model">Needs the summary model</string>
+
+    <string name="notify_about">Notify me about</string>
+    <string name="notify_summary_one">One per call</string>
+    <string name="notify_summary_each">One per step</string>
+    <string name="notify_summary_all">All on</string>
+    <string name="notify_summary_none">All off</string>
+    <string name="notify_summary_some">%1$d of %2$d on</string>
+
+    <string name="privacy_summary_lock_off">App lock off</string>
+    <string name="privacy_summary_lock_now">Locks right away</string>
+    <string name="privacy_summary_lock_1m">Locks after 1 minute</string>
+    <string name="privacy_summary_lock_5m">Locks after 5 minutes</string>
+    <string name="privacy_summary_hidden">Hidden from recents</string>
+
+    <string name="setup_open">Setup steps</string>
+    <plurals name="setup_open_hint">
+        <item quantity="one">%1$d of %2$d done. Permissions, battery and the speech model.</item>
+        <item quantity="other">%1$d of %2$d done. Permissions, battery and the speech model.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku running</string>
+    <string name="setup_summary_no_permission">Shizuku needs permission</string>
+    <string name="setup_summary_not_running">Shizuku not running</string>
+    <string name="setup_summary_not_installed">Shizuku not installed</string>
+    <string name="setup_summary_too_old">Shizuku needs an update</string>
+    <string name="setup_summary_done">Setup complete</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="one">%1$d of %2$d step done</item>
+        <item quantity="other">%1$d of %2$d steps done</item>
+    </plurals>
+
+    <string name="about_summary_version">Version %1$s</string>
+    <string name="about_summary_update">Update available</string>
+</resources>

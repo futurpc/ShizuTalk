@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">قائمة المكالمات</string>
+    <string name="swipe_right">التمرير لليمين</string>
+    <string name="swipe_left">التمرير لليسار</string>
+    <string name="swipe_pin">تثبيت أو إلغاء التثبيت</string>
+    <string name="swipe_backup">نسخ احتياطي إلى Drive</string>
+    <string name="swipe_backup_off">متاح عند تفعيل النسخ الاحتياطي على Google Drive</string>
+    <string name="swipe_off">متوقّف</string>
+    <string name="swipe_deleted">تم نقل المكالمة إلى سلة المحذوفات</string>
+    <string name="undo">تراجع</string>
+</resources>

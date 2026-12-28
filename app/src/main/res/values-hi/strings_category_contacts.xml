@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">नियम</string>
+    <string name="category_rules_text">इनमें से किसी एक नियम से मेल खाने वाली नई कॉल अपने आप इस कैटगरी में आ जाती हैं।</string>
+    <string name="category_rule_contacts">इनमें से एक संपर्क काफ़ी है।</string>
+    <string name="category_rule_only_contacts">इनमें से एक संपर्क काफ़ी है। सिर्फ़ संपर्कों वाले नियम में, हर संपर्क एक ही कैटगरी में हो सकता है।</string>
+    <string name="category_rule_remove_title">यह नियम हटाएं?</string>
+    <string name="category_add_rule">नियम जोड़ें</string>
+    <string name="category_rule_new">नया नियम</string>
+    <string name="category_rule_edit">नियम बदलें</string>
+    <string name="category_rule_text">कॉल को यहां चुनी गई हर बात से मेल खाना चाहिए।</string>
+    <string name="category_rule_words">कॉल में बोले गए शब्द</string>
+    <string name="category_rule_words_hint">शब्दों को कॉमा से अलग करें। इनमें से एक भी काफ़ी है। ट्रांसक्रिप्ट तैयार होने पर इनकी जांच होती है।</string>
+    <plurals name="category_add_earlier">
+        <item quantity="one">पहले की %d कॉल जोड़ें</item>
+        <item quantity="other">पहले की %d कॉल जोड़ें</item>
+    </plurals>
+    <string name="category_rule_apps">फ़ोन या ऐप</string>
+    <string name="category_rule_phone">फ़ोन कॉल</string>
+</resources>

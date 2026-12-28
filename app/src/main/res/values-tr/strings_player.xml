@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">Oynatma</string>
+    <string name="player_speed">Hız</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">Sessizliği atla</string>
+    <string name="player_split_sides">Her taraf ayrı kulakta</string>
+    <string name="player_split_sides_hint">Kapalıyken iki kişiyi de iki kulağınızda duyarsınız. Kaydedilen dosyalarda taraflar ayrı tutulur, bu yüzden diğer oynatıcılar onları ayırır.</string>
+    <string name="player_even_sides">İki tarafın sesini dengele</string>
+    <string name="player_earpiece">Kulağınıza tuttuğunuzda ahizeden çal</string>
+    <string name="player_back">10 saniye geri</string>
+    <string name="player_forward">10 saniye ileri</string>
+    <string name="playback_channel">Oynatma</string>
+</resources>

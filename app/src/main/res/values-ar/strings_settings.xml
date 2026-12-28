@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">مساحة التخزين</string>
+    <string name="section_privacy_security">الخصوصية والأمان</string>
+    <string name="section_setup">Shizuku والإعداد</string>
+    <string name="settings_audio">الصوت والاهتزاز</string>
+    <string name="settings_recordings">التسجيلات</string>
+    <string name="settings_more">المزيد</string>
+    <string name="settings_good_to_know">معلومات مفيدة</string>
+    <string name="settings_after_each_call">بعد كل مكالمة</string>
+    <string name="settings_when_you_ask">عند الطلب</string>
+
+    <string name="storage_used">المساحة المستخدمة</string>
+    <string name="bin_open">فتح سلة المحذوفات</string>
+    <string name="storage_summary_used">المستخدم: %1$s</string>
+    <string name="storage_summary_delete">تُحذف %1$s</string>
+    <string name="storage_summary_keep">محفوظة حتى الحذف اليدوي</string>
+
+    <string name="language_packs_note">يتم تحويل المكالمات إلى نص باستخدام النموذج المحدد. يمكنك حذف النماذج غير المستخدمة لتوفير مساحة.</string>
+    <string name="pack_multilingual_short">متعدد اللغات</string>
+    <string name="transcripts_summary_missing">%1$s، لم يتم التنزيل</string>
+
+    <string name="summaries_summary_needs_model">يلزم نموذج التلخيص</string>
+
+    <string name="notify_about">إشعاري عن</string>
+    <string name="notify_summary_one">إشعار لكل مكالمة</string>
+    <string name="notify_summary_each">إشعار لكل خطوة</string>
+    <string name="notify_summary_all">الكل مفعّل</string>
+    <string name="notify_summary_none">الكل متوقّف</string>
+    <string name="notify_summary_some">%1$d من %2$d مفعّلة</string>
+
+    <string name="privacy_summary_lock_off">قفل التطبيق متوقّف</string>
+    <string name="privacy_summary_lock_now">يُقفل فورًا</string>
+    <string name="privacy_summary_lock_1m">يُقفل بعد دقيقة</string>
+    <string name="privacy_summary_lock_5m">يُقفل بعد 5 دقائق</string>
+    <string name="privacy_summary_hidden">مخفي من التطبيقات الحديثة</string>
+
+    <string name="setup_open">خطوات الإعداد</string>
+    <plurals name="setup_open_hint">
+        <item quantity="zero">تم إكمال %1$d من %2$d. الأذونات والبطارية ونموذج الكلام.</item>
+        <item quantity="one">تم إكمال %1$d من %2$d. الأذونات والبطارية ونموذج الكلام.</item>
+        <item quantity="two">تم إكمال %1$d من %2$d. الأذونات والبطارية ونموذج الكلام.</item>
+        <item quantity="few">تم إكمال %1$d من %2$d. الأذونات والبطارية ونموذج الكلام.</item>
+        <item quantity="many">تم إكمال %1$d من %2$d. الأذونات والبطارية ونموذج الكلام.</item>
+        <item quantity="other">تم إكمال %1$d من %2$d. الأذونات والبطارية ونموذج الكلام.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku يعمل</string>
+    <string name="setup_summary_no_permission">Shizuku يحتاج إلى إذن</string>
+    <string name="setup_summary_not_running">Shizuku لا يعمل</string>
+    <string name="setup_summary_not_installed">Shizuku غير مثبّت</string>
+    <string name="setup_summary_too_old">يجب تحديث Shizuku</string>
+    <string name="setup_summary_done">اكتمل الإعداد</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="zero">اكتملت %1$d من %2$d خطوة</item>
+        <item quantity="one">اكتملت %1$d من %2$d خطوة</item>
+        <item quantity="two">اكتملت %1$d من %2$d خطوة</item>
+        <item quantity="few">اكتملت %1$d من %2$d خطوات</item>
+        <item quantity="many">اكتملت %1$d من %2$d خطوة</item>
+        <item quantity="other">اكتملت %1$d من %2$d خطوة</item>
+    </plurals>
+
+    <string name="about_summary_version">الإصدار %1$s</string>
+    <string name="about_summary_update">يتوفّر تحديث</string>
+</resources>

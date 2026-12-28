@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">Compartir un fragmento</string>
+    <string name="share_m4a">Compartir como M4A</string>
+    <string name="trim">Recortar</string>
+    <string name="clip_title">Compartir un fragmento</string>
+    <string name="trim_title">Recortar la grabación</string>
+    <string name="range_hint">Arrastra los dos extremos o toca líneas para elegirlas.</string>
+    <string name="range_length">Selección: %1$s</string>
+    <string name="range_lines">Líneas</string>
+    <string name="range_preview">Reproducir esta parte</string>
+    <string name="range_stop">Detener</string>
+    <string name="clip_with_text">Agregar estas líneas como texto</string>
+    <string name="clip_as_m4a">Compartir como M4A</string>
+    <string name="clip_share">Compartir fragmento</string>
+    <string name="clip_working">Creando el fragmento</string>
+    <string name="trim_keep">Conservar solo esta parte</string>
+    <string name="trim_remove">Quitar esta parte</string>
+    <string name="trim_keep_title">¿Conservar solo esta parte?</string>
+    <string name="trim_remove_title">¿Quitar esta parte?</string>
+    <string name="trim_keep_text">Todo lo que está antes de %1$s y después de %2$s se borra de la grabación, y la transcripción se recorta para que coincida. Esta acción no se puede deshacer.</string>
+    <string name="trim_remove_text">Lo que va de %1$s a %2$s se borra de la grabación, la transcripción se recorta para que coincida y se borra el resumen. Esta acción no se puede deshacer.</string>
+    <string name="trim_copy_note">La copia que está en tu carpeta no cambia.</string>
+    <string name="trim_keep_confirm">Conservar solo</string>
+    <string name="trim_remove_confirm">Quitar</string>
+    <string name="trim_working">Recortando</string>
+    <string name="edit_failed">No funcionó, así que no se cambió nada.</string>
+    <string name="m4a_text">M4A se reproduce en casi cualquier teléfono o computadora.</string>
+    <string name="m4a_together">Ambas voces juntas</string>
+    <string name="m4a_separate">Cada voz en un oído</string>
+    <string name="m4a_working">Creando el M4A</string>
+    <string name="m4a_share">Compartir</string>
+    <string name="clip_text_header">%1$s, de %2$s a %3$s</string>
+</resources>

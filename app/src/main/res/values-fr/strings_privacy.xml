@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">Verrouillage de l\'application</string>
+    <string name="lock_hint">Demande votre empreinte digitale, votre visage ou le verrouillage de l\'écran pour ouvrir ShizuTalk. Les notifications n\'indiquent plus qui a appelé ni ce qui a été dit.</string>
+    <string name="lock_unavailable">Configurez d\'abord un verrouillage de l\'écran sur votre téléphone.</string>
+    <string name="lock_after">Verrouiller après</string>
+    <string name="lock_after_now">Immédiatement</string>
+    <string name="lock_after_1m">1 minute en arrière-plan</string>
+    <string name="lock_after_5m">5 minutes en arrière-plan</string>
+    <string name="hide_recents">Masquer dans les applications récentes</string>
+    <string name="hide_recents_hint">Masque l\'aperçu dans les applications récentes. Cela bloque aussi les captures d\'écran de ShizuTalk.</string>
+    <string name="lock_prompt_title">Déverrouiller ShizuTalk</string>
+    <string name="lock_screen_title">ShizuTalk est verrouillé</string>
+    <string name="lock_screen_text">Les appels sont toujours enregistrés lorsque l\'application est verrouillée.</string>
+    <string name="lock_unlock">Déverrouiller</string>
+    <string name="lock_notification_text">Un appel est prêt. Déverrouillez ShizuTalk pour le voir.</string>
+</resources>

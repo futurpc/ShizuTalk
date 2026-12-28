@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">حفظ كملف نصي</string>
+    <string name="text_file_saved">تم حفظ الملف النصي</string>
+    <string name="text_file_failed">تعذّر حفظ الملف النصي</string>
+</resources>

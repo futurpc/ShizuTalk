@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">説明を編集</string>
+    <string name="description">説明</string>
+    <string name="description_hint">空欄のままにすると、要約の後に説明が自動で作成されます。</string>
+</resources>

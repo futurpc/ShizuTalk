@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filter_pinned">Disematkan</string>
+    <string name="filter_empty_incoming">Belum ada panggilan masuk</string>
+    <string name="filter_empty_outgoing">Belum ada panggilan keluar</string>
+    <string name="filter_empty_pinned">Belum ada panggilan yang disematkan</string>
+    <string name="filter_empty_pinned_text">Tekan lama panggilan, lalu pilih Sematkan untuk menyimpannya di sini.</string>
+</resources>

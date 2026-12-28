@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">البحث بالذكاء الاصطناعي</string>
+    <string name="ai_search_hint">يعثر على المكالمة من موضوعها، حتى إذا لم تتذكر الكلمات. يبقى كل شيء على هاتفك.</string>
+    <string name="ai_search_offer">اعثر على المكالمة من موضوعها، حتى إذا لم تتذكر الكلمات. تنزيل واحد بحجم %1$s، ويبقى كل شيء على هاتفك.</string>
+    <string name="ai_search_closest">أقرب المكالمات</string>
+    <string name="ai_search_failed">لا يمكن تشغيل البحث بالذكاء الاصطناعي الآن</string>
+    <string name="ai_search_failed_text">حاول مرة أخرى بعد دقيقة.</string>
+    <string name="ai_search_busy_text">ShizuTalk مشغول بمكالمة أو نص مكالمة أو ملخص. يبدأ البحث تلقائيًا عند الانتهاء.</string>
+    <string name="ai_search_memory_text">ذاكرة هاتفك منخفضة. أغلق بعض التطبيقات ليبدأ البحث تلقائيًا.</string>
+    <string name="ai_search_model_text">لم يتم تحميل نموذج البحث بالذكاء الاصطناعي. احذفه من الإعدادات ضمن البحث بالذكاء الاصطناعي ثم نزّله مرة أخرى.</string>
+    <string name="notif_downloading_search_model">جارٍ تنزيل نموذج البحث بالذكاء الاصطناعي</string>
+    <string name="problem_download_search_model">تعذّر تنزيل نموذج البحث بالذكاء الاصطناعي</string>
+    <string name="ai_search_model">نموذج البحث بالذكاء الاصطناعي</string>
+    <string name="ai_search_model_note">عند إيقاف البحث بالذكاء الاصطناعي يبقى النموذج على هاتفك. حذف النموذج يوفر المساحة، ويمكنك تنزيله مرة أخرى في أي وقت.</string>
+    <string name="ai_search_on">مفعّل</string>
+    <string name="ai_search_off">متوقف</string>
+    <string name="ai_search_none">لم يتم التنزيل</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="zero">جارٍ تجهيز %1$d من %2$d مكالمة</item>
+        <item quantity="one">جارٍ تجهيز %1$d من %2$d مكالمة</item>
+        <item quantity="two">جارٍ تجهيز %1$d من %2$d مكالمة</item>
+        <item quantity="few">جارٍ تجهيز %1$d من %2$d مكالمات</item>
+        <item quantity="many">جارٍ تجهيز %1$d من %2$d مكالمة</item>
+        <item quantity="other">جارٍ تجهيز %1$d من %2$d مكالمة</item>
+    </plurals>
+    <string name="ai_search_all_dates">البحث في كل التواريخ</string>
+</resources>

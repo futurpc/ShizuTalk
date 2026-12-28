@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">App-Sperre</string>
+    <string name="lock_hint">Zum Öffnen von ShizuTalk nach deinem Fingerabdruck, deinem Gesicht oder deiner Displaysperre fragen. Benachrichtigungen zeigen dann nicht mehr, wer angerufen hat und was gesagt wurde.</string>
+    <string name="lock_unavailable">Richte zuerst eine Displaysperre auf deinem Smartphone ein.</string>
+    <string name="lock_after">Sperren nach</string>
+    <string name="lock_after_now">Sofort</string>
+    <string name="lock_after_1m">1 Minute im Hintergrund</string>
+    <string name="lock_after_5m">5 Minuten im Hintergrund</string>
+    <string name="hide_recents">In der App-Übersicht ausblenden</string>
+    <string name="hide_recents_hint">Die Vorschau in der App-Übersicht leeren. Dadurch werden auch Screenshots von ShizuTalk blockiert.</string>
+    <string name="lock_prompt_title">ShizuTalk entsperren</string>
+    <string name="lock_screen_title">ShizuTalk ist gesperrt</string>
+    <string name="lock_screen_text">Anrufe werden weiter aufgenommen, während die App gesperrt ist.</string>
+    <string name="lock_unlock">Entsperren</string>
+    <string name="lock_notification_text">Ein Anruf ist fertig. Entsperre ShizuTalk, um ihn anzusehen.</string>
+</resources>

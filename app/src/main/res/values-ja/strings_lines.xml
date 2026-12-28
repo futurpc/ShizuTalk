@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">下に行を追加</string>
+    <string name="line_add_title">行を追加</string>
+    <string name="line_add">追加</string>
+    <string name="line_deleted">行を削除しました</string>
+    <string name="line_added">行を追加しました</string>
+    <string name="line_copy">コピー</string>
+    <plurals name="lines_deleted">
+        <item quantity="other">%d 行を削除しました</item>
+    </plurals>
+</resources>

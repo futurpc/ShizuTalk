@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">Google Drive कनेक्ट करें</string>
+    <string name="drive_connect_hint">अपनी कॉल का बैकअप अपनी Google Drive में लें। ShizuTalk सिर्फ़ वही फ़ाइलें देख सकता है जो वह खुद वहां रखता है।</string>
+    <string name="drive_connecting">कनेक्ट हो रहा है…</string>
+    <string name="drive_connected">कनेक्ट है</string>
+    <string name="drive_needs_reconnect">Google आपसे फिर से कनेक्ट करने को कह रहा है। फिर से कनेक्ट करने के लिए टैप करें।</string>
+    <string name="drive_backup">रिकॉर्डिंग का बैकअप लें</string>
+    <string name="drive_backup_hint">रिकॉर्डिंग, ट्रांसक्रिप्ट और सारांश आपकी Drive के ShizuTalk फ़ोल्डर में जाते हैं। हर कॉल उसकी रिकॉर्डिंग और एक छोटी विवरण फ़ाइल के रूप में सेव होती है, ताकि उसे किसी भी फ़ोन पर वापस लाया जा सके। ट्रांसक्रिप्ट और सारांश एक टेक्स्ट फ़ाइल में भी सेव होते हैं, जिसे आप पढ़ सकते हैं।</string>
+    <string name="drive_wifi">सिर्फ़ Wi-Fi पर</string>
+    <string name="drive_charging">सिर्फ़ चार्ज होते समय</string>
+    <string name="drive_pinned">सिर्फ़ पिन की गई कॉल</string>
+    <string name="drive_pinned_hint">बाकी कॉल सिर्फ़ इसी फ़ोन पर रहती हैं।</string>
+    <string name="drive_on_phone">इस फ़ोन पर</string>
+    <string name="drive_keep">फ़ोन पर भी एक कॉपी रखें</string>
+    <string name="drive_keep_hint">रिकॉर्डिंग यहां रहती हैं और Drive में भी होती हैं।</string>
+    <string name="drive_remove">अपलोड के बाद फ़ोन से हटाएं</string>
+    <string name="drive_remove_hint">जगह खाली होती है। ट्रांसक्रिप्ट और सारांश यहीं रहते हैं, और रिकॉर्डिंग Drive से चलती हैं।</string>
+    <string name="drive_now">अभी बैकअप लें</string>
+    <string name="drive_last">पिछला बैकअप %1$s</string>
+    <string name="drive_never">अभी तक कोई बैकअप नहीं</string>
+    <plurals name="drive_pending">
+        <item quantity="one">%d कॉल बाकी है</item>
+        <item quantity="other">%d कॉल बाकी हैं</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="one">%d कॉल का बैकअप नहीं हो सका, फिर से कोशिश करने के लिए टैप करें</item>
+        <item quantity="other">%d कॉल का बैकअप नहीं हो सका, फिर से कोशिश करने के लिए टैप करें</item>
+    </plurals>
+    <string name="drive_waiting_wifi">Wi-Fi का इंतज़ार है</string>
+    <string name="drive_waiting_network">कनेक्शन का इंतज़ार है</string>
+    <string name="drive_waiting_charging">फ़ोन के चार्ज होने का इंतज़ार है</string>
+    <string name="drive_waiting_soon">जल्द शुरू होगा</string>
+    <string name="drive_running">बैकअप हो रहा है, %2$d में से %1$d</string>
+    <string name="drive_failed">पिछला बैकअप पूरा नहीं हुआ: %1$s</string>
+    <string name="drive_restore">Drive से कॉल वापस लाएं</string>
+    <string name="drive_restore_hint">आपकी Drive की वे कॉल जो इस फ़ोन पर नहीं हैं</string>
+    <string name="drive_restore_title">अपनी कॉल वापस लाएं?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="one">आपकी Google Drive की %d कॉल इस फ़ोन पर नहीं है। उसका ट्रांसक्रिप्ट और सारांश तुरंत वापस आ जाते हैं, और रिकॉर्डिंग Drive से चलती है। आप उसे कभी भी फ़ोन पर डाउनलोड कर सकते हैं।</item>
+        <item quantity="other">आपकी Google Drive की %d कॉल इस फ़ोन पर नहीं हैं। उनके ट्रांसक्रिप्ट और सारांश तुरंत वापस आ जाते हैं, और रिकॉर्डिंग Drive से चलती हैं। आप उनमें से किसी को भी कभी भी फ़ोन पर डाउनलोड कर सकते हैं।</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="one">आपकी Drive की %d कॉल इस फ़ोन के रीसायकल बिन में है। वह आपकी कॉल में वापस आ जाएगी।</item>
+        <item quantity="other">आपकी Drive की %d कॉल इस फ़ोन के रीसायकल बिन में हैं। वे आपकी कॉल में वापस आ जाएंगी।</item>
+    </plurals>
+    <string name="drive_restore_confirm">उन्हें वापस लाएं</string>
+    <string name="drive_not_now">अभी नहीं</string>
+    <string name="drive_restore_none">आपकी Drive की सभी कॉल पहले से यहां हैं।</string>
+    <string name="drive_checking">आपकी Drive देखी जा रही है…</string>
+    <string name="drive_restoring">कॉल वापस लाई जा रही हैं, %2$d में से %1$d</string>
+    <plurals name="drive_restored">
+        <item quantity="one">%d कॉल वापस लाई गई।</item>
+        <item quantity="other">%d कॉल वापस लाई गईं।</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="one">%d को पढ़ा नहीं जा सका।</item>
+        <item quantity="other">%d को पढ़ा नहीं जा सका।</item>
+    </plurals>
+    <string name="drive_disconnect">डिस्कनेक्ट करें</string>
+    <string name="drive_disconnect_title">Google Drive डिस्कनेक्ट करें?</string>
+    <string name="drive_disconnect_text">बैकअप रुक जाएंगे। जो कॉल पहले से आपकी Drive में हैं, वे वहीं रहेंगी। जो कॉल सिर्फ़ Drive में हैं, उन्हें फिर से कनेक्ट करने तक चलाया नहीं जा सकेगा।</string>
+    <string name="drive_disconnect_failed">ShizuTalk ने आपकी Drive का इस्तेमाल बंद कर दिया है, लेकिन उसकी पहुंच हटाने के लिए Google से संपर्क नहीं हो सका। आप इसे अपने Google खाते में, सुरक्षा में जाकर हटा सकते हैं।</string>
+    <string name="drive_delete_note">ShizuTalk में कॉल मिटाने से वह आपकी Drive से नहीं मिटती।</string>
+    <string name="drive_error_connect">Google Drive से कनेक्ट नहीं हो सका (%1$s)।</string>
+    <string name="drive_error_unavailable">इस फ़ोन पर Google से साइन इन उपलब्ध नहीं है।</string>
+    <string name="drive_error_full">आपकी Google Drive भर गई है।</string>
+    <string name="drive_error_auth">सेटिंग, स्टोरेज में जाकर Google Drive फिर से कनेक्ट करें।</string>
+    <string name="drive_error_missing">यह रिकॉर्डिंग अब आपकी Google Drive में नहीं है।</string>
+    <string name="drive_error_save">रिकॉर्डिंग फ़ोन पर सेव नहीं हो सकी।</string>
+    <string name="drive_reconnect_title">Google Drive फिर से कनेक्ट करें</string>
+    <string name="drive_reconnect_text">जब तक आप Google Drive फिर से कनेक्ट नहीं करते, ShizuTalk आपकी कॉल का बैकअप नहीं ले सकता।</string>
+    <string name="drive_full_title">Google Drive भर गई है</string>
+    <string name="drive_full_text">ShizuTalk नई कॉल का बैकअप नहीं ले सकता। अपनी Drive में जगह खाली करें।</string>
+    <string name="drive_in">Google Drive में</string>
+    <string name="drive_only">सिर्फ़ Google Drive में</string>
+    <string name="drive_fetching">Google Drive से लाया जा रहा है</string>
+    <string name="drive_download">फ़ोन पर डाउनलोड करें</string>
+    <string name="drive_downloading">फ़ोन पर डाउनलोड हो रहा है</string>
+    <string name="drive_connect_to_play">यह रिकॉर्डिंग चलाने के लिए सेटिंग में Google Drive कनेक्ट करें।</string>
+    <string name="drive_try_again">फिर से कोशिश करें</string>
+    <string name="drive_summary_on">Drive में बैकअप</string>
+    <plurals name="drive_backing_up">
+        <item quantity="one">%d कॉल का बैकअप हो रहा है</item>
+        <item quantity="other">%d कॉल का बैकअप हो रहा है</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="one">%d कॉल का बैकअप लिया जाएगा</item>
+        <item quantity="other">%d कॉल का बैकअप लिया जाएगा</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="one">%d कॉल फ़ोन पर डाउनलोड हो रही है</item>
+        <item quantity="other">%d कॉल फ़ोन पर डाउनलोड हो रही हैं</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="one">%d कॉल अब फ़ोन पर है।</item>
+        <item quantity="other">%d कॉल अब फ़ोन पर हैं।</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="one">%d कॉल डाउनलोड नहीं हो सकी।</item>
+        <item quantity="other">%d कॉल डाउनलोड नहीं हो सकीं।</item>
+    </plurals>
+    <string name="drive_text_duration">अवधि: %1$s</string>
+    <string name="drive_text_category">कैटगरी: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="one">%d कॉल सिर्फ़ Drive में है, इसलिए शेयर नहीं हुई।</item>
+        <item quantity="other">%d कॉल सिर्फ़ Drive में हैं, इसलिए शेयर नहीं हुईं।</item>
+    </plurals>
+</resources>

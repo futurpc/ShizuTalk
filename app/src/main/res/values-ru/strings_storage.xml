@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">Годы</string>
+    <string name="auto_delete_unit">Единица</string>
+    <string name="storage_place_section">Место хранения</string>
+    <string name="storage_place_title">Где хранятся записи</string>
+    <string name="storage_place_app">В ShizuTalk</string>
+    <string name="storage_place_app_hint">Конфиденциально. Открыть их может только ShizuTalk.</string>
+    <string name="storage_place_app_summary">В ShizuTalk. Конфиденциально. Открыть их может только ShizuTalk.</string>
+    <string name="storage_place_folder">В выбранной папке</string>
+    <string name="storage_place_folder_hint">Другие приложения с доступом к папке смогут видеть и воспроизводить их.</string>
+    <string name="storage_place_in_folder">В %1$s. Другие приложения с доступом к этой папке могут видеть и воспроизводить их.</string>
+    <string name="storage_folder_unknown">вашей папке</string>
+    <string name="storage_change_folder">Выбрать другую папку</string>
+    <string name="storage_change_folder_hint">Новые звонки будут сохраняться туда. Записи, которые уже находятся в %1$s, останутся там.</string>
+    <string name="storage_move_title">Перенести и ваши записи?</string>
+    <plurals name="storage_move_text">
+        <item quantity="one">Новые звонки будут сохраняться в %1$s. В ShizuTalk у вас %2$d запись. Перенести туда же?</item>
+        <item quantity="few">Новые звонки будут сохраняться в %1$s. В ShizuTalk у вас %2$d записи. Перенести туда же?</item>
+        <item quantity="many">Новые звонки будут сохраняться в %1$s. В ShizuTalk у вас %2$d записей. Перенести туда же?</item>
+        <item quantity="other">Новые звонки будут сохраняться в %1$s. В ShizuTalk у вас %2$d записей. Перенести туда же?</item>
+    </plurals>
+    <string name="storage_move_confirm">Перенести</string>
+    <string name="storage_move_only_new">Только новые</string>
+    <string name="storage_back_title">Вернуть записи?</string>
+    <plurals name="storage_back_text">
+        <item quantity="one">%2$d запись находится в %1$s. Вернуть в ShizuTalk или оставить в папке? ShizuTalk может воспроизводить записи прямо из папки.</item>
+        <item quantity="few">%2$d записи находятся в %1$s. Вернуть в ShizuTalk или оставить в папке? ShizuTalk может воспроизводить записи прямо из папки.</item>
+        <item quantity="many">%2$d записей находятся в %1$s. Вернуть в ShizuTalk или оставить в папке? ShizuTalk может воспроизводить записи прямо из папки.</item>
+        <item quantity="other">%2$d записей находятся в %1$s. Вернуть в ShizuTalk или оставить в папке? ShizuTalk может воспроизводить записи прямо из папки.</item>
+    </plurals>
+    <string name="storage_back_confirm">Вернуть</string>
+    <string name="storage_back_leave">Оставить там</string>
+    <string name="storage_moving_to_folder">Перенос записей в вашу папку: %1$d из %2$d</string>
+    <string name="storage_moving_to_app">Возврат записей: %1$d из %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="one">Перенесена %d запись.</item>
+        <item quantity="few">Перенесены %d записи.</item>
+        <item quantity="many">Перенесено %d записей.</item>
+        <item quantity="other">Перенесено %d записей.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="one">Не удалось перенести %d запись, она осталась на прежнем месте.</item>
+        <item quantity="few">Не удалось перенести %d записи, они остались на прежнем месте.</item>
+        <item quantity="many">Не удалось перенести %d записей, они остались на прежнем месте.</item>
+        <item quantity="other">Не удалось перенести %d записей, они остались на прежнем месте.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="one">Перенести сюда оставшуюся %d запись</item>
+        <item quantity="few">Перенести сюда оставшиеся %d записи</item>
+        <item quantity="many">Перенести сюда оставшиеся %d записей</item>
+        <item quantity="other">Перенести сюда оставшиеся %d записей</item>
+    </plurals>
+    <string name="storage_move_rest_hint">Записаны до выбора папки, поэтому всё ещё в ShizuTalk.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="one">Вернуть %d запись в ShizuTalk</item>
+        <item quantity="few">Вернуть %d записи в ShizuTalk</item>
+        <item quantity="many">Вернуть %d записей в ShizuTalk</item>
+        <item quantity="other">Вернуть %d записей в ShizuTalk</item>
+    </plurals>
+    <string name="storage_back_rest_hint">Пока в вашей папке. ShizuTalk воспроизводит их оттуда.</string>
+    <string name="storage_audio_missing">Записи больше нет в её папке. Возможно, её переместили или удалили в другом приложении. Расшифровка и сводка сохранены.</string>
+    <string name="storage_audio_unreadable">Не удаётся открыть запись. Возможно, её переместили или удалили в другом приложении.</string>
+</resources>

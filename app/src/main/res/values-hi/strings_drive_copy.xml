@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">फ़ोन से हटाएं</string>
+    <string name="drive_remove_copy_title">इस फ़ोन से हटाएं?</string>
+    <string name="drive_remove_copy_text">रिकॉर्डिंग आपके Google Drive में रहती है और वहीं से चलती है। ट्रांसक्रिप्ट और सारांश इसी फ़ोन पर रहते हैं।</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">%d रिकॉर्डिंग फ़ोन से हटाई गई।</item>
+        <item quantity="other">%d रिकॉर्डिंग फ़ोन से हटाई गईं।</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d रिकॉर्डिंग फ़ोन पर ही रही, क्योंकि Google Drive में उसकी कॉपी की जांच नहीं हो सकी।</item>
+        <item quantity="other">%d रिकॉर्डिंग फ़ोन पर ही रहीं, क्योंकि Google Drive में उनकी कॉपी की जांच नहीं हो सकी।</item>
+    </plurals>
+</resources>

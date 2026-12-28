@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">%1$s-Anruf</string>
+    <string name="call_apps_section">Apps</string>
+    <string name="call_apps_title">Anrufe in Apps</string>
+    <string name="call_apps_all">Alle Apps folgen deiner Auswahl</string>
+    <string name="call_apps_off">Nie aufgenommen: %1$s</string>
+    <string name="call_apps_list">Anrufe aufnehmen in</string>
+    <string name="call_apps_hint">Anrufe in diesen Apps haben keine Telefonnummer und werden deshalb wie andere Anrufe ohne Nummer aufgenommen. Schaltest du eine App aus, werden ihre Anrufe nie aufgenommen und es wird keine Aufnahmetaste angeboten.</string>
+    <string name="call_apps_unsure">Wenn ein Anruf beginnt, prüft ShizuTalk, in welcher App er läuft. Lässt sich das nicht erkennen, folgt der Anruf wie gewohnt deiner Auswahl.</string>
+    <string name="call_apps_empty">Keine Anruf-Apps gefunden</string>
+    <string name="call_apps_empty_hint">Apps zum Telefonieren wie WhatsApp oder Google Meet erscheinen hier, sobald sie installiert sind</string>
+    <string name="call_apps_personal">Privat</string>
+    <string name="call_apps_work">Geschäftlich</string>
+</resources>

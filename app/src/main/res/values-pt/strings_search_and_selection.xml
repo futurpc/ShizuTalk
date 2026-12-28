@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">Categoria</string>
+    <string name="selection_backup">Fazer backup</string>
+    <string name="selection_download">Baixar</string>
+    <string name="selection_more">Mais</string>
+    <string name="search_open">Pesquisar</string>
+    <string name="search_hint">Pesquisar ligações e transcrições</string>
+    <string name="search_clear">Limpar</string>
+    <string name="search_close">Fechar pesquisa</string>
+    <string name="search_start_title">Pesquise tudo</string>
+    <string name="search_start_text">Nomes, números, descrições, resumos e cada palavra dita nas suas ligações.</string>
+    <string name="search_none">Nenhuma ligação encontrada</string>
+    <string name="search_none_text">Tente usar menos palavras ou remover um filtro.</string>
+    <plurals name="search_count">
+        <item quantity="one">%d ligação</item>
+        <item quantity="many">%d ligações</item>
+        <item quantity="other">%d ligações</item>
+    </plurals>
+    <string name="filter_contact">Contato</string>
+    <string name="filter_length">Duração</string>
+    <string name="filter_date">Data</string>
+    <string name="filter_category">Categoria</string>
+    <string name="filter_direction">Tipo</string>
+    <string name="filter_clear_all">Limpar filtros</string>
+    <string name="filter_incoming">Recebidas</string>
+    <string name="filter_outgoing">Realizadas</string>
+    <string name="filter_any">Qualquer</string>
+    <string name="filter_apply">Aplicar</string>
+    <string name="filter_length_title">Duração da ligação</string>
+    <string name="filter_length_range">%1$s a %2$s</string>
+    <string name="filter_length_over">Mais de %1$s</string>
+    <string name="filter_length_under">Menos de %1$s</string>
+    <plurals name="filter_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ min</string>
+    <string name="filter_date_range">%1$s a %2$s</string>
+    <string name="match_transcript">%1$s (%2$s)</string>
+    <string name="match_transcript_at">Na transcrição (%1$s)</string>
+    <string name="match_summary">No resumo</string>
+    <string name="match_description">Na descrição</string>
+    <string name="match_category">Categoria</string>
+    <string name="match_name">Nome</string>
+    <string name="match_number">Número</string>
+    <string name="row_own_note">Com nota sua</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="one">Excluir também %d ligação fixada?</item>
+        <item quantity="many">Excluir também %d ligações fixadas?</item>
+        <item quantity="other">Excluir também %d ligações fixadas?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="one">Você selecionou %d ligação.</item>
+        <item quantity="many">Você selecionou %d ligações.</item>
+        <item quantity="other">Você selecionou %d ligações.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="one">%d delas está fixada.</item>
+        <item quantity="many">%d delas estão fixadas.</item>
+        <item quantity="other">%d delas estão fixadas.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="one">%d ligação selecionada está fixada.</item>
+        <item quantity="many">Todas as %d ligações estão fixadas.</item>
+        <item quantity="other">Todas as %d ligações estão fixadas.</item>
+    </plurals>
+    <string name="delete_pinned_keep">Manter fixadas</string>
+    <string name="delete_pinned_all">Excluir todas</string>
+</resources>

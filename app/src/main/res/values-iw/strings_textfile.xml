@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">שמירה כקובץ טקסט</string>
+    <string name="text_file_saved">קובץ הטקסט נשמר</string>
+    <string name="text_file_failed">לא ניתן היה לשמור את קובץ הטקסט</string>
+</resources>

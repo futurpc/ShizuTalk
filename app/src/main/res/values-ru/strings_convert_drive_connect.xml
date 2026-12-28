@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="one">%d запись есть только на Google Диске. Подключите Google Диск в настройках, чтобы скачать её и конвертировать.</item>
+        <item quantity="few">%d записи есть только на Google Диске. Подключите Google Диск в настройках, чтобы скачать их и конвертировать.</item>
+        <item quantity="many">%d записей есть только на Google Диске. Подключите Google Диск в настройках, чтобы скачать их и конвертировать.</item>
+        <item quantity="other">%d записей есть только на Google Диске. Подключите Google Диск в настройках, чтобы скачать их и конвертировать.</item>
+    </plurals>
+</resources>

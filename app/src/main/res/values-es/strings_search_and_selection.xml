@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">Categoría</string>
+    <string name="selection_backup">Hacer copia</string>
+    <string name="selection_download">Descargar</string>
+    <string name="selection_more">Más</string>
+    <string name="search_open">Buscar</string>
+    <string name="search_hint">Buscar llamadas y transcripciones</string>
+    <string name="search_clear">Borrar</string>
+    <string name="search_close">Cerrar búsqueda</string>
+    <string name="search_start_title">Busca en todo</string>
+    <string name="search_start_text">Nombres, números, descripciones, resúmenes y cada palabra dicha en tus llamadas.</string>
+    <string name="search_none">Ninguna llamada coincide</string>
+    <string name="search_none_text">Prueba con menos palabras o quita un filtro.</string>
+    <plurals name="search_count">
+        <item quantity="one">%d llamada</item>
+        <item quantity="many">%d llamadas</item>
+        <item quantity="other">%d llamadas</item>
+    </plurals>
+    <string name="filter_contact">Contacto</string>
+    <string name="filter_length">Duración</string>
+    <string name="filter_date">Fecha</string>
+    <string name="filter_category">Categoría</string>
+    <string name="filter_direction">Tipo</string>
+    <string name="filter_clear_all">Quitar filtros</string>
+    <string name="filter_incoming">Entrantes</string>
+    <string name="filter_outgoing">Salientes</string>
+    <string name="filter_any">Cualquiera</string>
+    <string name="filter_apply">Aplicar</string>
+    <string name="filter_length_title">Duración de la llamada</string>
+    <string name="filter_length_range">%1$s a %2$s</string>
+    <string name="filter_length_over">Más de %1$s</string>
+    <string name="filter_length_under">Menos de %1$s</string>
+    <plurals name="filter_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ min</string>
+    <string name="filter_date_range">%1$s a %2$s</string>
+    <string name="match_transcript">%1$s (%2$s)</string>
+    <string name="match_transcript_at">En la transcripción (%1$s)</string>
+    <string name="match_summary">En el resumen</string>
+    <string name="match_description">En la descripción</string>
+    <string name="match_category">Categoría</string>
+    <string name="match_name">Nombre</string>
+    <string name="match_number">Número</string>
+    <string name="row_own_note">Con nota propia</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="one">¿Borrar también la llamada fijada?</item>
+        <item quantity="many">¿Borrar también %d llamadas fijadas?</item>
+        <item quantity="other">¿Borrar también %d llamadas fijadas?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="one">Seleccionaste %d llamada.</item>
+        <item quantity="many">Seleccionaste %d llamadas.</item>
+        <item quantity="other">Seleccionaste %d llamadas.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="one">%d de ellas está fijada.</item>
+        <item quantity="many">%d de ellas están fijadas.</item>
+        <item quantity="other">%d de ellas están fijadas.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="one">Esta llamada está fijada.</item>
+        <item quantity="many">Las %d llamadas están fijadas.</item>
+        <item quantity="other">Las %d llamadas están fijadas.</item>
+    </plurals>
+    <string name="delete_pinned_keep">Conservar fijadas</string>
+    <string name="delete_pinned_all">Borrar todas</string>
+</resources>

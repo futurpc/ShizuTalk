@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">Lewati</string>
+    <string name="onb_next">Berikutnya</string>
+    <string name="onb_get_started">Mulai</string>
+    <string name="onb_progress">%1$d dari %2$d</string>
+
+    <string name="onb_record_title">Kedua sisi setiap panggilan</string>
+    <string name="onb_record_body">Perekaman dimulai saat panggilan tersambung dan berhenti saat panggilan berakhir. Suara Anda dan suara lawan bicara disimpan terpisah.</string>
+    <string name="onb_transcript_title">Siapa mengatakan apa, dalam tulisan</string>
+    <string name="onb_transcript_body">Setelah panggilan, setiap sisi dibuatkan transkrip di ponsel Anda, secara offline. Ketuk baris mana pun untuk mendengar momen itu.</string>
+    <string name="onb_summary_title">Intinya, tanpa mendengar ulang</string>
+    <string name="onb_summary_body">Di Pixel 9 dan yang lebih baru, Gemini Nano meringkas setiap panggilan dalam satu baris berisi detail penting, langsung di ponsel Anda.</string>
+    <string name="onb_drive_title">Simpan panggilan di Drive Anda</string>
+    <string name="onb_drive_body">Jika mau, ketuk Hubungkan Google Drive di Setelan, Penyimpanan. Panggilan Anda dicadangkan ke Drive milik Anda sendiri, tetap bisa diputar setelah Anda mengosongkan ruang, dan kembali di ponsel baru.</string>
+    <string name="onb_modes_title">Anda yang memilih panggilannya</string>
+    <string name="onb_modes_body">Pilih panggilan mana yang direkam otomatis: kontak, nomor yang tidak ada di kontak, atau nomor tersembunyi, masuk atau keluar. Rekam panggilan lainnya dengan tombol Rekam.</string>
+    <string name="onb_language_title">Transkrip dalam bahasa Anda</string>
+    <string name="onb_language_body">Pilih bahasa Inggris, Ibrani, Jerman, Rusia, Arab, Hindi, Indonesia, Jepang, Turki, atau 25 bahasa Eropa. Model ucapan didownload sekali dan berfungsi secara offline.</string>
+
+    <string name="onb_demo_name">Budi Santoso</string>
+    <string name="onb_demo_contact">Rina</string>
+    <string name="onb_demo_now">sekarang</string>
+    <string name="onb_demo_line1">Halo, saya Sari. Saya menelepon soal kebocoran di bawah wastafel dapur saya.</string>
+    <string name="onb_demo_line2">Halo Bu Sari, saya Budi. Seberapa parah bocornya?</string>
+    <string name="onb_demo_line3">Sudah menetes selama tiga hari.</string>
+    <string name="onb_demo_line4">Saya bisa datang hari Kamis jam sepuluh pagi.</string>
+    <string name="onb_demo_sum_1">Budi, tukang ledeng, akan datang memperbaiki kebocoran di bawah wastafel dapur.</string>
+    <string name="onb_demo_sum_2">Kunjungan: Kamis 10.00, Rp350.000 termasuk pipa baru</string>
+    <string name="onb_demo_sum_3">Alamat: Jl. Melati No. 12, Unit 5</string>
+</resources>

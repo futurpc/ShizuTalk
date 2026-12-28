@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_icon">الأيقونة</string>
+    <string name="category_icon_none">بلا أيقونة</string>
+    <string name="category_icon_number">الأيقونة %1$d</string>
+    <string name="category_emoji">أو اكتب رمزًا تعبيريًا</string>
+    <string name="category_color">اللون</string>
+    <string name="category_color_number">اللون %1$d</string>
+</resources>

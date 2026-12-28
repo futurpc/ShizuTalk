@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">Redefinir configurações</string>
+    <string name="reset_settings_hint">Volta ao padrão. Suas ligações e quais ligações são gravadas não mudam.</string>
+    <string name="reset_settings_title">Redefinir configurações?</string>
+    <string name="reset_settings_text">Qualidade da gravação e Mono, reprodução, notificações, tema, ações de deslizar e outras preferências voltam ao padrão. Suas ligações, quais ligações são gravadas, a exclusão automática, o armazenamento, o backup no Drive, o bloqueio do app e o idioma continuam como estão.</string>
+    <string name="reset_settings_confirm">Redefinir</string>
+    <string name="reset_settings_done">Configurações redefinidas</string>
+</resources>

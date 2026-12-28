@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">Rules</string>
+    <string name="category_rules_text">New calls that fit one of these rules go into this category automatically.</string>
+    <string name="category_rule_contacts">One of these contacts is enough.</string>
+    <string name="category_rule_only_contacts">One of these contacts is enough. In a rule with only contacts, each contact can be in one category.</string>
+    <string name="category_rule_remove_title">Remove this rule?</string>
+    <string name="category_add_rule">Add rule</string>
+    <string name="category_rule_new">New rule</string>
+    <string name="category_rule_edit">Edit rule</string>
+    <string name="category_rule_text">A call has to fit everything you set here.</string>
+    <string name="category_rule_words">Words said in the call</string>
+    <string name="category_rule_words_hint">Separate words with commas. One of them is enough. They are checked when the transcript is ready.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="one">Add %d earlier call</item>
+        <item quantity="other">Add %d earlier calls</item>
+    </plurals>
+    <string name="category_rule_apps">Phone or app</string>
+    <string name="category_rule_phone">Phone calls</string>
+</resources>

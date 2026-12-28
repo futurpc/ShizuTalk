@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">Reprodução</string>
+    <string name="player_speed">Velocidade</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">Pular silêncios</string>
+    <string name="player_split_sides">Cada voz em um ouvido</string>
+    <string name="player_split_sides_hint">Desativado: você ouve as duas pessoas nos dois ouvidos. Os arquivos salvos mantêm as vozes separadas, então outros players as reproduzem separadamente.</string>
+    <string name="player_even_sides">Equilibrar o volume das duas vozes</string>
+    <string name="player_earpiece">Usar o fone do celular ao levá-lo ao ouvido</string>
+    <string name="player_back">Voltar 10 segundos</string>
+    <string name="player_forward">Avançar 10 segundos</string>
+    <string name="playback_channel">Reprodução</string>
+</resources>

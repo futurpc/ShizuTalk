@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_icon">アイコン</string>
+    <string name="category_icon_none">アイコンなし</string>
+    <string name="category_icon_number">アイコン %1$d</string>
+    <string name="category_emoji">または絵文字を入力</string>
+    <string name="category_color">色</string>
+    <string name="category_color_number">色 %1$d</string>
+</resources>

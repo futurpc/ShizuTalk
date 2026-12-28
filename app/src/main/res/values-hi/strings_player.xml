@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">प्लेबैक</string>
+    <string name="player_speed">स्पीड</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">खामोशी वाले हिस्से छोड़ें</string>
+    <string name="player_split_sides">हर तरफ़ की आवाज़ अलग कान में</string>
+    <string name="player_split_sides_hint">बंद होने पर: आपको दोनों लोगों की आवाज़ दोनों कानों में सुनाई देती है। सेव की गई फ़ाइलों में दोनों तरफ़ की आवाज़ अलग रहती है, इसलिए दूसरे प्लेयर उन्हें अलग कर देते हैं।</string>
+    <string name="player_even_sides">दोनों तरफ़ की आवाज़ बराबर करें</string>
+    <string name="player_earpiece">कान से लगाने पर ईयरपीस से सुनें</string>
+    <string name="player_back">10 सेकंड पीछे</string>
+    <string name="player_forward">10 सेकंड आगे</string>
+    <string name="playback_channel">प्लेबैक</string>
+</resources>

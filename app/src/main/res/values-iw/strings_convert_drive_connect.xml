@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="one">%d הקלטה נמצאת רק ב-Google Drive. כדי להוריד אותה ולהמיר אותה, צריך לחבר את Google Drive בהגדרות.</item>
+        <item quantity="two">%d הקלטות נמצאות רק ב-Google Drive. כדי להוריד אותן ולהמיר אותן, צריך לחבר את Google Drive בהגדרות.</item>
+        <item quantity="other">%d הקלטות נמצאות רק ב-Google Drive. כדי להוריד אותן ולהמיר אותן, צריך לחבר את Google Drive בהגדרות.</item>
+    </plurals>
+</resources>

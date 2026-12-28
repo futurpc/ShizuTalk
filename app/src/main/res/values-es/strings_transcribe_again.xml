@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_again">Volver a transcribir</string>
+    <string name="transcribe_again_title">¿Volver a transcribir?</string>
+    <string name="transcribe_again_text">Los cambios que hiciste en esta transcripción se reemplazarán por la nueva transcripción.</string>
+</resources>

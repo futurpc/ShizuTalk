@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">AI 検索</string>
+    <string name="ai_search_hint">話した言葉を覚えていなくても、内容から通話を見つけます。すべてスマートフォン内で処理されます。</string>
+    <string name="ai_search_offer">話した言葉を覚えていなくても、内容から通話を見つけられます。%1$s を一度ダウンロードするだけで、すべてスマートフォン内で処理されます。</string>
+    <string name="ai_search_closest">最も近い通話</string>
+    <string name="ai_search_failed">AI 検索は現在使えません</string>
+    <string name="ai_search_failed_text">1 分ほどしてからもう一度お試しください。</string>
+    <string name="ai_search_busy_text">ShizuTalk は通話、文字起こし、または要約の処理中です。終わると検索が自動で始まります。</string>
+    <string name="ai_search_memory_text">スマートフォンのメモリが不足しています。アプリをいくつか閉じると、検索が自動で始まります。</string>
+    <string name="ai_search_model_text">AI 検索のモデルを読み込めませんでした。設定の「AI 検索」で削除してから、もう一度ダウンロードしてください。</string>
+    <string name="notif_downloading_search_model">AI 検索モデルをダウンロードしています</string>
+    <string name="problem_download_search_model">AI 検索モデルをダウンロードできませんでした</string>
+    <string name="ai_search_model">AI 検索モデル</string>
+    <string name="ai_search_model_note">AI 検索をオフにしても、モデルはスマートフォンに残ります。モデルを削除すると空き容量が増え、いつでも再度ダウンロードできます。</string>
+    <string name="ai_search_on">オン</string>
+    <string name="ai_search_off">オフ</string>
+    <string name="ai_search_none">未ダウンロード</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="other">%2$d 件中 %1$d 件の通話を準備しています</item>
+    </plurals>
+    <string name="ai_search_all_dates">すべての日付を検索</string>
+</resources>

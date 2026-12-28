@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">Recherche par IA</string>
+    <string name="ai_search_hint">Trouve un appel d\'après son sujet, même si vous ne vous souvenez pas des mots. Tout reste sur votre téléphone.</string>
+    <string name="ai_search_offer">Trouvez un appel d\'après son sujet, même si vous ne vous souvenez pas des mots. Un seul téléchargement de %1$s, et tout reste sur votre téléphone.</string>
+    <string name="ai_search_closest">Appels les plus proches</string>
+    <string name="ai_search_failed">La recherche par IA est impossible pour le moment</string>
+    <string name="ai_search_failed_text">Réessayez dans une minute.</string>
+    <string name="ai_search_busy_text">ShizuTalk est occupé par un appel, une transcription ou un résumé. La recherche démarre toute seule ensuite.</string>
+    <string name="ai_search_memory_text">Votre téléphone manque de mémoire. Fermez quelques applis et la recherche démarrera toute seule.</string>
+    <string name="ai_search_model_text">Le modèle de recherche par IA ne s\'est pas chargé. Supprimez-le dans les paramètres, sous Recherche par IA, puis téléchargez-le de nouveau.</string>
+    <string name="notif_downloading_search_model">Téléchargement du modèle de recherche par IA</string>
+    <string name="problem_download_search_model">Le modèle de recherche par IA n\'a pas pu être téléchargé</string>
+    <string name="ai_search_model">Modèle de recherche par IA</string>
+    <string name="ai_search_model_note">Si vous désactivez la recherche par IA, le modèle reste sur votre téléphone. Supprimer le modèle libère l\'espace, et vous pouvez le télécharger à nouveau à tout moment.</string>
+    <string name="ai_search_on">Activée</string>
+    <string name="ai_search_off">Désactivée</string>
+    <string name="ai_search_none">Non téléchargé</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">Préparation : %1$d appel sur %2$d</item>
+        <item quantity="many">Préparation : %1$d appels sur %2$d</item>
+        <item quantity="other">Préparation : %1$d appels sur %2$d</item>
+    </plurals>
+    <string name="ai_search_all_dates">Chercher sur toutes les dates</string>
+</resources>

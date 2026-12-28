@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">Atla</string>
+    <string name="onb_next">İleri</string>
+    <string name="onb_get_started">Başla</string>
+    <string name="onb_progress">%1$d / %2$d</string>
+
+    <string name="onb_record_title">Her aramanın iki tarafı</string>
+    <string name="onb_record_body">Kayıt, arama bağlandığında başlar ve bittiğinde durur. Sizin sesiniz ve karşı tarafın sesi ayrı ayrı kaydedilir.</string>
+    <string name="onb_transcript_title">Kim ne dedi, yazılı olarak</string>
+    <string name="onb_transcript_body">Aramadan sonra her tarafın transkripti telefonunuzda, çevrimdışı oluşturulur. O anı dinlemek için herhangi bir satıra dokunun.</string>
+    <string name="onb_summary_title">Tekrar dinlemeden özü</string>
+    <string name="onb_summary_body">Pixel 9 ve daha yeni modellerde Gemini Nano, her aramayı önemli ayrıntılarla tek satırda, doğrudan telefonunuzda özetler.</string>
+    <string name="onb_drive_title">Aramalarınızı Drive\'ınızda saklayın</string>
+    <string name="onb_drive_body">İsterseniz Ayarlar, Depolama bölümünde Google Drive\'ı bağla seçeneğine dokunun. Aramalarınız kendi Drive\'ınıza yedeklenir, telefonda yer açsanız da oynatılabilir ve yeni telefonunuza geri gelir.</string>
+    <string name="onb_modes_title">Hangi aramalar, siz seçin</string>
+    <string name="onb_modes_body">Hangi aramaların otomatik olarak kaydedileceğini seçin: kişiler, kişilerinizde olmayan numaralar veya gizli numaralar, gelen veya giden. Diğer aramaları Kaydet düğmesiyle kaydedin.</string>
+    <string name="onb_language_title">Kendi dilinizde transkriptler</string>
+    <string name="onb_language_body">İngilizce, İbranice, Almanca, Rusça, Arapça, Hintçe, Endonezce, Japonca, Türkçe veya 25 Avrupa dili arasından seçin. Konuşma modeli bir kez indirilir ve çevrimdışı çalışır.</string>
+
+    <string name="onb_demo_name">Mehmet Kaya</string>
+    <string name="onb_demo_contact">Zeynep</string>
+    <string name="onb_demo_now">şimdi</string>
+    <string name="onb_demo_line1">Merhaba, ben Ayşe. Mutfak lavabosunun altındaki sızıntı için arıyorum.</string>
+    <string name="onb_demo_line2">Merhaba Ayşe, ben Mehmet. Durum ne kadar kötü?</string>
+    <string name="onb_demo_line3">Üç gündür damlatıyor.</string>
+    <string name="onb_demo_line4">Perşembe sabah saat onda gelebilirim.</string>
+    <string name="onb_demo_sum_1">Tesisatçı Mehmet, mutfak lavabosunun altındaki sızıntıyı onarmaya gelecek.</string>
+    <string name="onb_demo_sum_2">Ziyaret: Perşembe 10:00, yeni boru dahil 2.500 TL</string>
+    <string name="onb_demo_sum_3">Adres: Meşe Sokak No: 12, Daire 5</string>
+</resources>

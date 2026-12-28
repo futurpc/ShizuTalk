@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_split_until">Each side recorded separately until %1$s</string>
+    <string name="together_mono">The Mono setting was on, so both sides were recorded together and the lines don\'t show who spoke.</string>
+    <string name="together_one_sound">The phone gave this call as one sound, so the lines don\'t show who spoke.</string>
+    <string name="together_at_start">One side came through silent at the start, so the call was recorded with both sides together and the lines don\'t show who spoke.</string>
+    <string name="together_from">From %1$s the two sides could no longer be recorded separately, so the rest was recorded together and those lines don\'t show who spoke.</string>
+    <string name="together_unknown">Both sides were recorded together, so the lines don\'t show who spoke.</string>
+</resources>

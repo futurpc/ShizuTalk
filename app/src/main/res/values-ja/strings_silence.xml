@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">双方とも無音だったため、通話音声が録音されていない可能性があります。</string>
+    <string name="summary_no_speech">話し声がないため、要約する内容がありません。</string>
+    <string name="row_no_speech">話し声なし</string>
+    <string name="summary_too_little">この通話は話した量が少なすぎるため、要約できません。</string>
+</resources>

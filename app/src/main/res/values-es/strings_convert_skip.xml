@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive">
+        <item quantity="one">%d grabación solo está en Google Drive. Descárgala primero al teléfono para convertirla.</item>
+        <item quantity="many">%d grabaciones solo están en Google Drive. Descárgalas primero al teléfono para convertirlas.</item>
+        <item quantity="other">%d grabaciones solo están en Google Drive. Descárgalas primero al teléfono para convertirlas.</item>
+    </plurals>
+    <plurals name="convert_skip_gone">
+        <item quantity="one">%d grabación ya no tiene audio en este teléfono, así que no se puede convertir.</item>
+        <item quantity="many">%d grabaciones ya no tienen audio en este teléfono, así que no se pueden convertir.</item>
+        <item quantity="other">%d grabaciones ya no tienen audio en este teléfono, así que no se pueden convertir.</item>
+    </plurals>
+</resources>

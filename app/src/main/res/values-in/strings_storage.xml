@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">Tahun</string>
+    <string name="auto_delete_unit">Satuan</string>
+    <string name="storage_place_section">Lokasi</string>
+    <string name="storage_place_title">Tempat rekaman disimpan</string>
+    <string name="storage_place_app">Di ShizuTalk</string>
+    <string name="storage_place_app_hint">Pribadi. Hanya ShizuTalk yang dapat membukanya.</string>
+    <string name="storage_place_app_summary">Di ShizuTalk. Pribadi. Hanya ShizuTalk yang dapat membukanya.</string>
+    <string name="storage_place_folder">Di folder pilihan Anda</string>
+    <string name="storage_place_folder_hint">Aplikasi lain yang dapat membuka folder tersebut dapat melihat dan memutarnya.</string>
+    <string name="storage_place_in_folder">Di %1$s. Aplikasi lain yang dapat membuka folder ini dapat melihat dan memutarnya.</string>
+    <string name="storage_folder_unknown">folder Anda</string>
+    <string name="storage_change_folder">Pilih folder lain</string>
+    <string name="storage_change_folder_hint">Panggilan baru disimpan di sana. Rekaman yang sudah ada di %1$s tetap di sana.</string>
+    <string name="storage_move_title">Pindahkan rekaman Anda juga?</string>
+    <plurals name="storage_move_text">
+        <item quantity="other">Panggilan baru akan disimpan di %1$s. Anda memiliki %2$d rekaman di ShizuTalk. Pindahkan juga ke sana?</item>
+    </plurals>
+    <string name="storage_move_confirm">Pindahkan</string>
+    <string name="storage_move_only_new">Hanya yang baru</string>
+    <string name="storage_back_title">Kembalikan rekaman?</string>
+    <plurals name="storage_back_text">
+        <item quantity="other">%2$d rekaman ada di %1$s. Kembalikan ke ShizuTalk, atau biarkan di sana? ShizuTalk tetap dapat memutarnya dari folder.</item>
+    </plurals>
+    <string name="storage_back_confirm">Kembalikan</string>
+    <string name="storage_back_leave">Biarkan di sana</string>
+    <string name="storage_moving_to_folder">Memindahkan rekaman ke folder Anda, %1$d dari %2$d</string>
+    <string name="storage_moving_to_app">Mengembalikan rekaman, %1$d dari %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="other">%d rekaman dipindahkan.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="other">%d tidak dapat dipindahkan dan tetap di tempat semula.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="other">Pindahkan %d rekaman lainnya ke sini</item>
+    </plurals>
+    <string name="storage_move_rest_hint">Direkam sebelum Anda memilih folder, jadi masih di ShizuTalk.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="other">Kembalikan %d rekaman ke ShizuTalk</item>
+    </plurals>
+    <string name="storage_back_rest_hint">Masih di folder Anda. ShizuTalk memutarnya dari sana.</string>
+    <string name="storage_audio_missing">Rekaman sudah tidak ada di foldernya. Rekaman mungkin dipindahkan atau dihapus di aplikasi lain. Transkrip dan ringkasan tetap disimpan.</string>
+    <string name="storage_audio_unreadable">Rekaman tidak dapat dibuka. Rekaman mungkin dipindahkan atau dihapus di aplikasi lain.</string>
+</resources>

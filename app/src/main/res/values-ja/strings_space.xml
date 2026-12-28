@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_transcript_models">文字起こしモデル</string>
+    <string name="space_summary_models">要約モデル</string>
+    <string name="space_other">アプリとその他のファイル</string>
+</resources>

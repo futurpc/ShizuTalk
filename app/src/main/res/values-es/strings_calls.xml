@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">Termina la configuración para grabar llamadas</string>
+    <string name="warning_shizuku_missing">Shizuku no está instalado, así que no se graban las llamadas</string>
+    <string name="warning_shizuku_stopped">Shizuku no está en ejecución, así que no se graban las llamadas</string>
+    <string name="warning_shizuku">Shizuku necesita atención, así que no se graban las llamadas</string>
+    <string name="warning_permission">Falta un permiso, así que no se graban las llamadas</string>
+    <string name="warning_speech">Las llamadas no se transcriben hasta que descargues el modelo de voz (%1$s)</string>
+    <string name="warning_action_setup">Configurar</string>
+    <string name="warning_action_fix">Solucionar</string>
+    <string name="warning_action_download">Descargar</string>
+    <string name="category_all">Todas</string>
+    <string name="category_empty_title">Aún no hay llamadas en %1$s</string>
+</resources>

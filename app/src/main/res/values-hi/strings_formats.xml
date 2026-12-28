@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">किसी भी फ़ोन, कंप्यूटर या कार में चलती है। फ़ाइलें बड़ी होती हैं, और हर कॉल को सेव होने में कुछ सेकंड ज़्यादा लगते हैं।</string>
+    <string name="share_mixing">शेयर करने के लिए दोनों तरफ़ की आवाज़ जोड़ी जा रही है…</string>
+    <string name="convert_menu">फ़ॉर्मैट बदलें…</string>
+    <string name="convert_short">कन्वर्ट</string>
+    <string name="convert_title_one">रिकॉर्डिंग कन्वर्ट करें</string>
+    <plurals name="convert_title_many">
+        <item quantity="one">%d रिकॉर्डिंग कन्वर्ट करें</item>
+        <item quantity="other">%d रिकॉर्डिंग कन्वर्ट करें</item>
+    </plurals>
+    <string name="convert_text">रिकॉर्डिंग की जगह नए फ़ॉर्मैट वाली कॉपी आ जाती है। ट्रांसक्रिप्ट, सारांश और विवरण वैसे ही रहते हैं।</string>
+    <string name="convert_same">पहले से इसी फ़ॉर्मैट में है।</string>
+    <string name="convert_default">नई कॉल %1$s के रूप में सेव होती हैं। आप इसे %2$s में बदल सकते हैं।</string>
+    <string name="convert_action">कन्वर्ट करें</string>
+    <string name="convert_working">कन्वर्ट हो रही हैं: %2$d में से %1$d</string>
+    <string name="convert_background">आप इसे बंद कर सकते हैं। यह बैकग्राउंड में चलता रहेगा।</string>
+    <plurals name="convert_done">
+        <item quantity="one">%1$d रिकॉर्डिंग %2$s में कन्वर्ट की गई।</item>
+        <item quantity="other">%1$d रिकॉर्डिंग %2$s में कन्वर्ट की गईं।</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="one">%d रिकॉर्डिंग कन्वर्ट नहीं हो सकी।</item>
+        <item quantity="other">%d रिकॉर्डिंग कन्वर्ट नहीं हो सकीं।</item>
+    </plurals>
+    <string name="convert_hide">छिपाएं</string>
+    <string name="import_section">इंपोर्ट</string>
+    <string name="import_title">रिकॉर्डिंग इंपोर्ट करें</string>
+    <string name="import_hint">इस फ़ोन की ऑडियो फ़ाइलें, जैसे MP3, M4A, OGG, WAV या AMR। इन्हें ShizuTalk में कॉपी किया जाता है, और ट्रांसक्रिप्ट चालू होने पर ट्रांसक्राइब किया जाता है।</string>
+    <string name="import_working">इंपोर्ट हो रही हैं: %2$d में से %1$d</string>
+    <plurals name="import_done">
+        <item quantity="one">%d रिकॉर्डिंग इंपोर्ट की गई</item>
+        <item quantity="other">%d रिकॉर्डिंग इंपोर्ट की गईं</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="one">%d फ़ाइल पहले से इंपोर्ट थी</item>
+        <item quantity="other">%d फ़ाइलें पहले से इंपोर्ट थीं</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="one">%d फ़ाइल 2 GB से बड़ी थी</item>
+        <item quantity="other">%d फ़ाइलें 2 GB से बड़ी थीं</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="one">%d फ़ाइल पढ़ी नहीं जा सकी</item>
+        <item quantity="other">%d फ़ाइलें पढ़ी नहीं जा सकीं</item>
+    </plurals>
+    <string name="import_ok">ठीक है</string>
+    <string name="import_label">इंपोर्ट की गई रिकॉर्डिंग</string>
+    <string name="share_too_many">एक साथ शेयर करने के लिए बहुत ज़्यादा कॉल हैं। कम कॉल चुनें और फिर से कोशिश करें।</string>
+</resources>

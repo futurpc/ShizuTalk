@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">Воспроизведение</string>
+    <string name="player_speed">Скорость</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">Пропускать тишину</string>
+    <string name="player_split_sides">Каждая сторона в своём наушнике</string>
+    <string name="player_split_sides_hint">Если выключено, обоих собеседников слышно в обоих наушниках. В сохранённых файлах стороны остаются раздельными, поэтому другие плееры их разделяют.</string>
+    <string name="player_even_sides">Выровнять громкость сторон</string>
+    <string name="player_earpiece">Разговорный динамик, когда телефон у уха</string>
+    <string name="player_back">Назад на 10 секунд</string>
+    <string name="player_forward">Вперёд на 10 секунд</string>
+    <string name="playback_channel">Воспроизведение</string>
+</resources>

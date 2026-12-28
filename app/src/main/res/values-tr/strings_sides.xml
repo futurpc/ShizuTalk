@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_split_until">Her taraf ayrı kaydedildi, %1$s anına kadar</string>
+    <string name="together_mono">Mono ayarı açıktı, bu yüzden iki taraf birlikte kaydedildi ve satırlar kimin konuştuğunu göstermiyor.</string>
+    <string name="together_one_sound">Telefon bu aramayı tek bir ses olarak verdi, bu yüzden satırlar kimin konuştuğunu göstermiyor.</string>
+    <string name="together_at_start">Başta taraflardan biri sessiz geldi, bu yüzden arama iki taraf birlikte kaydedildi ve satırlar kimin konuştuğunu göstermiyor.</string>
+    <string name="together_from">%1$s itibarıyla iki taraf artık ayrı kaydedilemedi, bu yüzden kalanı birlikte kaydedildi ve o satırlar kimin konuştuğunu göstermiyor.</string>
+    <string name="together_unknown">İki taraf birlikte kaydedildi, bu yüzden satırlar kimin konuştuğunu göstermiyor.</string>
+</resources>

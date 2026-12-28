@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_updates">Update</string>
+    <string name="update_notice_tap">Ketuk untuk melihat yang baru dan mengupdate.</string>
+    <string name="update_notice_see">Lihat yang baru</string>
+    <string name="notify_update">Versi baru tersedia</string>
+    <string name="notify_update_hint">Saat ShizuTalk menemukan update pada pemeriksaan hariannya.</string>
+</resources>

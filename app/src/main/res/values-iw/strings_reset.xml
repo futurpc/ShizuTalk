@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">איפוס ההגדרות</string>
+    <string name="reset_settings_hint">חזרה לברירת המחדל. השיחות שלך והבחירה אילו שיחות מוקלטות נשארות.</string>
+    <string name="reset_settings_title">לאפס את ההגדרות?</string>
+    <string name="reset_settings_text">איכות ההקלטה ומונו, ההשמעה, ההתראות, העיצוב, פעולות ההחלקה והעדפות נוספות יחזרו לברירת המחדל. השיחות שלך, אילו שיחות מוקלטות, המחיקה האוטומטית, האחסון, הגיבוי ל-Google Drive, נעילת האפליקציה והשפה יישארו כמו שהם.</string>
+    <string name="reset_settings_confirm">איפוס</string>
+    <string name="reset_settings_done">ההגדרות אופסו</string>
+</resources>

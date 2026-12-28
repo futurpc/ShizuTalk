@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">تعديل الوصف</string>
+    <string name="description">الوصف</string>
+    <string name="description_hint">إذا بقي هذا الحقل فارغًا، فستتم كتابة وصف بعد إنشاء الملخّص.</string>
+</resources>

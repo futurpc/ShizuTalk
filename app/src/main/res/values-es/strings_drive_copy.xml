@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">Quitar del teléfono</string>
+    <string name="drive_remove_copy_title">¿Quitar del teléfono?</string>
+    <string name="drive_remove_copy_text">La grabación se queda en tu Google Drive y se reproduce desde ahí. La transcripción y el resumen se quedan en el teléfono.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">Se quitó %d grabación del teléfono.</item>
+        <item quantity="many">Se quitaron %d grabaciones del teléfono.</item>
+        <item quantity="other">Se quitaron %d grabaciones del teléfono.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d grabación se quedó en el teléfono porque no se pudo comprobar su copia en Google Drive.</item>
+        <item quantity="many">%d grabaciones se quedaron en el teléfono porque no se pudieron comprobar sus copias en Google Drive.</item>
+        <item quantity="other">%d grabaciones se quedaron en el teléfono porque no se pudieron comprobar sus copias en Google Drive.</item>
+    </plurals>
+</resources>

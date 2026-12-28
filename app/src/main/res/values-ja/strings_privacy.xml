@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">アプリのロック</string>
+    <string name="lock_hint">ShizuTalk を開くときに、指紋認証、顔認証、または画面ロックを求めます。通知には、発信者や会話の内容が表示されなくなります。</string>
+    <string name="lock_unavailable">先にスマートフォンで画面ロックを設定してください。</string>
+    <string name="lock_after">ロックまでの時間</string>
+    <string name="lock_after_now">すぐに</string>
+    <string name="lock_after_1m">バックグラウンドで 1 分後</string>
+    <string name="lock_after_5m">バックグラウンドで 5 分後</string>
+    <string name="hide_recents">最近使ったアプリで非表示</string>
+    <string name="hide_recents_hint">最近使ったアプリのプレビューを非表示にします。ShizuTalk のスクリーンショットも撮れなくなります。</string>
+    <string name="lock_prompt_title">ShizuTalk のロックを解除</string>
+    <string name="lock_screen_title">ShizuTalk はロックされています</string>
+    <string name="lock_screen_text">アプリのロック中も通話は録音されます。</string>
+    <string name="lock_unlock">ロック解除</string>
+    <string name="lock_notification_text">通話の準備ができました。表示するには ShizuTalk のロックを解除してください。</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">सेटिंग रीसेट करें</string>
+    <string name="reset_settings_hint">डिफ़ॉल्ट पर वापस जाएं। आपकी कॉल और कौन-सी कॉल रिकॉर्ड होती हैं, यह नहीं बदलता।</string>
+    <string name="reset_settings_title">सेटिंग रीसेट करें?</string>
+    <string name="reset_settings_text">रिकॉर्डिंग की क्वालिटी और मोनो, प्लेबैक, सूचनाएं, थीम, स्वाइप ऐक्शन और दूसरी पसंद डिफ़ॉल्ट पर लौट आएंगी। आपकी कॉल, कौन-सी कॉल रिकॉर्ड होती हैं, अपने आप मिटाना, स्टोरेज, Drive बैकअप, ऐप लॉक और भाषा जैसे हैं वैसे ही रहेंगे।</string>
+    <string name="reset_settings_confirm">रीसेट करें</string>
+    <string name="reset_settings_done">सेटिंग रीसेट हो गई</string>
+</resources>

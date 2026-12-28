@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">Réinitialiser les paramètres</string>
+    <string name="reset_settings_hint">Revenir aux valeurs par défaut. Vos appels et le choix des appels enregistrés restent inchangés.</string>
+    <string name="reset_settings_title">Réinitialiser les paramètres ?</string>
+    <string name="reset_settings_text">La qualité d\'enregistrement et le mode Mono, la lecture, les notifications, le thème, les actions de balayage et d\'autres préférences reviennent à leurs valeurs par défaut. Vos appels, le choix des appels enregistrés, la suppression automatique, le stockage, la sauvegarde Drive, le verrouillage de l\'application et la langue restent inchangés.</string>
+    <string name="reset_settings_confirm">Réinitialiser</string>
+    <string name="reset_settings_done">Paramètres réinitialisés</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive">
+        <item quantity="one">%d recording is only in Google Drive. Download it to this phone first to convert it.</item>
+        <item quantity="other">%d recordings are only in Google Drive. Download them to this phone first to convert them.</item>
+    </plurals>
+    <plurals name="convert_skip_gone">
+        <item quantity="one">%d recording has no audio on this phone anymore, so it can\'t be converted.</item>
+        <item quantity="other">%d recordings have no audio on this phone anymore, so they can\'t be converted.</item>
+    </plurals>
+</resources>

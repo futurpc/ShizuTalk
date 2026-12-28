@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">通話を録音するには、セットアップを完了してください</string>
+    <string name="warning_shizuku_missing">Shizuku がインストールされていないため、通話は録音されません</string>
+    <string name="warning_shizuku_stopped">Shizuku が実行されていないため、通話は録音されません</string>
+    <string name="warning_shizuku">Shizuku で対応が必要なため、通話は録音されません</string>
+    <string name="warning_permission">権限が不足しているため、通話は録音されません</string>
+    <string name="warning_speech">%1$sの音声モデルをダウンロードするまで、通話は文字起こしされません</string>
+    <string name="warning_action_setup">セットアップ</string>
+    <string name="warning_action_fix">修正</string>
+    <string name="warning_action_download">入手</string>
+    <string name="category_all">すべて</string>
+    <string name="category_empty_title">「%1$s」の通話はまだありません</string>
+</resources>

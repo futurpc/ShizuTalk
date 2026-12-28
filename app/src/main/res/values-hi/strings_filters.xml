@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filter_pinned">पिन की गई</string>
+    <string name="filter_empty_incoming">अभी कोई इनकमिंग कॉल नहीं है</string>
+    <string name="filter_empty_outgoing">अभी कोई आउटगोइंग कॉल नहीं है</string>
+    <string name="filter_empty_pinned">अभी कोई पिन की गई कॉल नहीं है</string>
+    <string name="filter_empty_pinned_text">कॉल को यहां रखने के लिए, उन्हें दबाकर रखें और \"पिन करें\" चुनें।</string>
+</resources>

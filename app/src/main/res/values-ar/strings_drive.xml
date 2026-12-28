@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">ربط Google Drive</string>
+    <string name="drive_connect_hint">احفظ نسخة احتياطية من مكالماتك في Google Drive الخاص بك. لا يرى ShizuTalk إلا الملفات التي يضعها هناك.</string>
+    <string name="drive_connecting">جارٍ الربط…</string>
+    <string name="drive_connected">مرتبط</string>
+    <string name="drive_needs_reconnect">تطلب Google إعادة الربط. انقر لإعادة الربط.</string>
+    <string name="drive_backup">النسخ الاحتياطي للتسجيلات</string>
+    <string name="drive_backup_hint">تُحفظ التسجيلات والنصوص والملخّصات في مجلد ShizuTalk على Drive الخاص بك. تُحفظ كل مكالمة كتسجيل وملف تفاصيل صغير، حتى يمكن استعادتها على أي هاتف. وتُحفظ النصوص والملخّصات أيضًا في ملف نصي يمكنك قراءته.</string>
+    <string name="drive_wifi">عبر Wi-Fi فقط</string>
+    <string name="drive_charging">أثناء الشحن فقط</string>
+    <string name="drive_pinned">المكالمات المثبّتة فقط</string>
+    <string name="drive_pinned_hint">تبقى المكالمات الأخرى على هذا الهاتف فقط.</string>
+    <string name="drive_on_phone">على هذا الهاتف</string>
+    <string name="drive_keep">الاحتفاظ بنسخة على الهاتف</string>
+    <string name="drive_keep_hint">تبقى التسجيلات هنا وتكون في Drive أيضًا.</string>
+    <string name="drive_remove">الحذف من الهاتف بعد الرفع</string>
+    <string name="drive_remove_hint">يوفّر مساحة. تبقى النصوص والملخّصات هنا، وتُشغَّل التسجيلات من Drive.</string>
+    <string name="drive_now">نسخ احتياطي الآن</string>
+    <string name="drive_last">آخر نسخة احتياطية %1$s</string>
+    <string name="drive_never">لم يتم النسخ الاحتياطي بعد</string>
+    <plurals name="drive_pending">
+        <item quantity="zero">%d مكالمة في الانتظار</item>
+        <item quantity="one">%d مكالمة في الانتظار</item>
+        <item quantity="two">%d مكالمتان في الانتظار</item>
+        <item quantity="few">%d مكالمات في الانتظار</item>
+        <item quantity="many">%d مكالمة في الانتظار</item>
+        <item quantity="other">%d مكالمة في الانتظار</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="zero">تعذّر نسخ %d مكالمة احتياطيًا، انقر لإعادة المحاولة</item>
+        <item quantity="one">تعذّر نسخ %d مكالمة احتياطيًا، انقر لإعادة المحاولة</item>
+        <item quantity="two">تعذّر نسخ %d مكالمتين احتياطيًا، انقر لإعادة المحاولة</item>
+        <item quantity="few">تعذّر نسخ %d مكالمات احتياطيًا، انقر لإعادة المحاولة</item>
+        <item quantity="many">تعذّر نسخ %d مكالمة احتياطيًا، انقر لإعادة المحاولة</item>
+        <item quantity="other">تعذّر نسخ %d مكالمة احتياطيًا، انقر لإعادة المحاولة</item>
+    </plurals>
+    <string name="drive_waiting_wifi">في انتظار Wi-Fi</string>
+    <string name="drive_waiting_network">في انتظار الاتصال</string>
+    <string name="drive_waiting_charging">في انتظار شحن الهاتف</string>
+    <string name="drive_waiting_soon">سيبدأ قريبًا</string>
+    <string name="drive_running">جارٍ النسخ الاحتياطي، %1$d من %2$d</string>
+    <string name="drive_failed">لم يكتمل آخر نسخ احتياطي: %1$s</string>
+    <string name="drive_restore">استعادة المكالمات من Drive</string>
+    <string name="drive_restore_hint">مكالمات في Drive غير موجودة على هذا الهاتف</string>
+    <string name="drive_restore_title">هل تريد استعادة مكالماتك؟</string>
+    <plurals name="drive_restore_text">
+        <item quantity="zero">%d مكالمة في Google Drive غير موجودة على هذا الهاتف. تعود نصوصها وملخّصاتها فورًا، وتُشغَّل تسجيلاتها من Drive. يمكنك تنزيل أي منها على الهاتف في أي وقت.</item>
+        <item quantity="one">%d مكالمة في Google Drive غير موجودة على هذا الهاتف. يعود نصها وملخّصها فورًا، ويُشغَّل تسجيلها من Drive. يمكنك تنزيله على الهاتف في أي وقت.</item>
+        <item quantity="two">%d مكالمتان في Google Drive غير موجودتين على هذا الهاتف. تعود نصوصهما وملخّصاتهما فورًا، وتُشغَّل تسجيلاتهما من Drive. يمكنك تنزيل أي منهما على الهاتف في أي وقت.</item>
+        <item quantity="few">%d مكالمات في Google Drive غير موجودة على هذا الهاتف. تعود نصوصها وملخّصاتها فورًا، وتُشغَّل تسجيلاتها من Drive. يمكنك تنزيل أي منها على الهاتف في أي وقت.</item>
+        <item quantity="many">%d مكالمة في Google Drive غير موجودة على هذا الهاتف. تعود نصوصها وملخّصاتها فورًا، وتُشغَّل تسجيلاتها من Drive. يمكنك تنزيل أي منها على الهاتف في أي وقت.</item>
+        <item quantity="other">%d مكالمة في Google Drive غير موجودة على هذا الهاتف. تعود نصوصها وملخّصاتها فورًا، وتُشغَّل تسجيلاتها من Drive. يمكنك تنزيل أي منها على الهاتف في أي وقت.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="zero">%d مكالمة من Drive موجودة في سلة المحذوفات على هذا الهاتف. ستعود إلى مكالماتك.</item>
+        <item quantity="one">%d مكالمة من Drive موجودة في سلة المحذوفات على هذا الهاتف. ستعود إلى مكالماتك.</item>
+        <item quantity="two">%d مكالمتان من Drive موجودتان في سلة المحذوفات على هذا الهاتف. ستعودان إلى مكالماتك.</item>
+        <item quantity="few">%d مكالمات من Drive موجودة في سلة المحذوفات على هذا الهاتف. ستعود إلى مكالماتك.</item>
+        <item quantity="many">%d مكالمة من Drive موجودة في سلة المحذوفات على هذا الهاتف. ستعود إلى مكالماتك.</item>
+        <item quantity="other">%d مكالمة من Drive موجودة في سلة المحذوفات على هذا الهاتف. ستعود إلى مكالماتك.</item>
+    </plurals>
+    <string name="drive_restore_confirm">استعادتها</string>
+    <string name="drive_not_now">ليس الآن</string>
+    <string name="drive_restore_none">كل المكالمات الموجودة في Drive موجودة هنا بالفعل.</string>
+    <string name="drive_checking">جارٍ فحص Drive…</string>
+    <string name="drive_restoring">جارٍ استعادة المكالمات، %1$d من %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="zero">تمت استعادة %d مكالمة.</item>
+        <item quantity="one">تمت استعادة %d مكالمة.</item>
+        <item quantity="two">تمت استعادة %d مكالمتين.</item>
+        <item quantity="few">تمت استعادة %d مكالمات.</item>
+        <item quantity="many">تمت استعادة %d مكالمة.</item>
+        <item quantity="other">تمت استعادة %d مكالمة.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="zero">تعذّرت قراءة %d.</item>
+        <item quantity="one">تعذّرت قراءة %d.</item>
+        <item quantity="two">تعذّرت قراءة %d.</item>
+        <item quantity="few">تعذّرت قراءة %d.</item>
+        <item quantity="many">تعذّرت قراءة %d.</item>
+        <item quantity="other">تعذّرت قراءة %d.</item>
+    </plurals>
+    <string name="drive_disconnect">إلغاء الربط</string>
+    <string name="drive_disconnect_title">هل تريد إلغاء ربط Google Drive؟</string>
+    <string name="drive_disconnect_text">سيتوقف النسخ الاحتياطي. تبقى المكالمات الموجودة في Drive هناك. لا يمكن تشغيل المكالمات الموجودة في Drive فقط حتى تعيد الربط.</string>
+    <string name="drive_disconnect_failed">توقّف ShizuTalk عن استخدام Drive، لكنه لم يتمكّن من الوصول إلى Google لإزالة صلاحيته. يمكنك إزالتها من حسابك على Google، ضمن الأمان.</string>
+    <string name="drive_delete_note">حذف مكالمة في ShizuTalk لا يحذفها من Drive.</string>
+    <string name="drive_error_connect">تعذّر الاتصال بـ Google Drive (%1$s).</string>
+    <string name="drive_error_unavailable">تسجيل الدخول باستخدام Google غير متاح على هذا الهاتف.</string>
+    <string name="drive_error_full">مساحة Google Drive ممتلئة.</string>
+    <string name="drive_error_auth">أعد ربط Google Drive من الإعدادات، مساحة التخزين.</string>
+    <string name="drive_error_missing">لم يعد هذا التسجيل موجودًا في Google Drive.</string>
+    <string name="drive_error_save">تعذّر حفظ التسجيل على الهاتف.</string>
+    <string name="drive_reconnect_title">أعد ربط Google Drive</string>
+    <string name="drive_reconnect_text">لا يمكن لـ ShizuTalk نسخ مكالماتك احتياطيًا حتى تعيد ربط Google Drive.</string>
+    <string name="drive_full_title">مساحة Google Drive ممتلئة</string>
+    <string name="drive_full_text">لا يمكن لـ ShizuTalk نسخ المكالمات الجديدة احتياطيًا. أفرغ بعض المساحة في Drive.</string>
+    <string name="drive_in">في Google Drive</string>
+    <string name="drive_only">في Google Drive فقط</string>
+    <string name="drive_fetching">جارٍ الجلب من Google Drive</string>
+    <string name="drive_download">تنزيل على الهاتف</string>
+    <string name="drive_downloading">جارٍ التنزيل على الهاتف</string>
+    <string name="drive_connect_to_play">اربط Google Drive من الإعدادات لتشغيل هذا التسجيل.</string>
+    <string name="drive_try_again">إعادة المحاولة</string>
+    <string name="drive_summary_on">نسخة احتياطية في Drive</string>
+    <plurals name="drive_backing_up">
+        <item quantity="zero">جارٍ النسخ الاحتياطي لـ %d مكالمة</item>
+        <item quantity="one">جارٍ النسخ الاحتياطي لـ %d مكالمة</item>
+        <item quantity="two">جارٍ النسخ الاحتياطي لـ %d مكالمتين</item>
+        <item quantity="few">جارٍ النسخ الاحتياطي لـ %d مكالمات</item>
+        <item quantity="many">جارٍ النسخ الاحتياطي لـ %d مكالمة</item>
+        <item quantity="other">جارٍ النسخ الاحتياطي لـ %d مكالمة</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="zero">سيتم النسخ الاحتياطي لـ %d مكالمة</item>
+        <item quantity="one">سيتم النسخ الاحتياطي لـ %d مكالمة</item>
+        <item quantity="two">سيتم النسخ الاحتياطي لـ %d مكالمتين</item>
+        <item quantity="few">سيتم النسخ الاحتياطي لـ %d مكالمات</item>
+        <item quantity="many">سيتم النسخ الاحتياطي لـ %d مكالمة</item>
+        <item quantity="other">سيتم النسخ الاحتياطي لـ %d مكالمة</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="zero">جارٍ تنزيل %d مكالمة على الهاتف</item>
+        <item quantity="one">جارٍ تنزيل %d مكالمة على الهاتف</item>
+        <item quantity="two">جارٍ تنزيل %d مكالمتين على الهاتف</item>
+        <item quantity="few">جارٍ تنزيل %d مكالمات على الهاتف</item>
+        <item quantity="many">جارٍ تنزيل %d مكالمة على الهاتف</item>
+        <item quantity="other">جارٍ تنزيل %d مكالمة على الهاتف</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="zero">أصبحت %d مكالمة على الهاتف.</item>
+        <item quantity="one">أصبحت %d مكالمة على الهاتف.</item>
+        <item quantity="two">أصبحت %d مكالمتان على الهاتف.</item>
+        <item quantity="few">أصبحت %d مكالمات على الهاتف.</item>
+        <item quantity="many">أصبحت %d مكالمة على الهاتف.</item>
+        <item quantity="other">أصبحت %d مكالمة على الهاتف.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="zero">تعذّر تنزيل %d مكالمة.</item>
+        <item quantity="one">تعذّر تنزيل %d مكالمة.</item>
+        <item quantity="two">تعذّر تنزيل %d مكالمتين.</item>
+        <item quantity="few">تعذّر تنزيل %d مكالمات.</item>
+        <item quantity="many">تعذّر تنزيل %d مكالمة.</item>
+        <item quantity="other">تعذّر تنزيل %d مكالمة.</item>
+    </plurals>
+    <string name="drive_text_duration">المدة: %1$s</string>
+    <string name="drive_text_category">الفئة: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="zero">لم تتم مشاركة %d مكالمة لأنها موجودة في Drive فقط.</item>
+        <item quantity="one">لم تتم مشاركة %d مكالمة لأنها موجودة في Drive فقط.</item>
+        <item quantity="two">لم تتم مشاركة %d مكالمتين لأنهما موجودتان في Drive فقط.</item>
+        <item quantity="few">لم تتم مشاركة %d مكالمات لأنها موجودة في Drive فقط.</item>
+        <item quantity="many">لم تتم مشاركة %d مكالمة لأنها موجودة في Drive فقط.</item>
+        <item quantity="other">لم تتم مشاركة %d مكالمة لأنها موجودة في Drive فقط.</item>
+    </plurals>
+</resources>

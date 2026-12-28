@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pack_update_available">יש עדכון · %1$s</string>
+    <string name="pack_update">עדכון</string>
+    <string name="transcripts_summary_update">%1$s, יש עדכון</string>
+    <string name="pack_delete_shared_title">למחוק את מודל הדיבור?</string>
+    <string name="pack_delete_shared_text">%1$s משתמשות באותו מודל דיבור, ולכן מחיקה שלו תסיר את כל השפות האלה.</string>
+</resources>

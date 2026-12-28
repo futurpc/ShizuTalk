@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">Läuft auf jedem Smartphone, Computer oder im Auto. Die Dateien sind größer und jeder Anruf braucht ein paar Sekunden länger zum Speichern.</string>
+    <string name="share_mixing">Beide Seiten werden zum Teilen zusammengeführt…</string>
+    <string name="convert_menu">Umwandeln in…</string>
+    <string name="convert_short">Umwandeln</string>
+    <string name="convert_title_one">Aufnahme umwandeln</string>
+    <plurals name="convert_title_many">
+        <item quantity="one">%d Aufnahme umwandeln</item>
+        <item quantity="other">%d Aufnahmen umwandeln</item>
+    </plurals>
+    <string name="convert_text">Die Aufnahme wird durch eine Kopie im neuen Format ersetzt. Transkript, Zusammenfassung und Beschreibung bleiben erhalten.</string>
+    <string name="convert_same">Schon in diesem Format.</string>
+    <string name="convert_default">Neue Anrufe werden als %1$s gespeichert. Das kannst du unter %2$s ändern.</string>
+    <string name="convert_action">Umwandeln</string>
+    <string name="convert_working">Wird umgewandelt: %1$d von %2$d</string>
+    <string name="convert_background">Du kannst das schließen. Es läuft im Hintergrund weiter.</string>
+    <plurals name="convert_done">
+        <item quantity="one">%1$d Aufnahme in %2$s umgewandelt.</item>
+        <item quantity="other">%1$d Aufnahmen in %2$s umgewandelt.</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="one">%d Aufnahme konnte nicht umgewandelt werden.</item>
+        <item quantity="other">%d Aufnahmen konnten nicht umgewandelt werden.</item>
+    </plurals>
+    <string name="convert_hide">Ausblenden</string>
+    <string name="import_section">Import</string>
+    <string name="import_title">Aufnahmen importieren</string>
+    <string name="import_hint">Audiodateien von diesem Smartphone, etwa MP3, M4A, OGG, WAV oder AMR. Sie werden in ShizuTalk kopiert und transkribiert, wenn Transkripte aktiviert sind.</string>
+    <string name="import_working">Wird importiert: %1$d von %2$d</string>
+    <plurals name="import_done">
+        <item quantity="one">%d Aufnahme importiert</item>
+        <item quantity="other">%d Aufnahmen importiert</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="one">%d war schon importiert</item>
+        <item quantity="other">%d waren schon importiert</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="one">%d war größer als 2 GB</item>
+        <item quantity="other">%d waren größer als 2 GB</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="one">%d konnte nicht gelesen werden</item>
+        <item quantity="other">%d konnten nicht gelesen werden</item>
+    </plurals>
+    <string name="import_ok">OK</string>
+    <string name="import_label">Importierte Aufnahme</string>
+    <string name="share_too_many">Zu viele Anrufe, um sie auf einmal zu teilen. Wähle weniger aus und versuch es noch einmal.</string>
+</resources>

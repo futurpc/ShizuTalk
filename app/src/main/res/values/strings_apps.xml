@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">%1$s call</string>
+    <string name="call_apps_section">Apps</string>
+    <string name="call_apps_title">Calls in apps</string>
+    <string name="call_apps_all">Every app follows your choices</string>
+    <string name="call_apps_off">Never recorded: %1$s</string>
+    <string name="call_apps_list">Record calls in</string>
+    <string name="call_apps_hint">Calls in these apps have no phone number, so they are recorded like other calls without a number. Turn an app off and its calls are never recorded, and no Record button is offered.</string>
+    <string name="call_apps_unsure">When a call starts, ShizuTalk checks which app it is in. If it can\'t tell, the call follows your choices as usual.</string>
+    <string name="call_apps_empty">No calling apps found</string>
+    <string name="call_apps_empty_hint">Apps that make calls, like WhatsApp or Google Meet, show up here once they are installed</string>
+    <string name="call_apps_personal">Personal</string>
+    <string name="call_apps_work">Work</string>
+</resources>

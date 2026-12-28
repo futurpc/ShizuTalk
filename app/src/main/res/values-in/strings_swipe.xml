@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">Daftar panggilan</string>
+    <string name="swipe_right">Geser ke kanan</string>
+    <string name="swipe_left">Geser ke kiri</string>
+    <string name="swipe_pin">Sematkan atau lepas sematan</string>
+    <string name="swipe_backup">Cadangkan ke Drive</string>
+    <string name="swipe_backup_off">Tersedia saat pencadangan Google Drive aktif</string>
+    <string name="swipe_off">Nonaktif</string>
+    <string name="swipe_deleted">Panggilan dipindahkan ke Sampah</string>
+    <string name="undo">Urungkan</string>
+</resources>

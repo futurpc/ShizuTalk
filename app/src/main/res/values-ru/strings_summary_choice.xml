@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nano_hint">Создана Google и встроена в этот телефон. Android разрешает ей работать, только пока ShizuTalk открыт.</string>
+    <string name="local_model_choice_hint">ShizuTalk использует Gemini Nano, пока вы не выберете другую модель. Остальные модели скачиваются один раз и работают на телефоне без интернета. Они работают и при закрытом ShizuTalk, тратят около полминуты на звонок и лучше всего подходят для телефонов с 6 ГБ памяти и больше.</string>
+    <string name="auto_summarize_local_hint">На вашем телефоне, как только готова расшифровка.</string>
+</resources>

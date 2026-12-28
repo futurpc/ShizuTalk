@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">Conectar o Google Drive</string>
+    <string name="drive_connect_hint">Faça backup das suas ligações no seu próprio Google Drive. O ShizuTalk só vê os arquivos que ele mesmo coloca lá.</string>
+    <string name="drive_connecting">Conectando…</string>
+    <string name="drive_connected">Conectado</string>
+    <string name="drive_needs_reconnect">O Google pede que você conecte de novo. Toque para reconectar.</string>
+    <string name="drive_backup">Fazer backup das gravações</string>
+    <string name="drive_backup_hint">Gravações, transcrições e resumos vão para a pasta ShizuTalk do seu Drive. Cada ligação é salva como a gravação e um pequeno arquivo de detalhes, para você trazê-la de volta em qualquer celular. Transcrições e resumos também são salvos em um arquivo de texto que você pode ler.</string>
+    <string name="drive_wifi">Só no Wi-Fi</string>
+    <string name="drive_charging">Só durante o carregamento</string>
+    <string name="drive_pinned">Só ligações fixadas</string>
+    <string name="drive_pinned_hint">As outras ligações ficam só neste celular.</string>
+    <string name="drive_on_phone">Neste celular</string>
+    <string name="drive_keep">Manter uma cópia no celular</string>
+    <string name="drive_keep_hint">As gravações ficam aqui e também no Drive.</string>
+    <string name="drive_remove">Remover do celular depois do envio</string>
+    <string name="drive_remove_hint">Libera espaço. As transcrições e os resumos ficam aqui, e as gravações tocam a partir do Drive.</string>
+    <string name="drive_now">Fazer backup agora</string>
+    <string name="drive_last">Último backup %1$s</string>
+    <string name="drive_never">Nenhum backup ainda</string>
+    <plurals name="drive_pending">
+        <item quantity="one">%d ligação aguardando</item>
+        <item quantity="many">%d ligações aguardando</item>
+        <item quantity="other">%d ligações aguardando</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="one">Não foi possível fazer backup de %d ligação, toque para tentar de novo</item>
+        <item quantity="many">Não foi possível fazer backup de %d ligações, toque para tentar de novo</item>
+        <item quantity="other">Não foi possível fazer backup de %d ligações, toque para tentar de novo</item>
+    </plurals>
+    <string name="drive_waiting_wifi">Aguardando Wi-Fi</string>
+    <string name="drive_waiting_network">Aguardando conexão</string>
+    <string name="drive_waiting_charging">Aguardando o celular carregar</string>
+    <string name="drive_waiting_soon">Começa em breve</string>
+    <string name="drive_running">Fazendo backup, %1$d de %2$d</string>
+    <string name="drive_failed">O último backup não terminou: %1$s</string>
+    <string name="drive_restore">Trazer ligações do Drive</string>
+    <string name="drive_restore_hint">Ligações do seu Drive que não estão neste celular</string>
+    <string name="drive_restore_title">Trazer suas ligações de volta?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="one">%d ligação do seu Google Drive não está neste celular. A transcrição e o resumo voltam na hora, e a gravação toca a partir do Drive. Você pode baixá-la para o celular quando quiser.</item>
+        <item quantity="many">%d ligações do seu Google Drive não estão neste celular. As transcrições e os resumos voltam na hora, e as gravações tocam a partir do Drive. Você pode baixar qualquer uma para o celular quando quiser.</item>
+        <item quantity="other">%d ligações do seu Google Drive não estão neste celular. As transcrições e os resumos voltam na hora, e as gravações tocam a partir do Drive. Você pode baixar qualquer uma para o celular quando quiser.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="one">%d ligação do seu Drive está na lixeira deste celular. Ela volta para as suas ligações.</item>
+        <item quantity="many">%d ligações do seu Drive estão na lixeira deste celular. Elas voltam para as suas ligações.</item>
+        <item quantity="other">%d ligações do seu Drive estão na lixeira deste celular. Elas voltam para as suas ligações.</item>
+    </plurals>
+    <string name="drive_restore_confirm">Trazer de volta</string>
+    <string name="drive_not_now">Agora não</string>
+    <string name="drive_restore_none">Todas as ligações do seu Drive já estão aqui.</string>
+    <string name="drive_checking">Verificando seu Drive…</string>
+    <string name="drive_restoring">Trazendo ligações de volta, %1$d de %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="one">%d ligação trazida de volta.</item>
+        <item quantity="many">%d ligações trazidas de volta.</item>
+        <item quantity="other">%d ligações trazidas de volta.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="one">%d não pôde ser lida.</item>
+        <item quantity="many">%d não puderam ser lidas.</item>
+        <item quantity="other">%d não puderam ser lidas.</item>
+    </plurals>
+    <string name="drive_disconnect">Desconectar</string>
+    <string name="drive_disconnect_title">Desconectar o Google Drive?</string>
+    <string name="drive_disconnect_text">Os backups param. As ligações que já estão no seu Drive continuam lá. As ligações que estão só no Drive não podem ser reproduzidas até você conectar de novo.</string>
+    <string name="drive_disconnect_failed">O ShizuTalk parou de usar seu Drive, mas não conseguiu falar com o Google para remover o acesso. Você pode removê-lo na sua Conta do Google, em Segurança.</string>
+    <string name="drive_delete_note">Apagar uma ligação no ShizuTalk não a apaga do seu Drive.</string>
+    <string name="drive_error_connect">Não foi possível conectar ao Google Drive (%1$s).</string>
+    <string name="drive_error_unavailable">O login do Google não está disponível neste celular.</string>
+    <string name="drive_error_full">Seu Google Drive está cheio.</string>
+    <string name="drive_error_auth">Reconecte o Google Drive em Configurações, Armazenamento.</string>
+    <string name="drive_error_missing">Esta gravação não está mais no seu Google Drive.</string>
+    <string name="drive_error_save">Não foi possível salvar a gravação no celular.</string>
+    <string name="drive_reconnect_title">Reconecte o Google Drive</string>
+    <string name="drive_reconnect_text">O ShizuTalk não pode fazer backup das suas ligações até você conectar o Google Drive de novo.</string>
+    <string name="drive_full_title">O Google Drive está cheio</string>
+    <string name="drive_full_text">O ShizuTalk não pode fazer backup das novas ligações. Libere espaço no seu Drive.</string>
+    <string name="drive_in">No Google Drive</string>
+    <string name="drive_only">Só no Google Drive</string>
+    <string name="drive_fetching">Buscando no Google Drive</string>
+    <string name="drive_download">Baixar para o celular</string>
+    <string name="drive_downloading">Baixando para o celular</string>
+    <string name="drive_connect_to_play">Conecte o Google Drive em Configurações para tocar esta gravação.</string>
+    <string name="drive_try_again">Tentar de novo</string>
+    <string name="drive_summary_on">Backup no Drive</string>
+    <plurals name="drive_backing_up">
+        <item quantity="one">Fazendo backup de %d ligação</item>
+        <item quantity="many">Fazendo backup de %d ligações</item>
+        <item quantity="other">Fazendo backup de %d ligações</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="one">Será feito backup de %d ligação</item>
+        <item quantity="many">Será feito backup de %d ligações</item>
+        <item quantity="other">Será feito backup de %d ligações</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="one">Baixando %d ligação para o celular</item>
+        <item quantity="many">Baixando %d ligações para o celular</item>
+        <item quantity="other">Baixando %d ligações para o celular</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="one">%d ligação já está no celular.</item>
+        <item quantity="many">%d ligações já estão no celular.</item>
+        <item quantity="other">%d ligações já estão no celular.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="one">Não foi possível baixar %d ligação.</item>
+        <item quantity="many">Não foi possível baixar %d ligações.</item>
+        <item quantity="other">Não foi possível baixar %d ligações.</item>
+    </plurals>
+    <string name="drive_text_duration">Duração: %1$s</string>
+    <string name="drive_text_category">Categoria: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="one">%d ligação só está no Drive e não foi compartilhada.</item>
+        <item quantity="many">%d ligações só estão no Drive e não foram compartilhadas.</item>
+        <item quantity="other">%d ligações só estão no Drive e não foram compartilhadas.</item>
+    </plurals>
+</resources>

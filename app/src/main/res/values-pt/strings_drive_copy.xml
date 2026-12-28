@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">Remover do celular</string>
+    <string name="drive_remove_copy_title">Remover do celular?</string>
+    <string name="drive_remove_copy_text">A gravação fica no seu Google Drive e toca de lá. A transcrição e o resumo ficam no celular.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">%d gravação removida do celular.</item>
+        <item quantity="many">%d gravações removidas do celular.</item>
+        <item quantity="other">%d gravações removidas do celular.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d gravação ficou no celular porque não foi possível verificar a cópia no Google Drive.</item>
+        <item quantity="many">%d gravações ficaram no celular porque não foi possível verificar as cópias no Google Drive.</item>
+        <item quantity="other">%d gravações ficaram no celular porque não foi possível verificar as cópias no Google Drive.</item>
+    </plurals>
+</resources>

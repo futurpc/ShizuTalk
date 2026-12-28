@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">Pesquisa com IA</string>
+    <string name="ai_search_hint">Encontra uma ligação pelo assunto, mesmo que você não se lembre das palavras. Tudo fica no seu celular.</string>
+    <string name="ai_search_offer">Encontre uma ligação pelo assunto, mesmo que você não se lembre das palavras. É um único download de %1$s, e tudo fica no seu celular.</string>
+    <string name="ai_search_closest">Ligações mais próximas</string>
+    <string name="ai_search_failed">A pesquisa com IA não pode funcionar agora</string>
+    <string name="ai_search_failed_text">Tente de novo em um minuto.</string>
+    <string name="ai_search_busy_text">O ShizuTalk está ocupado com uma chamada, uma transcrição ou um resumo. A pesquisa começa sozinha quando terminar.</string>
+    <string name="ai_search_memory_text">Seu telefone está com pouca memória. Feche alguns apps e a pesquisa começa sozinha.</string>
+    <string name="ai_search_model_text">O modelo da pesquisa com IA não carregou. Exclua-o em Configurações, em Pesquisa com IA, e baixe de novo.</string>
+    <string name="notif_downloading_search_model">Baixando o modelo de pesquisa com IA</string>
+    <string name="problem_download_search_model">Não foi possível baixar o modelo de pesquisa com IA</string>
+    <string name="ai_search_model">Modelo da pesquisa com IA</string>
+    <string name="ai_search_model_note">Desativar a pesquisa com IA mantém o modelo no celular. Excluir o modelo libera o espaço, e você pode baixá-lo de novo quando quiser.</string>
+    <string name="ai_search_on">Ativada</string>
+    <string name="ai_search_off">Desativada</string>
+    <string name="ai_search_none">Não baixado</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">Preparando %1$d de %2$d ligação</item>
+        <item quantity="many">Preparando %1$d de %2$d ligações</item>
+        <item quantity="other">Preparando %1$d de %2$d ligações</item>
+    </plurals>
+    <string name="ai_search_all_dates">Buscar em todas as datas</string>
+</resources>

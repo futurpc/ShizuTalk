@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">Schließe die Einrichtung ab, um Anrufe aufzunehmen</string>
+    <string name="warning_shizuku_missing">Shizuku ist nicht installiert, daher werden keine Anrufe aufgenommen</string>
+    <string name="warning_shizuku_stopped">Shizuku läuft nicht, daher werden keine Anrufe aufgenommen</string>
+    <string name="warning_shizuku">Bei Shizuku stimmt etwas nicht, daher werden keine Anrufe aufgenommen</string>
+    <string name="warning_permission">Eine Berechtigung fehlt, daher werden keine Anrufe aufgenommen</string>
+    <string name="warning_speech">Anrufe werden erst transkribiert, wenn du das Sprachmodell (%1$s) herunterlädst</string>
+    <string name="warning_action_setup">Einrichten</string>
+    <string name="warning_action_fix">Beheben</string>
+    <string name="warning_action_download">Download</string>
+    <string name="category_all">Alle</string>
+    <string name="category_empty_title">Noch keine Anrufe in „%1$s“</string>
+</resources>

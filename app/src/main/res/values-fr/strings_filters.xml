@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filter_pinned">Épinglés</string>
+    <string name="filter_empty_incoming">Aucun appel entrant pour le moment</string>
+    <string name="filter_empty_outgoing">Aucun appel sortant pour le moment</string>
+    <string name="filter_empty_pinned">Aucun appel épinglé pour le moment</string>
+    <string name="filter_empty_pinned_text">Appuyez de manière prolongée sur des appels, puis choisissez Épingler pour les garder ici.</string>
+</resources>

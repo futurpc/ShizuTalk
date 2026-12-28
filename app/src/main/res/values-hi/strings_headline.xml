@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">विवरण में बदलाव करें</string>
+    <string name="description">विवरण</string>
+    <string name="description_hint">इसे खाली छोड़ दें, तो सारांश के बाद विवरण अपने आप लिख दिया जाएगा।</string>
+</resources>

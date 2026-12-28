@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">Les deux voix étaient silencieuses. L\'audio de l\'appel n\'a peut-être pas été capturé.</string>
+    <string name="summary_no_speech">Aucune parole, donc rien à résumer.</string>
+    <string name="row_no_speech">Aucune parole</string>
+    <string name="summary_too_little">Trop peu de choses ont été dites pendant cet appel pour le résumer.</string>
+</resources>

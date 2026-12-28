@@ -1,0 +1,13 @@
+  AudioModeSessions:
+    None
+
+## Audio mode: 
+- Requested mode = MODE_NORMAL
+- Actual mode = MODE_NORMAL
+- Mode change count = 10
+- Mode owner: 
+   None
+- Mode owner stack: 
+   Empty
+
+  mAudioModeOwner: AudioDeviceBroker$AudioModeInfo[mMode=0, mPid=0, mUid=0, mToken=null]

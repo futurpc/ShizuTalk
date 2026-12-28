@@ -1,0 +1,57 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(shizutalk_llm C CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+set(CMAKE_SHARED_LINKER_FLAGS "${CMAKE_SHARED_LINKER_FLAGS} -Wl,-z,max-page-size=16384")
+set(CMAKE_MODULE_LINKER_FLAGS "${CMAKE_MODULE_LINKER_FLAGS} -Wl,-z,max-page-size=16384")
+
+set(BUILD_SHARED_LIBS ON CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_COMMON OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_TOOLS OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+set(LLAMA_BUILD_SERVER OFF CACHE BOOL "" FORCE)
+set(LLAMA_OPENSSL OFF CACHE BOOL "" FORCE)
+set(LLAMA_CURL OFF CACHE BOOL "" FORCE)
+set(GGML_NATIVE OFF CACHE BOOL "" FORCE)
+set(GGML_OPENMP OFF CACHE BOOL "" FORCE)
+set(GGML_CPU_KLEIDIAI OFF CACHE BOOL "" FORCE)
+set(GGML_CPU_ARM_ARCH "" CACHE STRING "" FORCE)
+set(GGML_BACKEND_DL ON CACHE BOOL "" FORCE)
+set(GGML_CPU_ALL_VARIANTS ON CACHE BOOL "" FORCE)
+
+add_subdirectory(${CMAKE_CURRENT_LIST_DIR}/../../../../third_party/llama.cpp build-llama)
+
+add_library(shizutalk_llm SHARED llm_jni.cpp)
+target_link_libraries(shizutalk_llm llama android log)
+target_link_options(shizutalk_llm PRIVATE "-Wl,-z,max-page-size=16384")
+
+set(LAME_DIR ${CMAKE_CURRENT_LIST_DIR}/../../../../third_party/lame)
+file(GLOB LAME_SOURCES ${LAME_DIR}/libmp3lame/*.c)
+add_library(mp3lame SHARED ${LAME_SOURCES})
+target_include_directories(mp3lame PRIVATE ${LAME_DIR}/libmp3lame PUBLIC ${LAME_DIR}/include)
+target_compile_definitions(mp3lame PRIVATE STDC_HEADERS HAVE_STDINT_H HAVE_LIMITS_H HAVE_ERRNO_H HAVE_FCNTL_H HAVE_STRCHR HAVE_MEMCPY ieee754_float32_t=float)
+target_compile_options(mp3lame PRIVATE -w -O2)
+target_link_libraries(mp3lame m)
+target_link_options(mp3lame PRIVATE "-Wl,-z,max-page-size=16384")
+
+add_library(shizutalk_mp3 SHARED mp3_jni.c)
+target_link_libraries(shizutalk_mp3 mp3lame)
+target_link_options(shizutalk_mp3 PRIVATE "-Wl,-z,max-page-size=16384")
+
+add_library(tinyasr STATIC IMPORTED)
+set_target_properties(tinyasr PROPERTIES IMPORTED_LOCATION ${TINYASR_DIR}/target/aarch64-linux-android/release/libtinyasr.a)
+
+add_library(shizutalk_tinyasr SHARED tinyasr_jni.c)
+target_include_directories(shizutalk_tinyasr PRIVATE ${TINYASR_DIR}/src/include)
+target_compile_options(shizutalk_tinyasr PRIVATE -O2 -Wall)
+target_link_libraries(shizutalk_tinyasr tinyasr z log dl m)
+target_link_options(shizutalk_tinyasr PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,--gc-sections")
+
+find_package(boringssl REQUIRED CONFIG)
+add_library(shizutalk_pairing SHARED pairing_jni.cpp)
+target_compile_options(shizutalk_pairing PRIVATE -Wall -Oz -fvisibility=hidden -ffunction-sections -fdata-sections)
+target_link_libraries(shizutalk_pairing boringssl::ssl_static boringssl::crypto_static)
+target_link_options(shizutalk_pairing PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,--gc-sections" "-Wl,--exclude-libs,ALL" "-Wl,--icf=all")

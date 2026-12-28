@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Диск</string>
+    <string name="drive_connect">Подключить Google Диск</string>
+    <string name="drive_connect_hint">Сохраняйте резервные копии звонков на своём Google Диске. ShizuTalk видит только те файлы, которые сам туда кладёт.</string>
+    <string name="drive_connecting">Подключение…</string>
+    <string name="drive_connected">Подключено</string>
+    <string name="drive_needs_reconnect">Google просит подключиться снова. Нажмите, чтобы переподключить.</string>
+    <string name="drive_backup">Резервное копирование записей</string>
+    <string name="drive_backup_hint">Записи, расшифровки и сводки попадают в папку ShizuTalk на вашем Диске. Каждый звонок сохраняется как запись и небольшой файл с подробностями, чтобы его можно было вернуть на любом телефоне. Расшифровки и сводки также сохраняются в текстовый файл, который можно прочитать.</string>
+    <string name="drive_wifi">Только по Wi-Fi</string>
+    <string name="drive_charging">Только во время зарядки</string>
+    <string name="drive_pinned">Только закреплённые звонки</string>
+    <string name="drive_pinned_hint">Остальные звонки остаются только на этом телефоне.</string>
+    <string name="drive_on_phone">На этом телефоне</string>
+    <string name="drive_keep">Оставлять копию на телефоне</string>
+    <string name="drive_keep_hint">Записи остаются здесь и также хранятся на Диске.</string>
+    <string name="drive_remove">Удалять с телефона после загрузки</string>
+    <string name="drive_remove_hint">Освобождает место. Расшифровки и сводки остаются здесь, а записи воспроизводятся с Диска.</string>
+    <string name="drive_now">Создать копию сейчас</string>
+    <string name="drive_last">Последняя копия: %1$s</string>
+    <string name="drive_never">Копий пока нет</string>
+    <plurals name="drive_pending">
+        <item quantity="one">%d звонок ожидает</item>
+        <item quantity="few">%d звонка ожидают</item>
+        <item quantity="many">%d звонков ожидают</item>
+        <item quantity="other">%d звонка ожидают</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="one">Не удалось сохранить %d звонок, нажмите, чтобы повторить</item>
+        <item quantity="few">Не удалось сохранить %d звонка, нажмите, чтобы повторить</item>
+        <item quantity="many">Не удалось сохранить %d звонков, нажмите, чтобы повторить</item>
+        <item quantity="other">Не удалось сохранить %d звонка, нажмите, чтобы повторить</item>
+    </plurals>
+    <string name="drive_waiting_wifi">Ожидание Wi-Fi</string>
+    <string name="drive_waiting_network">Ожидание подключения</string>
+    <string name="drive_waiting_charging">Ожидание зарядки телефона</string>
+    <string name="drive_waiting_soon">Скоро начнётся</string>
+    <string name="drive_running">Копирование, %1$d из %2$d</string>
+    <string name="drive_failed">Последнее копирование не завершилось: %1$s</string>
+    <string name="drive_restore">Вернуть звонки с Диска</string>
+    <string name="drive_restore_hint">Звонки на вашем Диске, которых нет на этом телефоне</string>
+    <string name="drive_restore_title">Вернуть ваши звонки?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="one">%d звонка с вашего Google Диска нет на этом телефоне. Расшифровка и сводка вернутся сразу, а запись будет воспроизводиться с Диска. Её можно скачать на телефон в любой момент.</item>
+        <item quantity="few">%d звонков с вашего Google Диска нет на этом телефоне. Расшифровки и сводки вернутся сразу, а записи будут воспроизводиться с Диска. Любую из них можно скачать на телефон в любой момент.</item>
+        <item quantity="many">%d звонков с вашего Google Диска нет на этом телефоне. Расшифровки и сводки вернутся сразу, а записи будут воспроизводиться с Диска. Любую из них можно скачать на телефон в любой момент.</item>
+        <item quantity="other">%d звонка с вашего Google Диска нет на этом телефоне. Расшифровки и сводки вернутся сразу, а записи будут воспроизводиться с Диска. Любую из них можно скачать на телефон в любой момент.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="one">%d звонок с вашего Диска лежит в корзине на этом телефоне. Он вернётся в список звонков.</item>
+        <item quantity="few">%d звонка с вашего Диска лежат в корзине на этом телефоне. Они вернутся в список звонков.</item>
+        <item quantity="many">%d звонков с вашего Диска лежат в корзине на этом телефоне. Они вернутся в список звонков.</item>
+        <item quantity="other">%d звонка с вашего Диска лежат в корзине на этом телефоне. Они вернутся в список звонков.</item>
+    </plurals>
+    <string name="drive_restore_confirm">Вернуть</string>
+    <string name="drive_not_now">Не сейчас</string>
+    <string name="drive_restore_none">Все звонки с вашего Диска уже здесь.</string>
+    <string name="drive_checking">Проверка Диска…</string>
+    <string name="drive_restoring">Возвращение звонков, %1$d из %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="one">Возвращён %d звонок.</item>
+        <item quantity="few">Возвращено %d звонка.</item>
+        <item quantity="many">Возвращено %d звонков.</item>
+        <item quantity="other">Возвращено %d звонка.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="one">Не удалось прочитать: %d.</item>
+        <item quantity="few">Не удалось прочитать: %d.</item>
+        <item quantity="many">Не удалось прочитать: %d.</item>
+        <item quantity="other">Не удалось прочитать: %d.</item>
+    </plurals>
+    <string name="drive_disconnect">Отключить</string>
+    <string name="drive_disconnect_title">Отключить Google Диск?</string>
+    <string name="drive_disconnect_text">Резервное копирование остановится. Звонки, которые уже есть на вашем Диске, останутся там. Звонки, которые есть только на Диске, нельзя будет воспроизвести, пока вы снова не подключитесь.</string>
+    <string name="drive_disconnect_failed">ShizuTalk больше не использует ваш Диск, но не смог связаться с Google, чтобы отозвать доступ. Вы можете отозвать его в аккаунте Google, в разделе «Безопасность».</string>
+    <string name="drive_delete_note">Если удалить звонок в ShizuTalk, он останется на вашем Диске.</string>
+    <string name="drive_error_connect">Не удалось подключиться к Google Диску (%1$s).</string>
+    <string name="drive_error_unavailable">Вход через Google недоступен на этом телефоне.</string>
+    <string name="drive_error_full">Ваш Google Диск заполнен.</string>
+    <string name="drive_error_auth">Снова подключите Google Диск в разделе «Настройки», «Хранилище».</string>
+    <string name="drive_error_missing">Этой записи больше нет на вашем Google Диске.</string>
+    <string name="drive_error_save">Не удалось сохранить запись на телефоне.</string>
+    <string name="drive_reconnect_title">Снова подключите Google Диск</string>
+    <string name="drive_reconnect_text">ShizuTalk не может сохранять копии звонков, пока вы снова не подключите Google Диск.</string>
+    <string name="drive_full_title">Google Диск заполнен</string>
+    <string name="drive_full_text">ShizuTalk не может сохранять копии новых звонков. Освободите место на Диске.</string>
+    <string name="drive_in">На Google Диске</string>
+    <string name="drive_only">Только на Google Диске</string>
+    <string name="drive_fetching">Загрузка с Google Диска</string>
+    <string name="drive_download">Скачать на телефон</string>
+    <string name="drive_downloading">Скачивание на телефон</string>
+    <string name="drive_connect_to_play">Подключите Google Диск в настройках, чтобы воспроизвести эту запись.</string>
+    <string name="drive_try_again">Повторить</string>
+    <string name="drive_summary_on">Копия на Диске</string>
+    <plurals name="drive_backing_up">
+        <item quantity="one">Копирование %d звонка на Диск</item>
+        <item quantity="few">Копирование %d звонков на Диск</item>
+        <item quantity="many">Копирование %d звонков на Диск</item>
+        <item quantity="other">Копирование %d звонка на Диск</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="one">%d звонок будет скопирован на Диск</item>
+        <item quantity="few">%d звонка будут скопированы на Диск</item>
+        <item quantity="many">%d звонков будут скопированы на Диск</item>
+        <item quantity="other">%d звонка будут скопированы на Диск</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="one">Скачивание %d звонка на телефон</item>
+        <item quantity="few">Скачивание %d звонков на телефон</item>
+        <item quantity="many">Скачивание %d звонков на телефон</item>
+        <item quantity="other">Скачивание %d звонка на телефон</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="one">%d звонок теперь на телефоне.</item>
+        <item quantity="few">%d звонка теперь на телефоне.</item>
+        <item quantity="many">%d звонков теперь на телефоне.</item>
+        <item quantity="other">%d звонка теперь на телефоне.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="one">Не удалось скачать %d звонок.</item>
+        <item quantity="few">Не удалось скачать %d звонка.</item>
+        <item quantity="many">Не удалось скачать %d звонков.</item>
+        <item quantity="other">Не удалось скачать %d звонка.</item>
+    </plurals>
+    <string name="drive_text_duration">Длительность: %1$s</string>
+    <string name="drive_text_category">Категория: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="one">%d звонок есть только в Drive, поэтому он не отправлен.</item>
+        <item quantity="few">%d звонка есть только в Drive, поэтому они не отправлены.</item>
+        <item quantity="many">%d звонков есть только в Drive, поэтому они не отправлены.</item>
+        <item quantity="other">%d звонка есть только в Drive, поэтому они не отправлены.</item>
+    </plurals>
+</resources>

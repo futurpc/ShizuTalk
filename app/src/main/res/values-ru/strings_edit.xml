@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">Поделиться фрагментом</string>
+    <string name="share_m4a">Поделиться в формате M4A</string>
+    <string name="trim">Обрезать</string>
+    <string name="clip_title">Поделиться фрагментом</string>
+    <string name="trim_title">Обрезать запись</string>
+    <string name="range_hint">Перетащите края или нажмите на строки, чтобы выбрать их.</string>
+    <string name="range_length">Выбрано: %1$s</string>
+    <string name="range_lines">Строки</string>
+    <string name="range_preview">Прослушать фрагмент</string>
+    <string name="range_stop">Стоп</string>
+    <string name="clip_with_text">Добавить эти строки текстом</string>
+    <string name="clip_as_m4a">Поделиться в формате M4A</string>
+    <string name="clip_share">Поделиться фрагментом</string>
+    <string name="clip_working">Создание фрагмента</string>
+    <string name="trim_keep">Оставить только этот фрагмент</string>
+    <string name="trim_remove">Удалить этот фрагмент</string>
+    <string name="trim_keep_title">Оставить только этот фрагмент?</string>
+    <string name="trim_remove_title">Удалить этот фрагмент?</string>
+    <string name="trim_keep_text">Всё до %1$s и после %2$s будет удалено из записи, а расшифровка обрезана соответственно. Это действие нельзя отменить.</string>
+    <string name="trim_remove_text">Фрагмент с %1$s по %2$s будет удалён из записи, расшифровка обрезана соответственно, а сводка очищена. Это действие нельзя отменить.</string>
+    <string name="trim_copy_note">Копия в вашей папке не изменится.</string>
+    <string name="trim_keep_confirm">Оставить</string>
+    <string name="trim_remove_confirm">Удалить</string>
+    <string name="trim_working">Обрезка</string>
+    <string name="edit_failed">Не получилось, поэтому ничего не изменено.</string>
+    <string name="m4a_text">M4A воспроизводится почти на любом телефоне или компьютере.</string>
+    <string name="m4a_together">Обе стороны вместе</string>
+    <string name="m4a_separate">Каждая сторона в своём наушнике</string>
+    <string name="m4a_working">Создание M4A</string>
+    <string name="m4a_share">Поделиться</string>
+    <string name="clip_text_header">%1$s, с %2$s по %3$s</string>
+</resources>

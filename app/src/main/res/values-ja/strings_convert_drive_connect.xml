@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="other">%d 件の録音は Google ドライブにのみ保存されています。ダウンロードして変換するには、設定で Google ドライブに接続してください。</item>
+    </plurals>
+</resources>

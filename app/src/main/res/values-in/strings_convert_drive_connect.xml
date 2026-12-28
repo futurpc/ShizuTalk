@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="other">%d rekaman hanya ada di Google Drive. Hubungkan Google Drive di Setelan untuk mendownloadnya ke ponsel, lalu konversi.</item>
+    </plurals>
+</resources>

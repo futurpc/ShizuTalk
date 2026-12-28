@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">Beide Seiten waren still. Möglicherweise wurde das Anrufaudio nicht erfasst.</string>
+    <string name="summary_no_speech">Keine Sprache, also nichts zusammenzufassen.</string>
+    <string name="row_no_speech">Keine Sprache</string>
+    <string name="summary_too_little">In diesem Anruf wurde zu wenig gesagt, um ihn zusammenzufassen.</string>
+</resources>

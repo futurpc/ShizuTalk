@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">Zusammenfassung aktualisieren</string>
+    <string name="summary_outdated">Du hast das Transkript nach dieser Zusammenfassung bearbeitet.</string>
+    <string name="add_description">Beschreibung hinzufügen</string>
+    <string name="section_appearance">Darstellung</string>
+    <string name="appearance_theme">Design</string>
+    <string name="theme_system">Systemstandard</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_system_hint">Folgt der Einstellung für das dunkle Design deines Smartphones.</string>
+    <string name="theme_fixed_hint">ShizuTalk behält dieses Aussehen, egal welches Design dein Smartphone verwendet.</string>
+    <string name="appearance_dynamic">Farben aus deinem Hintergrund</string>
+    <string name="appearance_dynamic_hint">Die Farben deines Smartphones statt des Blaugrüns von ShizuTalk verwenden.</string>
+    <string name="appearance_summary_dynamic">%1$s · Hintergrundfarben</string>
+    <string name="app_language">Sprache</string>
+    <string name="language_system">Systemsprache</string>
+    <string name="transcript_edit">Bearbeiten</string>
+    <string name="transcript_edit_done">Fertig</string>
+    <string name="transcript_edit_hint">Tippe auf eine Zeile, um sie zu korrigieren, oder auf +, um eine hinzuzufügen.</string>
+    <string name="transcript_edit_tip">Ein Wort falsch? Tippe auf „Bearbeiten“, um eine Zeile zu korrigieren. Die Zusammenfassung kann deine Korrektur dann nutzen.</string>
+    <string name="transcript_edit_tip_dismiss">Tipp schließen</string>
+</resources>

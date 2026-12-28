@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_split_until">كل طرف مسجّل على حدة حتى %1$s</string>
+    <string name="together_mono">كان إعداد «أحادي» مفعّلًا، لذا سُجّل الطرفان معًا ولا تُظهر الأسطر من تحدّث.</string>
+    <string name="together_one_sound">قدّم الهاتف هذه المكالمة كصوت واحد، لذا لا تُظهر الأسطر من تحدّث.</string>
+    <string name="together_at_start">وصل أحد الطرفين صامتًا في البداية، لذا سُجّلت المكالمة بالطرفين معًا ولا تُظهر الأسطر من تحدّث.</string>
+    <string name="together_from">منذ %1$s لم يعد ممكنًا تسجيل كل طرف على حدة، لذا سُجّل الباقي معًا ولا تُظهر تلك الأسطر من تحدّث.</string>
+    <string name="together_unknown">سُجّل الطرفان معًا، لذا لا تُظهر الأسطر من تحدّث.</string>
+</resources>

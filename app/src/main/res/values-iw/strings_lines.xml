@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">הוספת שורה מתחת</string>
+    <string name="line_add_title">הוספת שורה</string>
+    <string name="line_add">הוספה</string>
+    <string name="line_deleted">השורה נמחקה</string>
+    <string name="line_added">השורה נוספה</string>
+    <string name="line_copy">העתקה</string>
+    <plurals name="lines_deleted">
+        <item quantity="one">שורה אחת נמחקה (%d)</item>
+        <item quantity="two">%d שורות נמחקו</item>
+        <item quantity="other">%d שורות נמחקו</item>
+    </plurals>
+</resources>

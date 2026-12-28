@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">Recording quality</string>
+    <string name="quality_format">Format</string>
+    <string name="format_opus_hint">Recommended: up to half the size of MP3 with the same clear speech. Pick MP3 to open recordings in any app.</string>
+    <string name="format_aac_hint">Plays in every player and editor. Files are about twice the size.</string>
+    <string name="quality_level">Quality</string>
+    <string name="quality_small">Small</string>
+    <string name="quality_standard">Standard</string>
+    <string name="quality_high">High</string>
+    <string name="quality_size">About %1$s per hour of calls.</string>
+    <string name="quality_channels">Sides of the call</string>
+    <string name="channels_stereo">Stereo</string>
+    <string name="channels_mono">Mono</string>
+    <string name="channels_stereo_hint">You and the other person on separate channels, so the transcript knows who said what.</string>
+    <string name="channels_mono_hint">Both sides mixed into one channel for smaller files. The transcript cannot tell who spoke.</string>
+    <string name="quality_next_call">Changes apply from the next call.</string>
+    <string name="rules_always">Always record</string>
+    <string name="rules_never">Never record</string>
+    <string name="rules_number">Phone number</string>
+    <string name="rules_add">Add</string>
+    <string name="rules_remove">Remove</string>
+    <string name="vibrate_title">Vibrate when recording starts and stops</string>
+    <string name="vibrate_hint">One short buzz when it starts, two when it stops.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_again">إعادة التحويل إلى نص</string>
+    <string name="transcribe_again_title">إعادة التحويل إلى نص؟</string>
+    <string name="transcribe_again_text">سيتم استبدال تعديلاتك على هذا النص بالنص الجديد.</string>
+</resources>

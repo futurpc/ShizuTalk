@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">Google Drive verbinden</string>
+    <string name="drive_connect_hint">Sichere deine Anrufe in deinem eigenen Google Drive. ShizuTalk sieht nur die Dateien, die es selbst dort ablegt.</string>
+    <string name="drive_connecting">Wird verbunden…</string>
+    <string name="drive_connected">Verbunden</string>
+    <string name="drive_needs_reconnect">Google bittet dich, die Verbindung zu erneuern. Zum Verbinden tippen.</string>
+    <string name="drive_backup">Aufnahmen sichern</string>
+    <string name="drive_backup_hint">Aufnahmen, Transkripte und Zusammenfassungen landen im Ordner ShizuTalk in deinem Drive. Jeder Anruf wird als Aufnahme und kleine Detaildatei gespeichert, damit du ihn auf jedem Smartphone zurückholen kannst. Transkripte und Zusammenfassungen kommen außerdem in eine Textdatei, die du lesen kannst.</string>
+    <string name="drive_wifi">Nur über WLAN</string>
+    <string name="drive_charging">Nur beim Laden</string>
+    <string name="drive_pinned">Nur angeheftete Anrufe</string>
+    <string name="drive_pinned_hint">Andere Anrufe bleiben nur auf diesem Smartphone.</string>
+    <string name="drive_on_phone">Auf diesem Smartphone</string>
+    <string name="drive_keep">Kopie auf dem Smartphone behalten</string>
+    <string name="drive_keep_hint">Aufnahmen bleiben hier und liegen zusätzlich in Drive.</string>
+    <string name="drive_remove">Nach dem Hochladen vom Smartphone entfernen</string>
+    <string name="drive_remove_hint">Schafft Platz. Transkripte und Zusammenfassungen bleiben hier, die Aufnahmen werden aus Drive abgespielt.</string>
+    <string name="drive_now">Jetzt sichern</string>
+    <string name="drive_last">Letzte Sicherung %1$s</string>
+    <string name="drive_never">Noch nicht gesichert</string>
+    <plurals name="drive_pending">
+        <item quantity="one">%d Anruf wartet</item>
+        <item quantity="other">%d Anrufe warten</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="one">%d Anruf konnte nicht gesichert werden, zum erneuten Versuch tippen</item>
+        <item quantity="other">%d Anrufe konnten nicht gesichert werden, zum erneuten Versuch tippen</item>
+    </plurals>
+    <string name="drive_waiting_wifi">Wartet auf WLAN</string>
+    <string name="drive_waiting_network">Wartet auf eine Verbindung</string>
+    <string name="drive_waiting_charging">Wartet, bis das Smartphone lädt</string>
+    <string name="drive_waiting_soon">Startet gleich</string>
+    <string name="drive_running">Wird gesichert, %1$d von %2$d</string>
+    <string name="drive_failed">Die letzte Sicherung wurde nicht abgeschlossen: %1$s</string>
+    <string name="drive_restore">Anrufe aus Drive zurückholen</string>
+    <string name="drive_restore_hint">Anrufe in deinem Drive, die nicht auf diesem Smartphone sind</string>
+    <string name="drive_restore_title">Deine Anrufe zurückholen?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="one">%d Anruf in deinem Google Drive ist nicht auf diesem Smartphone. Transkript und Zusammenfassung kommen sofort zurück, die Aufnahme wird aus Drive abgespielt. Du kannst sie jederzeit aufs Smartphone laden.</item>
+        <item quantity="other">%d Anrufe in deinem Google Drive sind nicht auf diesem Smartphone. Transkripte und Zusammenfassungen kommen sofort zurück, die Aufnahmen werden aus Drive abgespielt. Du kannst jede davon jederzeit aufs Smartphone laden.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="one">%d Anruf aus deinem Drive liegt im Papierkorb auf diesem Smartphone. Er kommt zurück zu deinen Anrufen.</item>
+        <item quantity="other">%d Anrufe aus deinem Drive liegen im Papierkorb auf diesem Smartphone. Sie kommen zurück zu deinen Anrufen.</item>
+    </plurals>
+    <string name="drive_restore_confirm">Zurückholen</string>
+    <string name="drive_not_now">Nicht jetzt</string>
+    <string name="drive_restore_none">Alle Anrufe in deinem Drive sind schon hier.</string>
+    <string name="drive_checking">Dein Drive wird geprüft…</string>
+    <string name="drive_restoring">Anrufe werden zurückgeholt, %1$d von %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="one">%d Anruf zurückgeholt.</item>
+        <item quantity="other">%d Anrufe zurückgeholt.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="one">%d konnte nicht gelesen werden.</item>
+        <item quantity="other">%d konnten nicht gelesen werden.</item>
+    </plurals>
+    <string name="drive_disconnect">Trennen</string>
+    <string name="drive_disconnect_title">Google Drive trennen?</string>
+    <string name="drive_disconnect_text">Die Sicherung stoppt. Anrufe, die schon in deinem Drive sind, bleiben dort. Anrufe, die nur in Drive liegen, lassen sich erst wieder abspielen, wenn du dich erneut verbindest.</string>
+    <string name="drive_disconnect_failed">ShizuTalk nutzt dein Drive nicht mehr, konnte Google aber nicht erreichen, um den Zugriff zu entfernen. Du kannst ihn in deinem Google-Konto unter Sicherheit entfernen.</string>
+    <string name="drive_delete_note">Wenn du einen Anruf in ShizuTalk löschst, bleibt er in deinem Drive.</string>
+    <string name="drive_error_connect">Keine Verbindung zu Google Drive möglich (%1$s).</string>
+    <string name="drive_error_unavailable">Die Anmeldung mit Google ist auf diesem Smartphone nicht verfügbar.</string>
+    <string name="drive_error_full">Dein Google Drive ist voll.</string>
+    <string name="drive_error_auth">Verbinde Google Drive unter Einstellungen, Speicher neu.</string>
+    <string name="drive_error_missing">Diese Aufnahme ist nicht mehr in deinem Google Drive.</string>
+    <string name="drive_error_save">Die Aufnahme konnte nicht auf dem Smartphone gespeichert werden.</string>
+    <string name="drive_reconnect_title">Google Drive neu verbinden</string>
+    <string name="drive_reconnect_text">ShizuTalk kann deine Anrufe erst wieder sichern, wenn du Google Drive neu verbindest.</string>
+    <string name="drive_full_title">Google Drive ist voll</string>
+    <string name="drive_full_text">ShizuTalk kann neue Anrufe nicht sichern. Schaffe Platz in deinem Drive.</string>
+    <string name="drive_in">In Google Drive</string>
+    <string name="drive_only">Nur in Google Drive</string>
+    <string name="drive_fetching">Wird aus Google Drive geladen</string>
+    <string name="drive_download">Aufs Smartphone laden</string>
+    <string name="drive_downloading">Wird aufs Smartphone geladen</string>
+    <string name="drive_connect_to_play">Verbinde Google Drive in den Einstellungen, um diese Aufnahme abzuspielen.</string>
+    <string name="drive_try_again">Erneut versuchen</string>
+    <string name="drive_summary_on">In Drive gesichert</string>
+    <plurals name="drive_backing_up">
+        <item quantity="one">%d Anruf wird jetzt gesichert</item>
+        <item quantity="other">%d Anrufe werden jetzt gesichert</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="one">%d Anruf wird später gesichert</item>
+        <item quantity="other">%d Anrufe werden später gesichert</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="one">%d Anruf wird aufs Smartphone geladen</item>
+        <item quantity="other">%d Anrufe werden aufs Smartphone geladen</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="one">%d Anruf ist jetzt auf dem Smartphone.</item>
+        <item quantity="other">%d Anrufe sind jetzt auf dem Smartphone.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="one">%d Anruf konnte nicht geladen werden.</item>
+        <item quantity="other">%d Anrufe konnten nicht geladen werden.</item>
+    </plurals>
+    <string name="drive_text_duration">Dauer: %1$s</string>
+    <string name="drive_text_category">Kategorie: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="one">%d Anruf ist nur in Drive und wurde nicht geteilt.</item>
+        <item quantity="other">%d Anrufe sind nur in Drive und wurden nicht geteilt.</item>
+    </plurals>
+</resources>

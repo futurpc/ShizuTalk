@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">Bloqueo de la app</string>
+    <string name="lock_hint">Pide tu huella dactilar, tu rostro o el bloqueo de pantalla para abrir ShizuTalk. Las notificaciones dejan de mostrar quién llamó y qué se dijo.</string>
+    <string name="lock_unavailable">Primero configura un bloqueo de pantalla en tu teléfono.</string>
+    <string name="lock_after">Bloquear después de</string>
+    <string name="lock_after_now">De inmediato</string>
+    <string name="lock_after_1m">1 minuto en segundo plano</string>
+    <string name="lock_after_5m">5 minutos en segundo plano</string>
+    <string name="hide_recents">Ocultar en apps recientes</string>
+    <string name="hide_recents_hint">Oculta la vista previa en apps recientes. Esto también impide tomar capturas de pantalla de ShizuTalk.</string>
+    <string name="lock_prompt_title">Desbloquear ShizuTalk</string>
+    <string name="lock_screen_title">ShizuTalk está bloqueado</string>
+    <string name="lock_screen_text">Las llamadas se siguen grabando mientras la app está bloqueada.</string>
+    <string name="lock_unlock">Desbloquear</string>
+    <string name="lock_notification_text">Hay una llamada lista. Desbloquea ShizuTalk para verla.</string>
+</resources>

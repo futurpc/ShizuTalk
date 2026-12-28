@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive">
+        <item quantity="one">%d Aufnahme ist nur in Google Drive. Lade sie zuerst aufs Smartphone, um sie umzuwandeln.</item>
+        <item quantity="other">%d Aufnahmen sind nur in Google Drive. Lade sie zuerst aufs Smartphone, um sie umzuwandeln.</item>
+    </plurals>
+    <plurals name="convert_skip_gone">
+        <item quantity="one">%d Aufnahme hat kein Audio mehr auf diesem Smartphone und kann nicht umgewandelt werden.</item>
+        <item quantity="other">%d Aufnahmen haben kein Audio mehr auf diesem Smartphone und können nicht umgewandelt werden.</item>
+    </plurals>
+</resources>

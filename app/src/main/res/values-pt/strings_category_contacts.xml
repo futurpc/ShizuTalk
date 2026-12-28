@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">Regras</string>
+    <string name="category_rules_text">As novas ligações que atendem a uma destas regras entram nesta categoria automaticamente.</string>
+    <string name="category_rule_contacts">Basta um destes contatos.</string>
+    <string name="category_rule_only_contacts">Basta um destes contatos. Em uma regra só com contatos, cada contato pode estar em uma só categoria.</string>
+    <string name="category_rule_remove_title">Remover esta regra?</string>
+    <string name="category_add_rule">Adicionar regra</string>
+    <string name="category_rule_new">Nova regra</string>
+    <string name="category_rule_edit">Editar regra</string>
+    <string name="category_rule_text">A ligação precisa atender a tudo o que você definir aqui.</string>
+    <string name="category_rule_words">Palavras ditas na ligação</string>
+    <string name="category_rule_words_hint">Separe as palavras com vírgulas. Uma delas já basta. Elas são verificadas quando a transcrição fica pronta.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="one">Adicionar %d ligação anterior</item>
+        <item quantity="many">Adicionar %d ligações anteriores</item>
+        <item quantity="other">Adicionar %d ligações anteriores</item>
+    </plurals>
+    <string name="category_rule_apps">Telefone ou app</string>
+    <string name="category_rule_phone">Ligações telefônicas</string>
+</resources>

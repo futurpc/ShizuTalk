@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">設定をリセット</string>
+    <string name="reset_settings_hint">初期設定に戻します。通話と、どの通話を録音するかの設定はそのままです。</string>
+    <string name="reset_settings_title">設定をリセットしますか？</string>
+    <string name="reset_settings_text">録音品質とモノラル、再生、通知、テーマ、スワイプ操作などの設定が初期設定に戻ります。通話、録音する通話の設定、自動削除、ストレージ、ドライブへのバックアップ、アプリのロック、言語はそのまま残ります。</string>
+    <string name="reset_settings_confirm">リセット</string>
+    <string name="reset_settings_done">設定をリセットしました</string>
+</resources>

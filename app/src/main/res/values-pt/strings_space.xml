@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_transcript_models">Modelos de transcrição</string>
+    <string name="space_summary_models">Modelos de resumo</string>
+    <string name="space_other">App e outros arquivos</string>
+</resources>

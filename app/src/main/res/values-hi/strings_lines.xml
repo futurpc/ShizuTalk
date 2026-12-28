@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">नीचे लाइन जोड़ें</string>
+    <string name="line_add_title">लाइन जोड़ें</string>
+    <string name="line_add">जोड़ें</string>
+    <string name="line_deleted">लाइन मिटा दी गई</string>
+    <string name="line_added">लाइन जोड़ दी गई</string>
+    <string name="line_copy">कॉपी करें</string>
+    <plurals name="lines_deleted">
+        <item quantity="one">%d लाइन मिटा दी गई</item>
+        <item quantity="other">%d लाइनें मिटा दी गईं</item>
+    </plurals>
+</resources>

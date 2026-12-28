@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">التشغيل</string>
+    <string name="player_speed">السرعة</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">تخطّي فترات الصمت</string>
+    <string name="player_split_sides">كل طرف في أذن منفصلة</string>
+    <string name="player_split_sides_hint">عند إيقاف الخيار، يُسمع الطرفان في كلتا الأذنين. تحتفظ الملفات المحفوظة بالطرفين منفصلين، لذا يمكن للمشغّلات الأخرى فصلهما.</string>
+    <string name="player_even_sides">موازنة صوت الطرفين</string>
+    <string name="player_earpiece">سماعة الأذن عند وضع الهاتف على أذنك</string>
+    <string name="player_back">الرجوع 10 ثوانٍ</string>
+    <string name="player_forward">التقدّم 10 ثوانٍ</string>
+    <string name="playback_channel">التشغيل</string>
+</resources>

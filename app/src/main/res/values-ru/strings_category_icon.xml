@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_icon">Значок</string>
+    <string name="category_icon_none">Без значка</string>
+    <string name="category_icon_number">Значок %1$d</string>
+    <string name="category_emoji">Или введите эмодзи</string>
+    <string name="category_color">Цвет</string>
+    <string name="category_color_number">Цвет %1$d</string>
+</resources>

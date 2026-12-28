@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">Altına satır ekle</string>
+    <string name="line_add_title">Satır ekle</string>
+    <string name="line_add">Ekle</string>
+    <string name="line_deleted">Satır silindi</string>
+    <string name="line_added">Satır eklendi</string>
+    <string name="line_copy">Kopyala</string>
+    <plurals name="lines_deleted">
+        <item quantity="one">%d satır silindi</item>
+        <item quantity="other">%d satır silindi</item>
+    </plurals>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">איכות ההקלטה</string>
+    <string name="quality_format">פורמט</string>
+    <string name="format_opus_hint">מומלץ: עד חצי מהגודל של MP3, עם דיבור ברור באותה מידה. כדי לפתוח הקלטות בכל אפליקציה, כדאי לבחור MP3.</string>
+    <string name="format_aac_hint">מתנגן בכל נגן ועורך. הקבצים גדולים בערך פי שניים.</string>
+    <string name="quality_level">איכות</string>
+    <string name="quality_small">חסכונית</string>
+    <string name="quality_standard">רגילה</string>
+    <string name="quality_high">גבוהה</string>
+    <string name="quality_size">בערך %1$s לכל שעת שיחה.</string>
+    <string name="quality_channels">צדי השיחה</string>
+    <string name="channels_stereo">סטריאו</string>
+    <string name="channels_mono">מונו</string>
+    <string name="channels_stereo_hint">הקול שלך והקול של הצד השני בערוצים נפרדים, כך שהתמליל יודע מי אמר מה.</string>
+    <string name="channels_mono_hint">שני הצדדים משולבים בערוץ אחד, לקבצים קטנים יותר. התמליל לא יכול לדעת מי דיבר.</string>
+    <string name="quality_next_call">השינויים חלים מהשיחה הבאה.</string>
+    <string name="rules_always">תמיד להקליט</string>
+    <string name="rules_never">אף פעם לא להקליט</string>
+    <string name="rules_number">מספר טלפון</string>
+    <string name="rules_add">הוספה</string>
+    <string name="rules_remove">הסרה</string>
+    <string name="vibrate_title">רטט כשההקלטה מתחילה ונעצרת</string>
+    <string name="vibrate_hint">רטט קצר אחד בהתחלה, שניים בסיום.</string>
+</resources>

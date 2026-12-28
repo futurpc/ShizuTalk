@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">Enregistrer en fichier texte</string>
+    <string name="text_file_saved">Fichier texte enregistré</string>
+    <string name="text_file_failed">Le fichier texte n\'a pas pu être enregistré</string>
+</resources>

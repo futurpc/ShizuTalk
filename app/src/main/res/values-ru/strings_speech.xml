@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pack_update_available">Доступно обновление · %1$s</string>
+    <string name="pack_update">Обновить</string>
+    <string name="transcripts_summary_update">%1$s, есть обновление</string>
+    <string name="pack_delete_shared_title">Удалить речевую модель?</string>
+    <string name="pack_delete_shared_text">%1$s используют одну речевую модель, поэтому при её удалении пропадут все эти языки.</string>
+</resources>

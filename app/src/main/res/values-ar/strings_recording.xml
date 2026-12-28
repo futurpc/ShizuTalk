@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">جودة التسجيل</string>
+    <string name="quality_format">التنسيق</string>
+    <string name="format_opus_hint">مستحسن: حتى نصف حجم MP3 مع الوضوح نفسه في الكلام. يمكنك اختيار MP3 لفتح التسجيلات في أي تطبيق.</string>
+    <string name="format_aac_hint">يعمل في كل المشغّلات وبرامج التحرير. الملفات أكبر بنحو الضعف.</string>
+    <string name="quality_level">الجودة</string>
+    <string name="quality_small">اقتصادية</string>
+    <string name="quality_standard">عادية</string>
+    <string name="quality_high">عالية</string>
+    <string name="quality_size">نحو %1$s لكل ساعة من المكالمات.</string>
+    <string name="quality_channels">طرفا المكالمة</string>
+    <string name="channels_stereo">ستيريو</string>
+    <string name="channels_mono">أحادي</string>
+    <string name="channels_stereo_hint">صوتك وصوت الطرف الآخر على قناتين منفصلتين، لذا يعرف النص من قال ماذا.</string>
+    <string name="channels_mono_hint">يتم دمج الطرفين في قناة واحدة لتصغير حجم الملفات. ولا يمكن للنص تمييز المتحدث.</string>
+    <string name="quality_next_call">تسري التغييرات بدءًا من المكالمة التالية.</string>
+    <string name="rules_always">التسجيل دائمًا</string>
+    <string name="rules_never">عدم التسجيل أبدًا</string>
+    <string name="rules_number">رقم الهاتف</string>
+    <string name="rules_add">إضافة</string>
+    <string name="rules_remove">إزالة</string>
+    <string name="vibrate_title">الاهتزاز عند بدء التسجيل وإيقافه</string>
+    <string name="vibrate_hint">اهتزازة قصيرة واحدة عند البدء، واثنتان عند الإيقاف.</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">Ausschnitt teilen</string>
+    <string name="share_m4a">Als M4A teilen</string>
+    <string name="trim">Kürzen</string>
+    <string name="clip_title">Ausschnitt teilen</string>
+    <string name="trim_title">Aufnahme kürzen</string>
+    <string name="range_hint">Ziehe an den beiden Enden oder tippe auf Zeilen, um sie auszuwählen.</string>
+    <string name="range_length">%1$s ausgewählt</string>
+    <string name="range_lines">Zeilen</string>
+    <string name="range_preview">Diesen Teil abspielen</string>
+    <string name="range_stop">Stopp</string>
+    <string name="clip_with_text">Diese Zeilen als Text hinzufügen</string>
+    <string name="clip_as_m4a">Als M4A teilen</string>
+    <string name="clip_share">Ausschnitt teilen</string>
+    <string name="clip_working">Ausschnitt wird erstellt</string>
+    <string name="trim_keep">Nur diesen Teil behalten</string>
+    <string name="trim_remove">Diesen Teil entfernen</string>
+    <string name="trim_keep_title">Nur diesen Teil behalten?</string>
+    <string name="trim_remove_title">Diesen Teil entfernen?</string>
+    <string name="trim_keep_text">Alles vor %1$s und nach %2$s wird aus der Aufnahme gelöscht und das Transkript entsprechend gekürzt. Das lässt sich nicht rückgängig machen.</string>
+    <string name="trim_remove_text">Der Teil von %1$s bis %2$s wird aus der Aufnahme gelöscht, das Transkript entsprechend gekürzt und die Zusammenfassung entfernt. Das lässt sich nicht rückgängig machen.</string>
+    <string name="trim_copy_note">Die Kopie in deinem Ordner wird nicht geändert.</string>
+    <string name="trim_keep_confirm">Behalten</string>
+    <string name="trim_remove_confirm">Entfernen</string>
+    <string name="trim_working">Wird gekürzt</string>
+    <string name="edit_failed">Das hat nicht funktioniert, es wurde nichts geändert.</string>
+    <string name="m4a_text">M4A lässt sich auf fast jedem Smartphone oder Computer abspielen.</string>
+    <string name="m4a_together">Beide Seiten zusammen</string>
+    <string name="m4a_separate">Jede Seite auf einem eigenen Ohr</string>
+    <string name="m4a_working">M4A wird erstellt</string>
+    <string name="m4a_share">Teilen</string>
+    <string name="clip_text_header">%1$s, %2$s bis %3$s</string>
+</resources>

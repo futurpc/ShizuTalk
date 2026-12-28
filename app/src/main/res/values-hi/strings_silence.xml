@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">दोनों तरफ़ खामोशी थी, इसलिए हो सकता है कि कॉल ऑडियो रिकॉर्ड न हुआ हो।</string>
+    <string name="summary_no_speech">कोई बातचीत नहीं, इसलिए सारांश बनाने के लिए कुछ नहीं है।</string>
+    <string name="row_no_speech">कोई बातचीत नहीं</string>
+    <string name="summary_too_little">इस कॉल में इतनी कम बात हुई कि इसका सारांश नहीं बन सकता।</string>
+</resources>

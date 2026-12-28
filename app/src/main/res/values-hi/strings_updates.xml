@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_updates">अपडेट</string>
+    <string name="update_notice_tap">नया क्या है, यह देखने और अपडेट करने के लिए टैप करें।</string>
+    <string name="update_notice_see">देखें कि नया क्या है</string>
+    <string name="notify_update">नया वर्शन उपलब्ध है</string>
+    <string name="notify_update_hint">जब ShizuTalk को रोज़ की जांच में कोई अपडेट मिलता है।</string>
+</resources>

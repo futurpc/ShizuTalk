@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">Wiedergabe</string>
+    <string name="player_speed">Tempo</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">Stille überspringen</string>
+    <string name="player_split_sides">Jede Seite auf einem eigenen Ohr</string>
+    <string name="player_split_sides_hint">Aus: Du hörst beide Personen auf beiden Ohren. Gespeicherte Dateien halten die Seiten getrennt, sodass andere Player sie aufteilen.</string>
+    <string name="player_even_sides">Lautstärke beider Seiten angleichen</string>
+    <string name="player_earpiece">Hörmuschel, wenn das Smartphone am Ohr ist</string>
+    <string name="player_back">10 Sekunden zurück</string>
+    <string name="player_forward">10 Sekunden vor</string>
+    <string name="playback_channel">Wiedergabe</string>
+</resources>

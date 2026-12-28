@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">Ambas voces estaban en silencio, así que es posible que no se haya capturado el audio de la llamada.</string>
+    <string name="summary_no_speech">No hay voz, así que no hay nada que resumir.</string>
+    <string name="row_no_speech">Sin voz</string>
+    <string name="summary_too_little">Se dijo muy poco en esta llamada para resumirla.</string>
+</resources>

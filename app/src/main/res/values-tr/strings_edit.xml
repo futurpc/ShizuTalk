@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">Kesit paylaş</string>
+    <string name="share_m4a">M4A olarak paylaş</string>
+    <string name="trim">Kırp</string>
+    <string name="clip_title">Kesit paylaş</string>
+    <string name="trim_title">Kaydı kırp</string>
+    <string name="range_hint">İki ucu sürükleyin veya seçmek için satırlara dokunun.</string>
+    <string name="range_length">%1$s seçildi</string>
+    <string name="range_lines">Satırlar</string>
+    <string name="range_preview">Bu bölümü oynat</string>
+    <string name="range_stop">Durdur</string>
+    <string name="clip_with_text">Bu satırları metin olarak ekle</string>
+    <string name="clip_as_m4a">M4A olarak paylaş</string>
+    <string name="clip_share">Kesiti paylaş</string>
+    <string name="clip_working">Kesit hazırlanıyor</string>
+    <string name="trim_keep">Yalnızca bu bölümü tut</string>
+    <string name="trim_remove">Bu bölümü kaldır</string>
+    <string name="trim_keep_title">Yalnızca bu bölüm tutulsun mu?</string>
+    <string name="trim_remove_title">Bu bölüm kaldırılsın mı?</string>
+    <string name="trim_keep_text">%1$s öncesindeki ve %2$s sonrasındaki her şey kayıttan silinir ve transkript buna göre kesilir. Bu işlem geri alınamaz.</string>
+    <string name="trim_remove_text">%1$s ile %2$s arası kayıttan silinir, transkript buna göre kesilir ve özet temizlenir. Bu işlem geri alınamaz.</string>
+    <string name="trim_copy_note">Klasörünüzdeki kopya değişmez.</string>
+    <string name="trim_keep_confirm">Yalnızca bunu tut</string>
+    <string name="trim_remove_confirm">Kaldır</string>
+    <string name="trim_working">Kırpılıyor</string>
+    <string name="edit_failed">İşlem başarısız oldu, bu yüzden hiçbir şey değiştirilmedi.</string>
+    <string name="m4a_text">M4A neredeyse her telefonda veya bilgisayarda çalar.</string>
+    <string name="m4a_together">İki taraf birlikte</string>
+    <string name="m4a_separate">Her taraf ayrı kulakta</string>
+    <string name="m4a_working">M4A hazırlanıyor</string>
+    <string name="m4a_share">Paylaş</string>
+    <string name="clip_text_header">%1$s, %2$s ile %3$s arası</string>
+</resources>

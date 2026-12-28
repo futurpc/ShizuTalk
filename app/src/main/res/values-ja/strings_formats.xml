@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">どのスマートフォン、パソコン、カーオーディオでも再生できます。ファイルが大きくなり、通話ごとの保存に数秒多くかかります。</string>
+    <string name="share_mixing">共有用に双方の音声をまとめています…</string>
+    <string name="convert_menu">形式を変換…</string>
+    <string name="convert_short">変換</string>
+    <string name="convert_title_one">録音を変換</string>
+    <plurals name="convert_title_many">
+        <item quantity="other">%d 件の録音を変換</item>
+    </plurals>
+    <string name="convert_text">録音は新しい形式のコピーに置き換えられます。文字起こし、要約、説明はそのまま残ります。</string>
+    <string name="convert_same">すでにこの形式です。</string>
+    <string name="convert_default">新しい通話は %1$s で保存されます。「%2$s」で変更できます。</string>
+    <string name="convert_action">変換</string>
+    <string name="convert_working">変換中（%2$d 件中 %1$d 件）</string>
+    <string name="convert_background">この画面は閉じてもかまいません。バックグラウンドで処理が続きます。</string>
+    <plurals name="convert_done">
+        <item quantity="other">%1$d 件の録音を %2$s に変換しました。</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="other">%d 件の録音を変換できませんでした。</item>
+    </plurals>
+    <string name="convert_hide">非表示</string>
+    <string name="import_section">インポート</string>
+    <string name="import_title">録音をインポート</string>
+    <string name="import_hint">このスマートフォン内の音声ファイル（MP3、M4A、OGG、WAV、AMR など）を ShizuTalk にコピーします。文字起こしがオンの場合は、文字起こしもされます。</string>
+    <string name="import_working">インポート中（%2$d 件中 %1$d 件）</string>
+    <plurals name="import_done">
+        <item quantity="other">%d 件の録音をインポートしました</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="other">%d 件はインポート済みでした</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="other">%d 件は 2 GB を超えていました</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="other">%d 件は読み取れませんでした</item>
+    </plurals>
+    <string name="import_ok">OK</string>
+    <string name="import_label">インポートした録音</string>
+    <string name="share_too_many">一度に共有するには通話が多すぎます。数を減らしてもう一度お試しください。</string>
+</resources>

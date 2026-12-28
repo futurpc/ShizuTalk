@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">Kayıt kalitesi</string>
+    <string name="quality_format">Biçim</string>
+    <string name="format_opus_hint">Önerilen: aynı netlikte konuşmayla MP3\'ün en fazla yarısı kadar boyut. Kayıtları her uygulamada açmak için MP3\'ü seçin.</string>
+    <string name="format_aac_hint">Her oynatıcıda ve düzenleyicide çalışır. Dosyalar yaklaşık iki kat büyüktür.</string>
+    <string name="quality_level">Kalite</string>
+    <string name="quality_small">Küçük</string>
+    <string name="quality_standard">Standart</string>
+    <string name="quality_high">Yüksek</string>
+    <string name="quality_size">Bir saatlik arama için yaklaşık %1$s.</string>
+    <string name="quality_channels">Aramanın tarafları</string>
+    <string name="channels_stereo">Stereo</string>
+    <string name="channels_mono">Mono</string>
+    <string name="channels_stereo_hint">Siz ve karşı taraf ayrı kanallarda olursunuz, böylece transkript kimin ne dediğini bilir.</string>
+    <string name="channels_mono_hint">Daha küçük dosyalar için iki taraf tek kanalda birleştirilir. Transkript kimin konuştuğunu ayırt edemez.</string>
+    <string name="quality_next_call">Değişiklikler bir sonraki aramadan itibaren geçerli olur.</string>
+    <string name="rules_always">Her zaman kaydet</string>
+    <string name="rules_never">Asla kaydetme</string>
+    <string name="rules_number">Telefon numarası</string>
+    <string name="rules_add">Ekle</string>
+    <string name="rules_remove">Kaldır</string>
+    <string name="vibrate_title">Kayıt başlayınca ve durunca titreşim</string>
+    <string name="vibrate_hint">Başladığında bir kısa titreşim, durduğunda iki.</string>
+</resources>

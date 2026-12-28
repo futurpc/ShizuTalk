@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">Call list</string>
+    <string name="swipe_right">Swipe right</string>
+    <string name="swipe_left">Swipe left</string>
+    <string name="swipe_pin">Pin or unpin</string>
+    <string name="swipe_backup">Back up to Drive</string>
+    <string name="swipe_backup_off">Available when Google Drive backup is on</string>
+    <string name="swipe_off">Off</string>
+    <string name="swipe_deleted">Call moved to the recycle bin</string>
+    <string name="undo">Undo</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">Добавить строку ниже</string>
+    <string name="line_add_title">Добавить строку</string>
+    <string name="line_add">Добавить</string>
+    <string name="line_deleted">Строка удалена</string>
+    <string name="line_added">Строка добавлена</string>
+    <string name="line_copy">Копировать</string>
+    <plurals name="lines_deleted">
+        <item quantity="one">Удалена %d строка</item>
+        <item quantity="few">Удалено %d строки</item>
+        <item quantity="many">Удалено %d строк</item>
+        <item quantity="other">Удалено %d строки</item>
+    </plurals>
+</resources>

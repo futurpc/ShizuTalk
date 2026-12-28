@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">Хранилище</string>
+    <string name="section_privacy_security">Конфиденциальность и безопасность</string>
+    <string name="section_setup">Shizuku и подготовка</string>
+    <string name="settings_audio">Звук и вибрация</string>
+    <string name="settings_recordings">Записи</string>
+    <string name="settings_more">Другое</string>
+    <string name="settings_good_to_know">Полезно знать</string>
+    <string name="settings_after_each_call">После каждого звонка</string>
+    <string name="settings_when_you_ask">По запросу</string>
+
+    <string name="storage_used">Занято</string>
+    <string name="bin_open">Открыть корзину</string>
+    <string name="storage_summary_used">Занято %1$s</string>
+    <string name="storage_summary_delete">Удаление %1$s</string>
+    <string name="storage_summary_keep">Хранятся до удаления</string>
+
+    <string name="language_packs_note">Звонки расшифровываются выбранной моделью. Удалите неиспользуемые модели, чтобы освободить место.</string>
+    <string name="pack_multilingual_short">Многоязычная</string>
+    <string name="transcripts_summary_missing">%1$s, нет модели</string>
+
+    <string name="summaries_summary_needs_model">Нужна модель для сводок</string>
+
+    <string name="notify_about">Уведомлять о</string>
+    <string name="notify_summary_one">Одно на звонок</string>
+    <string name="notify_summary_each">По одному на этап</string>
+    <string name="notify_summary_all">Все включены</string>
+    <string name="notify_summary_none">Все выключены</string>
+    <string name="notify_summary_some">Включено: %1$d из %2$d</string>
+
+    <string name="privacy_summary_lock_off">Блокировка выключена</string>
+    <string name="privacy_summary_lock_now">Блокируется сразу</string>
+    <string name="privacy_summary_lock_1m">Блокировка через минуту</string>
+    <string name="privacy_summary_lock_5m">Блокировка через 5 минут</string>
+    <string name="privacy_summary_hidden">Скрыто в недавних</string>
+
+    <string name="setup_open">Этапы подготовки</string>
+    <plurals name="setup_open_hint">
+        <item quantity="one">Выполнено: %1$d из %2$d. Разрешения, батарея и речевая модель.</item>
+        <item quantity="few">Выполнено: %1$d из %2$d. Разрешения, батарея и речевая модель.</item>
+        <item quantity="many">Выполнено: %1$d из %2$d. Разрешения, батарея и речевая модель.</item>
+        <item quantity="other">Выполнено: %1$d из %2$d. Разрешения, батарея и речевая модель.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku работает</string>
+    <string name="setup_summary_no_permission">Нужен доступ к Shizuku</string>
+    <string name="setup_summary_not_running">Shizuku не запущен</string>
+    <string name="setup_summary_not_installed">Shizuku не установлен</string>
+    <string name="setup_summary_too_old">Обновите Shizuku</string>
+    <string name="setup_summary_done">Подготовка завершена</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="one">Выполнено шагов: %1$d из %2$d</item>
+        <item quantity="few">Выполнено шагов: %1$d из %2$d</item>
+        <item quantity="many">Выполнено шагов: %1$d из %2$d</item>
+        <item quantity="other">Выполнено шагов: %1$d из %2$d</item>
+    </plurals>
+
+    <string name="about_summary_version">Версия %1$s</string>
+    <string name="about_summary_update">Доступно обновление</string>
+</resources>

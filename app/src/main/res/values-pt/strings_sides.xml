@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_split_until">Cada voz gravada separadamente até %1$s</string>
+    <string name="together_mono">A opção Mono estava ativada, então as duas vozes foram gravadas juntas e as linhas não mostram quem falou.</string>
+    <string name="together_one_sound">O celular entregou esta ligação como um único som, então as linhas não mostram quem falou.</string>
+    <string name="together_at_start">Uma das vozes chegou em silêncio no início, então a ligação foi gravada com as duas vozes juntas e as linhas não mostram quem falou.</string>
+    <string name="together_from">A partir de %1$s não foi mais possível gravar as vozes separadamente, então o resto foi gravado junto e essas linhas não mostram quem falou.</string>
+    <string name="together_unknown">As duas vozes foram gravadas juntas, então as linhas não mostram quem falou.</string>
+</resources>

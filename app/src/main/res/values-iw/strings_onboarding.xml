@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">דילוג</string>
+    <string name="onb_next">הבא</string>
+    <string name="onb_get_started">בואו נתחיל</string>
+    <string name="onb_progress">%1$d מתוך %2$d</string>
+
+    <string name="onb_record_title">שני הצדדים של כל שיחה</string>
+    <string name="onb_record_body">ההקלטה מתחילה כשהשיחה מתחברת ונעצרת כשהיא מסתיימת. הקול שלך והקול של הצד השני נשמרים בנפרד.</string>
+    <string name="onb_transcript_title">מי אמר מה, בכתב</string>
+    <string name="onb_transcript_body">אחרי השיחה, כל צד מתומלל בטלפון, בלי אינטרנט. הקשה על שורה משמיעה את הרגע הזה.</string>
+    <string name="onb_summary_title">העיקר, בלי להאזין שוב</string>
+    <string name="onb_summary_body">ב-Pixel 9 ובדגמים חדשים יותר, Gemini Nano מסכם כל שיחה בשורה אחת עם הפרטים החשובים, ישירות בטלפון.</string>
+    <string name="onb_drive_title">השיחות שמורות ב-Drive שלך</string>
+    <string name="onb_drive_body">אם רוצים, אפשר להקיש על \"חיבור ל-Google Drive\" בהגדרות, בקטע אחסון. השיחות מגובות ל-Drive שלך, ממשיכות להתנגן גם אחרי שמפנים מקום וחוזרות בטלפון חדש.</string>
+    <string name="onb_modes_title">אילו שיחות? ההחלטה שלך</string>
+    <string name="onb_modes_body">אפשר לבחור אילו שיחות יוקלטו אוטומטית: אנשי קשר, מספרים שלא באנשי הקשר או מספרים חסויים, נכנסות או יוצאות. כל שיחה אחרת אפשר להקליט עם הלחצן \"הקלטה\".</string>
+    <string name="onb_language_title">תמלילים בשפה שלך</string>
+    <string name="onb_language_body">אפשר לבחור אנגלית, עברית, גרמנית, רוסית, ערבית, הינדי, אינדונזית, יפנית, טורקית או 25 שפות אירופיות. מודל הדיבור יורד פעם אחת ועובד בלי אינטרנט.</string>
+
+    <string name="onb_demo_name">יוסי לוי</string>
+    <string name="onb_demo_contact">דנה</string>
+    <string name="onb_demo_now">עכשיו</string>
+    <string name="onb_demo_line1">היי, מדברת מיכל. אני מתקשרת בקשר לנזילה מתחת לכיור במטבח.</string>
+    <string name="onb_demo_line2">היי מיכל, כאן יוסי. עד כמה זה רציני?</string>
+    <string name="onb_demo_line3">זה מטפטף כבר שלושה ימים.</string>
+    <string name="onb_demo_line4">אני יכול להגיע ביום חמישי בעשר בבוקר.</string>
+    <string name="onb_demo_sum_1">יוסי האינסטלטור יגיע לתקן את הנזילה מתחת לכיור במטבח.</string>
+    <string name="onb_demo_sum_2">ביקור: יום חמישי 10:00, 450 ש״ח כולל צינור חדש</string>
+    <string name="onb_demo_sum_3">כתובת: רחוב האלון 12, דירה 5</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">רשימת השיחות</string>
+    <string name="swipe_right">החלקה ימינה</string>
+    <string name="swipe_left">החלקה שמאלה</string>
+    <string name="swipe_pin">הצמדה או הסרת הצמדה</string>
+    <string name="swipe_backup">גיבוי ל-Drive</string>
+    <string name="swipe_backup_off">זמין כשהגיבוי ל-Google Drive פועל</string>
+    <string name="swipe_off">כבוי</string>
+    <string name="swipe_deleted">השיחה הועברה לסל המחזור</string>
+    <string name="undo">ביטול</string>
+</resources>

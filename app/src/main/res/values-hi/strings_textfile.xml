@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">टेक्स्ट फ़ाइल के रूप में सेव करें</string>
+    <string name="text_file_saved">टेक्स्ट फ़ाइल सेव हो गई</string>
+    <string name="text_file_failed">टेक्स्ट फ़ाइल सेव नहीं हो सकी</string>
+</resources>

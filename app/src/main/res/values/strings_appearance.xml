@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">Update summary</string>
+    <string name="summary_outdated">You edited the transcript after this summary.</string>
+    <string name="add_description">Add description</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="appearance_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system_hint">Follows the dark theme setting of your phone.</string>
+    <string name="theme_fixed_hint">ShizuTalk keeps this look whatever your phone uses.</string>
+    <string name="appearance_dynamic">Colors from your wallpaper</string>
+    <string name="appearance_dynamic_hint">Use your phone\'s colors instead of ShizuTalk\'s teal.</string>
+    <string name="appearance_summary_dynamic">%1$s · wallpaper colors</string>
+    <string name="app_language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="transcript_edit">Edit</string>
+    <string name="transcript_edit_done">Done</string>
+    <string name="transcript_edit_hint">Tap a line to fix it, or tap + to add one.</string>
+    <string name="transcript_edit_tip">A word wrong? Tap Edit to fix any line. The summary can then use your fix.</string>
+    <string name="transcript_edit_tip_dismiss">Dismiss tip</string>
+</resources>

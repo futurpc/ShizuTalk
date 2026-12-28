@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">كان الطرفان صامتين، لذا ربما لم يتم التقاط صوت المكالمة.</string>
+    <string name="summary_no_speech">لا يوجد كلام، لذا لا يوجد ما يمكن تلخيصه.</string>
+    <string name="row_no_speech">لا يوجد كلام</string>
+    <string name="summary_too_little">الكلام في هذه المكالمة قليل جدًا لتلخيصه.</string>
+</resources>

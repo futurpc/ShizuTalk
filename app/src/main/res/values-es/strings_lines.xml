@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">Añadir línea debajo</string>
+    <string name="line_add_title">Añadir línea</string>
+    <string name="line_add">Añadir</string>
+    <string name="line_deleted">Línea borrada</string>
+    <string name="line_added">Línea añadida</string>
+    <string name="line_copy">Copiar</string>
+    <plurals name="lines_deleted">
+        <item quantity="one">%d línea borrada</item>
+        <item quantity="many">%d líneas borradas</item>
+        <item quantity="other">%d líneas borradas</item>
+    </plurals>
+</resources>

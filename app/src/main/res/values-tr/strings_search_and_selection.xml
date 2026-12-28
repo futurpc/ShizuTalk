@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">Kategori</string>
+    <string name="selection_backup">Yedekle</string>
+    <string name="selection_download">İndir</string>
+    <string name="selection_more">Diğer</string>
+    <string name="search_open">Ara</string>
+    <string name="search_hint">Aramalarda ve transkriptlerde ara</string>
+    <string name="search_clear">Temizle</string>
+    <string name="search_close">Arama kutusunu kapat</string>
+    <string name="search_start_title">Her şeyde arayın</string>
+    <string name="search_start_text">Adlar, numaralar, açıklamalar, özetler ve aramalarınızda söylenen her kelime.</string>
+    <string name="search_none">Eşleşen arama yok</string>
+    <string name="search_none_text">Daha az kelime deneyin veya bir filtreyi temizleyin.</string>
+    <plurals name="search_count">
+        <item quantity="one">%d arama</item>
+        <item quantity="other">%d arama</item>
+    </plurals>
+    <string name="filter_contact">Kişi</string>
+    <string name="filter_length">Süre</string>
+    <string name="filter_date">Tarih</string>
+    <string name="filter_category">Kategori</string>
+    <string name="filter_direction">Yön</string>
+    <string name="filter_clear_all">Filtreleri sil</string>
+    <string name="filter_incoming">Gelen</string>
+    <string name="filter_outgoing">Giden</string>
+    <string name="filter_any">Tümü</string>
+    <string name="filter_apply">Uygula</string>
+    <string name="filter_length_title">Arama süresi</string>
+    <string name="filter_length_range">%1$s ile %2$s arası</string>
+    <string name="filter_length_over">%1$s üzeri</string>
+    <string name="filter_length_under">%1$s altı</string>
+    <plurals name="filter_minutes">
+        <item quantity="one">%d dk</item>
+        <item quantity="other">%d dk</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ dk</string>
+    <string name="filter_date_range">%1$s ile %2$s arası</string>
+    <string name="match_transcript">%1$s, %2$s</string>
+    <string name="match_transcript_at">Transkriptte, %1$s</string>
+    <string name="match_summary">Özette</string>
+    <string name="match_description">Açıklamada</string>
+    <string name="match_category">Kategori</string>
+    <string name="match_name">Ad</string>
+    <string name="match_number">Numara</string>
+    <string name="row_own_note">Kendi notunuz var</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="one">Sabitlenen arama da silinsin mi?</item>
+        <item quantity="other">Sabitlenen %d arama da silinsin mi?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="one">%d arama seçtiniz.</item>
+        <item quantity="other">%d arama seçtiniz.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="one">Bunlardan %d tanesi sabitlenmiş.</item>
+        <item quantity="other">Bunlardan %d tanesi sabitlenmiş.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="one">Bu arama sabitlenmiş.</item>
+        <item quantity="other">%d aramanın tümü sabitlenmiş.</item>
+    </plurals>
+    <string name="delete_pinned_keep">Sabitlenenleri tut</string>
+    <string name="delete_pinned_all">Tümünü sil</string>
+</resources>

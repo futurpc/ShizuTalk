@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">Her telefonda, bilgisayarda veya arabada çalar. Dosyalar daha büyüktür ve her aramanın kaydedilmesi birkaç saniye daha uzun sürer.</string>
+    <string name="share_mixing">Paylaşım için iki taraf birleştiriliyor…</string>
+    <string name="convert_menu">Dönüştür…</string>
+    <string name="convert_short">Dönüştür</string>
+    <string name="convert_title_one">Kaydı dönüştür</string>
+    <plurals name="convert_title_many">
+        <item quantity="one">%d kaydı dönüştür</item>
+        <item quantity="other">%d kaydı dönüştür</item>
+    </plurals>
+    <string name="convert_text">Kayıt, yeni biçimdeki bir kopyayla değiştirilir. Transkript, özet ve açıklama korunur.</string>
+    <string name="convert_same">Zaten bu biçimde.</string>
+    <string name="convert_default">Yeni aramalar %1$s olarak kaydedilir. Bunu şuradan değiştirebilirsiniz: %2$s.</string>
+    <string name="convert_action">Dönüştür</string>
+    <string name="convert_working">Dönüştürülüyor: %1$d / %2$d</string>
+    <string name="convert_background">Bunu kapatabilirsiniz. İşlem arka planda devam eder.</string>
+    <plurals name="convert_done">
+        <item quantity="one">%1$d kayıt %2$s biçimine dönüştürüldü.</item>
+        <item quantity="other">%1$d kayıt %2$s biçimine dönüştürüldü.</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="one">%d kayıt dönüştürülemedi.</item>
+        <item quantity="other">%d kayıt dönüştürülemedi.</item>
+    </plurals>
+    <string name="convert_hide">Gizle</string>
+    <string name="import_section">İçe aktar</string>
+    <string name="import_title">Kayıtları içe aktar</string>
+    <string name="import_hint">Bu telefondaki MP3, M4A, OGG, WAV veya AMR gibi ses dosyaları. ShizuTalk\'a kopyalanır ve transkriptler açıksa transkriptleri oluşturulur.</string>
+    <string name="import_working">İçe aktarılıyor: %1$d / %2$d</string>
+    <plurals name="import_done">
+        <item quantity="one">%d kayıt içe aktarıldı</item>
+        <item quantity="other">%d kayıt içe aktarıldı</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="one">%d tanesi zaten içe aktarılmıştı</item>
+        <item quantity="other">%d tanesi zaten içe aktarılmıştı</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="one">%d tanesi 2 GB\'tan büyüktü</item>
+        <item quantity="other">%d tanesi 2 GB\'tan büyüktü</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="one">%d tanesi okunamadı</item>
+        <item quantity="other">%d tanesi okunamadı</item>
+    </plurals>
+    <string name="import_ok">Tamam</string>
+    <string name="import_label">İçe aktarılan kayıt</string>
+    <string name="share_too_many">Aynı anda paylaşmak için çok fazla arama var. Daha azını seçip tekrar deneyin.</string>
+</resources>

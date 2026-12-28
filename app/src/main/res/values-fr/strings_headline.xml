@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">Modifier la description</string>
+    <string name="description">Description</string>
+    <string name="description_hint">Laissez ce champ vide pour qu\'une description soit rédigée après le résumé.</string>
+</resources>

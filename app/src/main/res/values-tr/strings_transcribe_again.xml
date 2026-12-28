@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_again">Transkripti yeniden oluştur</string>
+    <string name="transcribe_again_title">Transkript yeniden oluşturulsun mu?</string>
+    <string name="transcribe_again_text">Bu transkriptte yaptığınız düzenlemeler yeni transkriptle değiştirilecek.</string>
+</resources>

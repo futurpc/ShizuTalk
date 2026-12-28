@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">Kategorie</string>
+    <string name="selection_backup">Sichern</string>
+    <string name="selection_download">Laden</string>
+    <string name="selection_more">Mehr</string>
+    <string name="search_open">Suchen</string>
+    <string name="search_hint">Anrufe und Transkripte durchsuchen</string>
+    <string name="search_clear">Leeren</string>
+    <string name="search_close">Suche schließen</string>
+    <string name="search_start_title">Alles durchsuchen</string>
+    <string name="search_start_text">Namen, Nummern, Beschreibungen, Zusammenfassungen und jedes Wort aus deinen Anrufen.</string>
+    <string name="search_none">Keine passenden Anrufe</string>
+    <string name="search_none_text">Versuche es mit weniger Wörtern oder entferne einen Filter.</string>
+    <plurals name="search_count">
+        <item quantity="one">%d Anruf</item>
+        <item quantity="other">%d Anrufe</item>
+    </plurals>
+    <string name="filter_contact">Kontakt</string>
+    <string name="filter_length">Dauer</string>
+    <string name="filter_date">Datum</string>
+    <string name="filter_category">Kategorie</string>
+    <string name="filter_direction">Richtung</string>
+    <string name="filter_clear_all">Filter entfernen</string>
+    <string name="filter_incoming">Eingehend</string>
+    <string name="filter_outgoing">Ausgehend</string>
+    <string name="filter_any">Alle</string>
+    <string name="filter_apply">Anwenden</string>
+    <string name="filter_length_title">Anrufdauer</string>
+    <string name="filter_length_range">%1$s bis %2$s</string>
+    <string name="filter_length_over">Über %1$s</string>
+    <string name="filter_length_under">Unter %1$s</string>
+    <plurals name="filter_minutes">
+        <item quantity="one">%d Min.</item>
+        <item quantity="other">%d Min.</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ Min.</string>
+    <string name="filter_date_range">%1$s bis %2$s</string>
+    <string name="match_transcript">%1$s bei %2$s</string>
+    <string name="match_transcript_at">Im Transkript bei %1$s</string>
+    <string name="match_summary">In der Zusammenfassung</string>
+    <string name="match_description">In der Beschreibung</string>
+    <string name="match_category">Kategorie</string>
+    <string name="match_name">Name</string>
+    <string name="match_number">Nummer</string>
+    <string name="row_own_note">Mit eigener Notiz</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="one">Auch den angehefteten Anruf löschen?</item>
+        <item quantity="other">Auch %d angeheftete Anrufe löschen?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="one">Du hast %d Anruf ausgewählt.</item>
+        <item quantity="other">Du hast %d Anrufe ausgewählt.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="one">%d davon ist angeheftet.</item>
+        <item quantity="other">%d davon sind angeheftet.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="one">Dieser Anruf ist angeheftet.</item>
+        <item quantity="other">Alle %d Anrufe sind angeheftet.</item>
+    </plurals>
+    <string name="delete_pinned_keep">Angeheftete behalten</string>
+    <string name="delete_pinned_all">Alle löschen</string>
+</resources>

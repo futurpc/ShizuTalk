@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">As duas vozes ficaram em silêncio, então talvez o áudio da ligação não tenha sido capturado.</string>
+    <string name="summary_no_speech">Nenhuma fala, então não há nada para resumir.</string>
+    <string name="row_no_speech">Sem fala</string>
+    <string name="summary_too_little">Pouco foi dito nesta ligação para fazer um resumo.</string>
+</resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">Connecter Google Drive</string>
+    <string name="drive_connect_hint">Sauvegardez vos appels dans votre propre Google Drive. ShizuTalk ne voit que les fichiers qu\'il y dépose.</string>
+    <string name="drive_connecting">Connexion…</string>
+    <string name="drive_connected">Connecté</string>
+    <string name="drive_needs_reconnect">Google vous demande de vous reconnecter. Appuyez pour reconnecter.</string>
+    <string name="drive_backup">Sauvegarder les enregistrements</string>
+    <string name="drive_backup_hint">Les enregistrements, transcriptions et résumés vont dans le dossier ShizuTalk de votre Drive. Chaque appel y figure sous forme de son enregistrement et d\'un petit fichier de détails, pour pouvoir le récupérer sur n\'importe quel téléphone. Les transcriptions et résumés sont aussi enregistrés dans un fichier texte que vous pouvez lire.</string>
+    <string name="drive_wifi">Uniquement en Wi-Fi</string>
+    <string name="drive_charging">Uniquement pendant la recharge</string>
+    <string name="drive_pinned">Uniquement les appels épinglés</string>
+    <string name="drive_pinned_hint">Les autres appels restent uniquement sur ce téléphone.</string>
+    <string name="drive_on_phone">Sur ce téléphone</string>
+    <string name="drive_keep">Garder une copie sur le téléphone</string>
+    <string name="drive_keep_hint">Les enregistrements restent ici et sont aussi dans Drive.</string>
+    <string name="drive_remove">Supprimer du téléphone après l\'envoi</string>
+    <string name="drive_remove_hint">Libère de l\'espace. Les transcriptions et les résumés restent ici, et les enregistrements sont lus depuis Drive.</string>
+    <string name="drive_now">Sauvegarder maintenant</string>
+    <string name="drive_last">Dernière sauvegarde %1$s</string>
+    <string name="drive_never">Pas encore sauvegardé</string>
+    <plurals name="drive_pending">
+        <item quantity="one">%d appel en attente</item>
+        <item quantity="many">%d appels en attente</item>
+        <item quantity="other">%d appels en attente</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="one">%d appel n\'a pas pu être sauvegardé, appuyez pour réessayer</item>
+        <item quantity="many">%d appels n\'ont pas pu être sauvegardés, appuyez pour réessayer</item>
+        <item quantity="other">%d appels n\'ont pas pu être sauvegardés, appuyez pour réessayer</item>
+    </plurals>
+    <string name="drive_waiting_wifi">En attente du Wi-Fi</string>
+    <string name="drive_waiting_network">En attente d\'une connexion</string>
+    <string name="drive_waiting_charging">En attente de la recharge du téléphone</string>
+    <string name="drive_waiting_soon">Va bientôt commencer</string>
+    <string name="drive_running">Sauvegarde, %1$d sur %2$d</string>
+    <string name="drive_failed">La dernière sauvegarde n\'a pas abouti : %1$s</string>
+    <string name="drive_restore">Récupérer des appels depuis Drive</string>
+    <string name="drive_restore_hint">Appels de votre Drive absents de ce téléphone</string>
+    <string name="drive_restore_title">Récupérer vos appels ?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="one">%d appel de votre Google Drive n\'est pas sur ce téléphone. Sa transcription et son résumé reviennent tout de suite, et l\'enregistrement est lu depuis Drive. Vous pouvez le télécharger sur le téléphone à tout moment.</item>
+        <item quantity="many">%d appels de votre Google Drive ne sont pas sur ce téléphone. Leurs transcriptions et résumés reviennent tout de suite, et les enregistrements sont lus depuis Drive. Vous pouvez télécharger n\'importe lequel sur le téléphone à tout moment.</item>
+        <item quantity="other">%d appels de votre Google Drive ne sont pas sur ce téléphone. Leurs transcriptions et résumés reviennent tout de suite, et les enregistrements sont lus depuis Drive. Vous pouvez télécharger n\'importe lequel sur le téléphone à tout moment.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="one">%d appel de votre Drive est dans la corbeille de ce téléphone. Il revient dans vos appels.</item>
+        <item quantity="many">%d appels de votre Drive sont dans la corbeille de ce téléphone. Ils reviennent dans vos appels.</item>
+        <item quantity="other">%d appels de votre Drive sont dans la corbeille de ce téléphone. Ils reviennent dans vos appels.</item>
+    </plurals>
+    <string name="drive_restore_confirm">Les récupérer</string>
+    <string name="drive_not_now">Plus tard</string>
+    <string name="drive_restore_none">Tous les appels de votre Drive sont déjà ici.</string>
+    <string name="drive_checking">Vérification de votre Drive…</string>
+    <string name="drive_restoring">Récupération des appels, %1$d sur %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="one">%d appel récupéré.</item>
+        <item quantity="many">%d appels récupérés.</item>
+        <item quantity="other">%d appels récupérés.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="one">%d n\'a pas pu être lu.</item>
+        <item quantity="many">%d n\'ont pas pu être lus.</item>
+        <item quantity="other">%d n\'ont pas pu être lus.</item>
+    </plurals>
+    <string name="drive_disconnect">Déconnecter</string>
+    <string name="drive_disconnect_title">Déconnecter Google Drive ?</string>
+    <string name="drive_disconnect_text">Les sauvegardes s\'arrêtent. Les appels déjà dans votre Drive y restent. Les appels qui ne sont que dans Drive ne pourront pas être lus tant que vous ne vous reconnectez pas.</string>
+    <string name="drive_disconnect_failed">ShizuTalk n\'utilise plus votre Drive, mais n\'a pas pu joindre Google pour retirer son accès. Vous pouvez le retirer dans votre compte Google, sous Sécurité.</string>
+    <string name="drive_delete_note">Supprimer un appel dans ShizuTalk ne le supprime pas de votre Drive.</string>
+    <string name="drive_error_connect">Impossible de se connecter à Google Drive (%1$s).</string>
+    <string name="drive_error_unavailable">La connexion avec Google n\'est pas disponible sur ce téléphone.</string>
+    <string name="drive_error_full">Votre Google Drive est plein.</string>
+    <string name="drive_error_auth">Reconnectez Google Drive dans Paramètres, Stockage.</string>
+    <string name="drive_error_missing">Cet enregistrement n\'est plus dans votre Google Drive.</string>
+    <string name="drive_error_save">L\'enregistrement n\'a pas pu être enregistré sur le téléphone.</string>
+    <string name="drive_reconnect_title">Reconnecter Google Drive</string>
+    <string name="drive_reconnect_text">ShizuTalk ne peut pas sauvegarder vos appels tant que vous ne reconnectez pas Google Drive.</string>
+    <string name="drive_full_title">Google Drive est plein</string>
+    <string name="drive_full_text">ShizuTalk ne peut pas sauvegarder les nouveaux appels. Libérez de l\'espace dans votre Drive.</string>
+    <string name="drive_in">Dans Google Drive</string>
+    <string name="drive_only">Uniquement dans Google Drive</string>
+    <string name="drive_fetching">Récupération depuis Google Drive</string>
+    <string name="drive_download">Télécharger sur le téléphone</string>
+    <string name="drive_downloading">Téléchargement sur le téléphone</string>
+    <string name="drive_connect_to_play">Connectez Google Drive dans les paramètres pour lire cet enregistrement.</string>
+    <string name="drive_try_again">Réessayer</string>
+    <string name="drive_summary_on">Sauvegardé dans Drive</string>
+    <plurals name="drive_backing_up">
+        <item quantity="one">Sauvegarde de %d appel</item>
+        <item quantity="many">Sauvegarde de %d appels</item>
+        <item quantity="other">Sauvegarde de %d appels</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="one">%d appel sera sauvegardé</item>
+        <item quantity="many">%d appels seront sauvegardés</item>
+        <item quantity="other">%d appels seront sauvegardés</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="one">Téléchargement de %d appel sur le téléphone</item>
+        <item quantity="many">Téléchargement de %d appels sur le téléphone</item>
+        <item quantity="other">Téléchargement de %d appels sur le téléphone</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="one">%d appel est maintenant sur le téléphone.</item>
+        <item quantity="many">%d appels sont maintenant sur le téléphone.</item>
+        <item quantity="other">%d appels sont maintenant sur le téléphone.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="one">%d appel n\'a pas pu être téléchargé.</item>
+        <item quantity="many">%d appels n\'ont pas pu être téléchargés.</item>
+        <item quantity="other">%d appels n\'ont pas pu être téléchargés.</item>
+    </plurals>
+    <string name="drive_text_duration">Durée : %1$s</string>
+    <string name="drive_text_category">Catégorie : %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="one">%d appel n\'est que dans Drive et n\'a pas été partagé.</item>
+        <item quantity="many">%d appels ne sont que dans Drive et n\'ont pas été partagés.</item>
+        <item quantity="other">%d appels ne sont que dans Drive et n\'ont pas été partagés.</item>
+    </plurals>
+</resources>

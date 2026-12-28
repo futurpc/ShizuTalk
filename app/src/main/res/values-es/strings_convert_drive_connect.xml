@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="one">%d grabación solo está en Google Drive. Conecta Google Drive en Configuración para descargarla y luego convertirla.</item>
+        <item quantity="many">%d grabaciones solo están en Google Drive. Conecta Google Drive en Configuración para descargarlas y luego convertirlas.</item>
+        <item quantity="other">%d grabaciones solo están en Google Drive. Conecta Google Drive en Configuración para descargarlas y luego convertirlas.</item>
+    </plurals>
+</resources>

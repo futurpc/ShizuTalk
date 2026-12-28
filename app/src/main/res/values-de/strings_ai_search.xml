@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">KI-Suche</string>
+    <string name="ai_search_hint">Findet einen Anruf nach seinem Thema, auch wenn du dich nicht an die Worte erinnerst. Alles bleibt auf deinem Smartphone.</string>
+    <string name="ai_search_offer">Finde einen Anruf nach seinem Thema, auch wenn du dich nicht an die Worte erinnerst. Ein einmaliger Download von %1$s, und alles bleibt auf deinem Smartphone.</string>
+    <string name="ai_search_closest">Ähnlichste Anrufe</string>
+    <string name="ai_search_failed">Die KI-Suche ist gerade nicht möglich</string>
+    <string name="ai_search_failed_text">Versuche es in einer Minute noch einmal.</string>
+    <string name="ai_search_busy_text">ShizuTalk ist gerade mit einem Anruf, einem Transkript oder einer Zusammenfassung beschäftigt. Die Suche startet danach von selbst.</string>
+    <string name="ai_search_memory_text">Dein Telefon hat wenig Arbeitsspeicher. Schließe ein paar Apps, dann startet die Suche von selbst.</string>
+    <string name="ai_search_model_text">Das Modell für die KI-Suche wurde nicht geladen. Lösche es in den Einstellungen unter KI-Suche und lade es erneut herunter.</string>
+    <string name="notif_downloading_search_model">KI-Suchmodell wird heruntergeladen</string>
+    <string name="problem_download_search_model">Das KI-Suchmodell wurde nicht heruntergeladen</string>
+    <string name="ai_search_model">KI-Suchmodell</string>
+    <string name="ai_search_model_note">Wenn du die KI-Suche ausschaltest, bleibt das Modell auf deinem Smartphone. Wenn du das Modell löschst, wird der Speicherplatz frei, und du kannst es jederzeit wieder herunterladen.</string>
+    <string name="ai_search_on">Ein</string>
+    <string name="ai_search_off">Aus</string>
+    <string name="ai_search_none">Nicht heruntergeladen</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">%1$d von %2$d Anruf wird vorbereitet</item>
+        <item quantity="other">%1$d von %2$d Anrufen werden vorbereitet</item>
+    </plurals>
+    <string name="ai_search_all_dates">Alle Tage durchsuchen</string>
+</resources>

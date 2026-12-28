@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_again">फिर से ट्रांसक्राइब करें</string>
+    <string name="transcribe_again_title">फिर से ट्रांसक्राइब करें?</string>
+    <string name="transcribe_again_text">इस ट्रांसक्रिप्ट में आपके बदलाव नए ट्रांसक्रिप्ट से बदल जाएंगे।</string>
+</resources>

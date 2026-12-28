@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">Stockage</string>
+    <string name="section_privacy_security">Confidentialité et sécurité</string>
+    <string name="section_setup">Shizuku et configuration</string>
+    <string name="settings_audio">Audio et vibration</string>
+    <string name="settings_recordings">Enregistrements</string>
+    <string name="settings_more">Plus</string>
+    <string name="settings_good_to_know">Bon à savoir</string>
+    <string name="settings_after_each_call">Après chaque appel</string>
+    <string name="settings_when_you_ask">À la demande</string>
+
+    <string name="storage_used">Espace utilisé</string>
+    <string name="bin_open">Ouvrir la corbeille</string>
+    <string name="storage_summary_used">%1$s utilisés</string>
+    <string name="storage_summary_delete">Supprimés %1$s</string>
+    <string name="storage_summary_keep">Suppression manuelle</string>
+
+    <string name="language_packs_note">Les appels sont transcrits avec le modèle sélectionné. Supprimez ceux que vous n\'utilisez pas pour libérer de l\'espace.</string>
+    <string name="pack_multilingual_short">Multilingue</string>
+    <string name="transcripts_summary_missing">%1$s, non téléchargé</string>
+
+    <string name="summaries_summary_needs_model">Modèle de résumé requis</string>
+
+    <string name="notify_about">Me prévenir pour</string>
+    <string name="notify_summary_one">Une par appel</string>
+    <string name="notify_summary_each">Une par étape</string>
+    <string name="notify_summary_all">Toutes activées</string>
+    <string name="notify_summary_none">Toutes désactivées</string>
+    <string name="notify_summary_some">Activées : %1$d sur %2$d</string>
+
+    <string name="privacy_summary_lock_off">Verrouillage désactivé</string>
+    <string name="privacy_summary_lock_now">Verrouillage immédiat</string>
+    <string name="privacy_summary_lock_1m">Verrouillage : 1 minute</string>
+    <string name="privacy_summary_lock_5m">Verrouillage : 5 minutes</string>
+    <string name="privacy_summary_hidden">Masqué dans les récents</string>
+
+    <string name="setup_open">Étapes de configuration</string>
+    <plurals name="setup_open_hint">
+        <item quantity="one">Étapes terminées : %1$d sur %2$d. Autorisations, batterie et modèle vocal.</item>
+        <item quantity="many">Étapes terminées : %1$d sur %2$d. Autorisations, batterie et modèle vocal.</item>
+        <item quantity="other">Étapes terminées : %1$d sur %2$d. Autorisations, batterie et modèle vocal.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku actif</string>
+    <string name="setup_summary_no_permission">Shizuku non autorisé</string>
+    <string name="setup_summary_not_running">Shizuku inactif</string>
+    <string name="setup_summary_not_installed">Shizuku non installé</string>
+    <string name="setup_summary_too_old">Mettre à jour Shizuku</string>
+    <string name="setup_summary_done">Configuration terminée</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="one">Étapes terminées : %1$d/%2$d</item>
+        <item quantity="many">Étapes terminées : %1$d/%2$d</item>
+        <item quantity="other">Étapes terminées : %1$d/%2$d</item>
+    </plurals>
+
+    <string name="about_summary_version">Version %1$s</string>
+    <string name="about_summary_update">Mise à jour disponible</string>
+</resources>

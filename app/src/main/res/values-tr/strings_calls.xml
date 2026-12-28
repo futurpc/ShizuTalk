@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">Aramaları kaydetmek için kurulumu tamamlayın</string>
+    <string name="warning_shizuku_missing">Shizuku yüklü değil, bu yüzden aramalar kaydedilmiyor</string>
+    <string name="warning_shizuku_stopped">Shizuku çalışmıyor, bu yüzden aramalar kaydedilmiyor</string>
+    <string name="warning_shizuku">Shizuku\'da bir sorun var, bu yüzden aramalar kaydedilmiyor</string>
+    <string name="warning_permission">Bir izin eksik, bu yüzden aramalar kaydedilmiyor</string>
+    <string name="warning_speech">%1$s konuşma modelini indirene kadar aramaların transkripti oluşturulmaz</string>
+    <string name="warning_action_setup">Kur</string>
+    <string name="warning_action_fix">Düzelt</string>
+    <string name="warning_action_download">İndir</string>
+    <string name="category_all">Tümü</string>
+    <string name="category_empty_title">%1$s kategorisinde henüz arama yok</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">Обновить сводку</string>
+    <string name="summary_outdated">Вы изменили расшифровку после составления этой сводки.</string>
+    <string name="add_description">Добавить описание</string>
+    <string name="section_appearance">Оформление</string>
+    <string name="appearance_theme">Тема</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_system_hint">Следует настройке тёмной темы на телефоне.</string>
+    <string name="theme_fixed_hint">ShizuTalk сохраняет это оформление независимо от настроек телефона.</string>
+    <string name="appearance_dynamic">Цвета обоев</string>
+    <string name="appearance_dynamic_hint">Использовать цвета телефона вместо бирюзового цвета ShizuTalk.</string>
+    <string name="appearance_summary_dynamic">%1$s · цвета обоев</string>
+    <string name="app_language">Язык</string>
+    <string name="language_system">Как в системе</string>
+    <string name="transcript_edit">Изменить</string>
+    <string name="transcript_edit_done">Готово</string>
+    <string name="transcript_edit_hint">Нажмите на строку, чтобы исправить её, или на +, чтобы добавить новую.</string>
+    <string name="transcript_edit_tip">Ошибка в слове? Нажмите «Изменить», чтобы исправить любую строку. Тогда сводка сможет учесть ваше исправление.</string>
+    <string name="transcript_edit_tip_dismiss">Закрыть подсказку</string>
+</resources>

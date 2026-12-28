@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">Connect Google Drive</string>
+    <string name="drive_connect_hint">Back up your calls to your own Google Drive. ShizuTalk can see only the files it puts there.</string>
+    <string name="drive_connecting">Connecting…</string>
+    <string name="drive_connected">Connected</string>
+    <string name="drive_needs_reconnect">Google asks you to connect again. Tap to reconnect.</string>
+    <string name="drive_backup">Back up recordings</string>
+    <string name="drive_backup_hint">Recordings, transcripts and summaries go to the ShizuTalk folder in your Drive. Each call is saved as its recording and a small details file, so it can be restored on any phone. Transcripts and summaries are also saved as a text file you can read.</string>
+    <string name="drive_wifi">Only on Wi-Fi</string>
+    <string name="drive_charging">Only while charging</string>
+    <string name="drive_pinned">Only pinned calls</string>
+    <string name="drive_pinned_hint">Other calls stay only on this phone.</string>
+    <string name="drive_on_phone">On this phone</string>
+    <string name="drive_keep">Keep a copy on the phone</string>
+    <string name="drive_keep_hint">Recordings stay here and are also in Drive.</string>
+    <string name="drive_remove">Remove from the phone after upload</string>
+    <string name="drive_remove_hint">Frees up space. Transcripts and summaries stay here, and the recordings play from Drive.</string>
+    <string name="drive_now">Back up now</string>
+    <string name="drive_last">Last backup %1$s</string>
+    <string name="drive_never">Not backed up yet</string>
+    <plurals name="drive_pending">
+        <item quantity="one">%d call waiting</item>
+        <item quantity="other">%d calls waiting</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="one">%d call couldn\'t be backed up, tap to try again</item>
+        <item quantity="other">%d calls couldn\'t be backed up, tap to try again</item>
+    </plurals>
+    <string name="drive_waiting_wifi">Waiting for Wi-Fi</string>
+    <string name="drive_waiting_network">Waiting for a connection</string>
+    <string name="drive_waiting_charging">Waiting for the phone to charge</string>
+    <string name="drive_waiting_soon">Starting soon</string>
+    <string name="drive_running">Backing up, %1$d of %2$d</string>
+    <string name="drive_failed">The last backup didn\'t finish: %1$s</string>
+    <string name="drive_restore">Bring back calls from Drive</string>
+    <string name="drive_restore_hint">Calls in your Drive that aren\'t on this phone</string>
+    <string name="drive_restore_title">Bring back your calls?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="one">%d call in your Google Drive isn\'t on this phone. Its transcript and summary come back right away, and its recording plays from Drive. You can download it to the phone at any time.</item>
+        <item quantity="other">%d calls in your Google Drive aren\'t on this phone. Their transcripts and summaries come back right away, and their recordings play from Drive. You can download any of them to the phone at any time.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="one">%d call from your Drive is in the recycle bin on this phone. It goes back to your calls.</item>
+        <item quantity="other">%d calls from your Drive are in the recycle bin on this phone. They go back to your calls.</item>
+    </plurals>
+    <string name="drive_restore_confirm">Bring them back</string>
+    <string name="drive_not_now">Not now</string>
+    <string name="drive_restore_none">All the calls in your Drive are already here.</string>
+    <string name="drive_checking">Checking your Drive…</string>
+    <string name="drive_restoring">Bringing back calls, %1$d of %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="one">%d call brought back.</item>
+        <item quantity="other">%d calls brought back.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="one">%d couldn\'t be read.</item>
+        <item quantity="other">%d couldn\'t be read.</item>
+    </plurals>
+    <string name="drive_disconnect">Disconnect</string>
+    <string name="drive_disconnect_title">Disconnect Google Drive?</string>
+    <string name="drive_disconnect_text">Backups stop. Calls already in your Drive stay there. Calls that are only in Drive can\'t be played until you connect again.</string>
+    <string name="drive_disconnect_failed">ShizuTalk stopped using your Drive, but couldn\'t reach Google to remove its access. You can remove it in your Google Account, under Security.</string>
+    <string name="drive_delete_note">Deleting a call in ShizuTalk doesn\'t delete it from your Drive.</string>
+    <string name="drive_error_connect">Couldn\'t connect to Google Drive (%1$s).</string>
+    <string name="drive_error_unavailable">Google sign-in isn\'t available on this phone.</string>
+    <string name="drive_error_full">Your Google Drive is full.</string>
+    <string name="drive_error_auth">Reconnect Google Drive in Settings, Storage.</string>
+    <string name="drive_error_missing">This recording is no longer in your Google Drive.</string>
+    <string name="drive_error_save">The recording couldn\'t be saved on the phone.</string>
+    <string name="drive_reconnect_title">Reconnect Google Drive</string>
+    <string name="drive_reconnect_text">ShizuTalk can\'t back up your calls until you connect Google Drive again.</string>
+    <string name="drive_full_title">Google Drive is full</string>
+    <string name="drive_full_text">ShizuTalk can\'t back up new calls. Free up space in your Drive.</string>
+    <string name="drive_in">In Google Drive</string>
+    <string name="drive_only">Only in Google Drive</string>
+    <string name="drive_fetching">Getting it from Google Drive</string>
+    <string name="drive_download">Download to phone</string>
+    <string name="drive_downloading">Downloading to the phone</string>
+    <string name="drive_connect_to_play">Connect Google Drive in Settings to play this recording.</string>
+    <string name="drive_try_again">Try again</string>
+    <string name="drive_summary_on">Backed up to Drive</string>
+    <plurals name="drive_backing_up">
+        <item quantity="one">Backing up %d call</item>
+        <item quantity="other">Backing up %d calls</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="one">%d call will be backed up</item>
+        <item quantity="other">%d calls will be backed up</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="one">Downloading %d call to the phone</item>
+        <item quantity="other">Downloading %d calls to the phone</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="one">%d call is on the phone now.</item>
+        <item quantity="other">%d calls are on the phone now.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="one">%d call couldn\'t be downloaded.</item>
+        <item quantity="other">%d calls couldn\'t be downloaded.</item>
+    </plurals>
+    <string name="drive_text_duration">Duration: %1$s</string>
+    <string name="drive_text_category">Category: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="one">%d call is only in Drive, so it wasn\'t shared.</item>
+        <item quantity="other">%d calls are only in Drive, so they weren\'t shared.</item>
+    </plurals>
+</resources>

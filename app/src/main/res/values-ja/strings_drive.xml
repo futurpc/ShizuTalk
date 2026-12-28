@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google ドライブ</string>
+    <string name="drive_connect">Google ドライブに接続</string>
+    <string name="drive_connect_hint">通話をご自身の Google ドライブにバックアップします。ShizuTalk が見られるのは、ShizuTalk が保存したファイルだけです。</string>
+    <string name="drive_connecting">接続しています…</string>
+    <string name="drive_connected">接続済み</string>
+    <string name="drive_needs_reconnect">Google から再接続を求められています。タップして再接続してください。</string>
+    <string name="drive_backup">録音をバックアップ</string>
+    <string name="drive_backup_hint">録音、文字起こし、要約をドライブの ShizuTalk フォルダに保存します。各通話は録音と小さな詳細ファイルで保存されるので、どのスマートフォンでも復元できます。文字起こしと要約は、読めるテキスト ファイルとしても保存されます。</string>
+    <string name="drive_wifi">Wi-Fi 接続時のみ</string>
+    <string name="drive_charging">充電中のみ</string>
+    <string name="drive_pinned">ピン留めした通話のみ</string>
+    <string name="drive_pinned_hint">その他の通話はこのスマートフォンにのみ保存されます。</string>
+    <string name="drive_on_phone">このスマートフォン</string>
+    <string name="drive_keep">スマートフォンにもコピーを残す</string>
+    <string name="drive_keep_hint">録音はここに残り、ドライブにも保存されます。</string>
+    <string name="drive_remove">アップロード後にスマートフォンから削除</string>
+    <string name="drive_remove_hint">空き容量を増やせます。文字起こしと要約はここに残り、録音はドライブから再生します。</string>
+    <string name="drive_now">今すぐバックアップ</string>
+    <string name="drive_last">前回のバックアップ: %1$s</string>
+    <string name="drive_never">まだバックアップしていません</string>
+    <plurals name="drive_pending">
+        <item quantity="other">%d 件の通話が待機中</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="other">%d 件の通話をバックアップできませんでした。タップして再試行</item>
+    </plurals>
+    <string name="drive_waiting_wifi">Wi-Fi を待っています</string>
+    <string name="drive_waiting_network">接続を待っています</string>
+    <string name="drive_waiting_charging">充電を待っています</string>
+    <string name="drive_waiting_soon">まもなく開始します</string>
+    <string name="drive_running">%2$d 件中 %1$d 件をバックアップ中</string>
+    <string name="drive_failed">前回のバックアップは完了しませんでした: %1$s</string>
+    <string name="drive_restore">ドライブから通話を復元</string>
+    <string name="drive_restore_hint">ドライブにあって、このスマートフォンにない通話</string>
+    <string name="drive_restore_title">通話を復元しますか？</string>
+    <plurals name="drive_restore_text">
+        <item quantity="other">Google ドライブにある %d 件の通話がこのスマートフォンにありません。文字起こしと要約はすぐに戻り、録音はドライブから再生されます。録音はいつでもスマートフォンにダウンロードできます。</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="other">ドライブにある %d 件の通話がこのスマートフォンのごみ箱にあります。通話一覧に戻します。</item>
+    </plurals>
+    <string name="drive_restore_confirm">復元する</string>
+    <string name="drive_not_now">後で</string>
+    <string name="drive_restore_none">ドライブの通話はすべてこのスマートフォンにあります。</string>
+    <string name="drive_checking">ドライブを確認しています…</string>
+    <string name="drive_restoring">%2$d 件中 %1$d 件の通話を復元中</string>
+    <plurals name="drive_restored">
+        <item quantity="other">%d 件の通話を復元しました。</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="other">%d 件を読み込めませんでした。</item>
+    </plurals>
+    <string name="drive_disconnect">接続を解除</string>
+    <string name="drive_disconnect_title">Google ドライブとの接続を解除しますか？</string>
+    <string name="drive_disconnect_text">バックアップは停止します。すでにドライブにある通話はそのまま残ります。ドライブにしかない通話は、再接続するまで再生できません。</string>
+    <string name="drive_disconnect_failed">ShizuTalk はドライブの使用を停止しましたが、Google に接続できなかったためアクセス権を取り消せませんでした。Google アカウントのセキュリティ設定から取り消せます。</string>
+    <string name="drive_delete_note">ShizuTalk で通話を削除しても、ドライブからは削除されません。</string>
+    <string name="drive_error_connect">Google ドライブに接続できませんでした (%1$s)。</string>
+    <string name="drive_error_unavailable">このスマートフォンでは Google でのログインを利用できません。</string>
+    <string name="drive_error_full">Google ドライブの容量がいっぱいです。</string>
+    <string name="drive_error_auth">設定の [ストレージ] で Google ドライブに再接続してください。</string>
+    <string name="drive_error_missing">この録音は Google ドライブにもうありません。</string>
+    <string name="drive_error_save">録音をスマートフォンに保存できませんでした。</string>
+    <string name="drive_reconnect_title">Google ドライブに再接続してください</string>
+    <string name="drive_reconnect_text">Google ドライブに再接続するまで、ShizuTalk は通話をバックアップできません。</string>
+    <string name="drive_full_title">Google ドライブの容量がいっぱいです</string>
+    <string name="drive_full_text">ShizuTalk は新しい通話をバックアップできません。ドライブの空き容量を増やしてください。</string>
+    <string name="drive_in">Google ドライブに保存済み</string>
+    <string name="drive_only">Google ドライブにのみ保存</string>
+    <string name="drive_fetching">Google ドライブから取得しています</string>
+    <string name="drive_download">スマートフォンにダウンロード</string>
+    <string name="drive_downloading">スマートフォンにダウンロードしています</string>
+    <string name="drive_connect_to_play">この録音を再生するには、設定で Google ドライブに接続してください。</string>
+    <string name="drive_try_again">再試行</string>
+    <string name="drive_summary_on">ドライブにバックアップ</string>
+    <plurals name="drive_backing_up">
+        <item quantity="other">%d 件の通話をバックアップしています</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="other">%d 件の通話をあとでバックアップします</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="other">%d 件の通話をスマートフォンにダウンロードしています</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="other">%d 件の通話をスマートフォンに保存しました。</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="other">%d 件の通話をダウンロードできませんでした。</item>
+    </plurals>
+    <string name="drive_text_duration">通話の長さ: %1$s</string>
+    <string name="drive_text_category">カテゴリ: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="other">%d 件の通話は Drive にしかないため、共有しませんでした。</item>
+    </plurals>
+</resources>

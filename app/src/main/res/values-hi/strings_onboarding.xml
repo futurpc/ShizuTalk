@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">छोड़ें</string>
+    <string name="onb_next">आगे बढ़ें</string>
+    <string name="onb_get_started">शुरू करें</string>
+    <string name="onb_progress">%2$d में से %1$d</string>
+
+    <string name="onb_record_title">हर कॉल की दोनों तरफ़ की आवाज़</string>
+    <string name="onb_record_body">कॉल कनेक्ट होते ही रिकॉर्डिंग शुरू होती है और खत्म होने पर रुक जाती है। आपकी आवाज़ और दूसरी तरफ़ की आवाज़ अलग से सेव होती हैं।</string>
+    <string name="onb_transcript_title">किसने क्या कहा, लिखित में</string>
+    <string name="onb_transcript_body">कॉल के बाद, हर तरफ़ की आवाज़ आपके फ़ोन पर ही ऑफ़लाइन ट्रांसक्राइब होती है। वह पल सुनने के लिए किसी भी लाइन पर टैप करें।</string>
+    <string name="onb_summary_title">दोबारा सुने बिना पूरी बात</string>
+    <string name="onb_summary_body">Pixel 9 और उसके बाद के फ़ोन पर, Gemini Nano हर कॉल को ज़रूरी जानकारी के साथ एक लाइन में समेट देता है, सीधे आपके फ़ोन पर।</string>
+    <string name="onb_drive_title">अपनी कॉल अपनी Drive में रखें</string>
+    <string name="onb_drive_body">चाहें तो सेटिंग, स्टोरेज में \"Google Drive कनेक्ट करें\" पर टैप करें। आपकी कॉल का बैकअप आपकी अपनी Drive में होता है, जगह खाली करने के बाद भी वे चलती हैं और नए फ़ोन पर वापस आ जाती हैं।</string>
+    <string name="onb_modes_title">कौन सी कॉल रिकॉर्ड हों, आप चुनें</string>
+    <string name="onb_modes_body">चुनें कि कौन सी कॉल अपने आप रिकॉर्ड हों: संपर्क, संपर्कों से बाहर के नंबर या छिपे हुए नंबर, इनकमिंग या आउटगोइंग। किसी दूसरी कॉल को \"रिकॉर्ड करें\" बटन से रिकॉर्ड करें।</string>
+    <string name="onb_language_title">आपकी भाषा में ट्रांसक्रिप्ट</string>
+    <string name="onb_language_body">अंग्रेज़ी, हिब्रू, जर्मन, रूसी, अरबी, हिंदी, इंडोनेशियाई, जापानी, तुर्की या 25 यूरोपीय भाषाओं में से चुनें। स्पीच मॉडल एक बार डाउनलोड होता है और ऑफ़लाइन काम करता है।</string>
+
+    <string name="onb_demo_name">राजेश शर्मा</string>
+    <string name="onb_demo_contact">प्रिया</string>
+    <string name="onb_demo_now">अभी</string>
+    <string name="onb_demo_line1">नमस्ते, मैं नेहा बोल रही हूं। मेरे किचन के सिंक के नीचे से पानी लीक हो रहा है, उसी के लिए कॉल किया है।</string>
+    <string name="onb_demo_line2">नमस्ते नेहा जी, मैं राजेश बोल रहा हूं। लीक कितना ज़्यादा है?</string>
+    <string name="onb_demo_line3">तीन दिन से पानी टपक रहा है।</string>
+    <string name="onb_demo_line4">मैं गुरुवार सुबह दस बजे आ सकता हूं।</string>
+    <string name="onb_demo_sum_1">प्लंबर राजेश किचन के सिंक के नीचे का लीक ठीक करने आएंगे।</string>
+    <string name="onb_demo_sum_2">विज़िट: गुरुवार सुबह 10:00, नए पाइप के साथ ₹1,500</string>
+    <string name="onb_demo_sum_3">पता: फ़्लैट 5, 12 गुलमोहर रोड</string>
+</resources>

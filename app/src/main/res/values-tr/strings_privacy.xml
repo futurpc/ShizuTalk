@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">Uygulama kilidi</string>
+    <string name="lock_hint">ShizuTalk\'ı açmak için parmak izi, yüz veya ekran kilidi istenir. Bildirimler kimin aradığını ve ne söylendiğini göstermez.</string>
+    <string name="lock_unavailable">Önce telefonunuzda bir ekran kilidi ayarlayın.</string>
+    <string name="lock_after">Kilitlenme zamanı</string>
+    <string name="lock_after_now">Hemen</string>
+    <string name="lock_after_1m">Arka planda 1 dakika sonra</string>
+    <string name="lock_after_5m">Arka planda 5 dakika sonra</string>
+    <string name="hide_recents">Son uygulamalarda gizle</string>
+    <string name="hide_recents_hint">Son uygulamalardaki önizleme boş görünür. Bu, ShizuTalk\'ın ekran görüntülerinin alınmasını da engeller.</string>
+    <string name="lock_prompt_title">ShizuTalk\'ın kilidini açın</string>
+    <string name="lock_screen_title">ShizuTalk kilitli</string>
+    <string name="lock_screen_text">Uygulama kilitliyken de aramalar kaydedilir.</string>
+    <string name="lock_unlock">Kilidi aç</string>
+    <string name="lock_notification_text">Bir arama hazır. Görmek için ShizuTalk\'ın kilidini açın.</string>
+</resources>

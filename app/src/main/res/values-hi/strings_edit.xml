@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">क्लिप शेयर करें</string>
+    <string name="share_m4a">M4A के रूप में शेयर करें</string>
+    <string name="trim">ट्रिम करें</string>
+    <string name="clip_title">क्लिप शेयर करें</string>
+    <string name="trim_title">रिकॉर्डिंग ट्रिम करें</string>
+    <string name="range_hint">दोनों सिरों को खींचें या उन्हें चुनने के लिए लाइनों पर टैप करें।</string>
+    <string name="range_length">%1$s चुना गया</string>
+    <string name="range_lines">लाइनें</string>
+    <string name="range_preview">यह हिस्सा चलाएं</string>
+    <string name="range_stop">रोकें</string>
+    <string name="clip_with_text">ये लाइनें टेक्स्ट के रूप में जोड़ें</string>
+    <string name="clip_as_m4a">M4A के रूप में शेयर करें</string>
+    <string name="clip_share">क्लिप शेयर करें</string>
+    <string name="clip_working">क्लिप बन रही है</string>
+    <string name="trim_keep">सिर्फ़ यह हिस्सा रखें</string>
+    <string name="trim_remove">यह हिस्सा हटाएं</string>
+    <string name="trim_keep_title">सिर्फ़ यह हिस्सा रखें?</string>
+    <string name="trim_remove_title">यह हिस्सा हटाएं?</string>
+    <string name="trim_keep_text">%1$s से पहले और %2$s के बाद का सब कुछ रिकॉर्डिंग से मिटा दिया जाता है, और ट्रांसक्रिप्ट भी उसी हिसाब से काट दिया जाता है। इसे पहले जैसा नहीं किया जा सकता।</string>
+    <string name="trim_remove_text">%1$s से %2$s तक का हिस्सा रिकॉर्डिंग से मिटा दिया जाता है, ट्रांसक्रिप्ट उसी हिसाब से काट दिया जाता है और सारांश हटा दिया जाता है। इसे पहले जैसा नहीं किया जा सकता।</string>
+    <string name="trim_copy_note">आपके फ़ोल्डर में मौजूद कॉपी नहीं बदलती।</string>
+    <string name="trim_keep_confirm">सिर्फ़ यह रखें</string>
+    <string name="trim_remove_confirm">हटाएं</string>
+    <string name="trim_working">ट्रिम हो रही है</string>
+    <string name="edit_failed">यह नहीं हो सका, इसलिए कुछ भी नहीं बदला गया।</string>
+    <string name="m4a_text">M4A लगभग हर फ़ोन या कंप्यूटर पर चलती है।</string>
+    <string name="m4a_together">दोनों तरफ़ एक साथ</string>
+    <string name="m4a_separate">हर तरफ़ अलग कान में</string>
+    <string name="m4a_working">M4A बन रही है</string>
+    <string name="m4a_share">शेयर करें</string>
+    <string name="clip_text_header">%1$s, %2$s से %3$s</string>
+</resources>

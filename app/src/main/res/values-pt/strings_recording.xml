@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">Qualidade da gravação</string>
+    <string name="quality_format">Formato</string>
+    <string name="format_opus_hint">Recomendado: até metade do tamanho do MP3, com a mesma clareza de voz. Escolha MP3 para abrir as gravações em qualquer app.</string>
+    <string name="format_aac_hint">Toca em qualquer player e editor. Os arquivos ficam com cerca do dobro do tamanho.</string>
+    <string name="quality_level">Qualidade</string>
+    <string name="quality_small">Compacta</string>
+    <string name="quality_standard">Padrão</string>
+    <string name="quality_high">Alta</string>
+    <string name="quality_size">Cerca de %1$s por hora de ligações.</string>
+    <string name="quality_channels">Vozes da ligação</string>
+    <string name="channels_stereo">Estéreo</string>
+    <string name="channels_mono">Mono</string>
+    <string name="channels_stereo_hint">Você e a outra pessoa em canais separados, para que a transcrição saiba quem disse o quê.</string>
+    <string name="channels_mono_hint">As duas vozes misturadas em um só canal para gerar arquivos menores. A transcrição não consegue distinguir quem falou.</string>
+    <string name="quality_next_call">As mudanças valem a partir da próxima ligação.</string>
+    <string name="rules_always">Sempre gravar</string>
+    <string name="rules_never">Nunca gravar</string>
+    <string name="rules_number">Número de telefone</string>
+    <string name="rules_add">Adicionar</string>
+    <string name="rules_remove">Remover</string>
+    <string name="vibrate_title">Vibrar quando a gravação começar e terminar</string>
+    <string name="vibrate_hint">Uma vibração curta quando começa e duas quando termina.</string>
+</resources>

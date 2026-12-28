@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">ストレージ</string>
+    <string name="section_privacy_security">プライバシーとセキュリティ</string>
+    <string name="section_setup">Shizuku とセットアップ</string>
+    <string name="settings_audio">音声とバイブレーション</string>
+    <string name="settings_recordings">録音</string>
+    <string name="settings_more">その他</string>
+    <string name="settings_good_to_know">知っておきたいこと</string>
+    <string name="settings_after_each_call">通話後に自動</string>
+    <string name="settings_when_you_ask">指示したとき</string>
+
+    <string name="storage_used">使用容量</string>
+    <string name="bin_open">ごみ箱を開く</string>
+    <string name="storage_summary_used">%1$s 使用</string>
+    <string name="storage_summary_delete">%1$sに削除</string>
+    <string name="storage_summary_keep">削除するまで保持</string>
+
+    <string name="language_packs_note">通話は選択したモデルで文字起こしされます。使わないモデルを削除すると、空き容量を増やせます。</string>
+    <string name="pack_multilingual_short">多言語</string>
+    <string name="transcripts_summary_missing">%1$s、未ダウンロード</string>
+
+    <string name="summaries_summary_needs_model">要約モデルが必要</string>
+
+    <string name="notify_about">通知する内容</string>
+    <string name="notify_summary_one">通話ごとに 1 件</string>
+    <string name="notify_summary_each">ステップごとに 1 件</string>
+    <string name="notify_summary_all">すべてオン</string>
+    <string name="notify_summary_none">すべてオフ</string>
+    <string name="notify_summary_some">%2$d 件中 %1$d 件がオン</string>
+
+    <string name="privacy_summary_lock_off">アプリのロック: オフ</string>
+    <string name="privacy_summary_lock_now">すぐにロック</string>
+    <string name="privacy_summary_lock_1m">1 分後にロック</string>
+    <string name="privacy_summary_lock_5m">5 分後にロック</string>
+    <string name="privacy_summary_hidden">最近使ったアプリで非表示</string>
+
+    <string name="setup_open">セットアップの手順</string>
+    <plurals name="setup_open_hint">
+        <item quantity="other">%2$d 件中 %1$d 件完了。権限、バッテリー、音声モデル。</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku 実行中</string>
+    <string name="setup_summary_no_permission">Shizuku の許可が必要</string>
+    <string name="setup_summary_not_running">Shizuku 停止中</string>
+    <string name="setup_summary_not_installed">Shizuku 未インストール</string>
+    <string name="setup_summary_too_old">Shizuku の更新が必要</string>
+    <string name="setup_summary_done">セットアップ完了</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="other">%2$d 件中 %1$d 件の手順が完了</item>
+    </plurals>
+
+    <string name="about_summary_version">バージョン %1$s</string>
+    <string name="about_summary_update">アップデートあり</string>
+</resources>

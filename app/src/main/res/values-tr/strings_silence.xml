@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">İki taraf da sessizdi, bu yüzden arama sesi yakalanmamış olabilir.</string>
+    <string name="summary_no_speech">Konuşma yok, bu yüzden özetlenecek bir şey yok.</string>
+    <string name="row_no_speech">Konuşma yok</string>
+    <string name="summary_too_little">Bu aramada özetlenecek kadar konuşulmadı.</string>
+</resources>

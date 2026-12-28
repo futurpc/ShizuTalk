@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">Google Drive\'ı bağla</string>
+    <string name="drive_connect_hint">Aramalarınızı kendi Google Drive\'ınıza yedekleyin. ShizuTalk yalnızca oraya kendi koyduğu dosyaları görebilir.</string>
+    <string name="drive_connecting">Bağlanıyor…</string>
+    <string name="drive_connected">Bağlı</string>
+    <string name="drive_needs_reconnect">Google yeniden bağlanmanızı istiyor. Yeniden bağlamak için dokunun.</string>
+    <string name="drive_backup">Kayıtları yedekle</string>
+    <string name="drive_backup_hint">Kayıtlar, transkriptler ve özetler Drive\'ınızdaki ShizuTalk klasörüne gider. Her arama, kaydı ve küçük bir ayrıntı dosyası olarak kaydedilir; böylece herhangi bir telefonda geri getirilebilir. Transkriptler ve özetler, okuyabileceğiniz bir metin dosyası olarak da kaydedilir.</string>
+    <string name="drive_wifi">Yalnızca Wi-Fi ile</string>
+    <string name="drive_charging">Yalnızca şarj olurken</string>
+    <string name="drive_pinned">Yalnızca sabitlenmiş aramalar</string>
+    <string name="drive_pinned_hint">Diğer aramalar yalnızca bu telefonda kalır.</string>
+    <string name="drive_on_phone">Bu telefonda</string>
+    <string name="drive_keep">Telefonda bir kopya sakla</string>
+    <string name="drive_keep_hint">Kayıtlar burada kalır, ayrıca bir kopyası Drive\'a gider.</string>
+    <string name="drive_remove">Yüklendikten sonra telefondan kaldır</string>
+    <string name="drive_remove_hint">Yer açar. Transkriptler ve özetler burada kalır, kayıtlar Drive\'dan oynatılır.</string>
+    <string name="drive_now">Şimdi yedekle</string>
+    <string name="drive_last">Son yedekleme: %1$s</string>
+    <string name="drive_never">Henüz yedeklenmedi</string>
+    <plurals name="drive_pending">
+        <item quantity="one">%d arama bekliyor</item>
+        <item quantity="other">%d arama bekliyor</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="one">%d arama yedeklenemedi, tekrar denemek için dokunun</item>
+        <item quantity="other">%d arama yedeklenemedi, tekrar denemek için dokunun</item>
+    </plurals>
+    <string name="drive_waiting_wifi">Wi-Fi bekleniyor</string>
+    <string name="drive_waiting_network">Bağlantı bekleniyor</string>
+    <string name="drive_waiting_charging">Telefonun şarj olması bekleniyor</string>
+    <string name="drive_waiting_soon">Birazdan başlayacak</string>
+    <string name="drive_running">Yedekleniyor, %1$d / %2$d</string>
+    <string name="drive_failed">Son yedekleme tamamlanmadı: %1$s</string>
+    <string name="drive_restore">Aramaları Drive\'dan geri getir</string>
+    <string name="drive_restore_hint">Drive\'ınızda olup bu telefonda olmayan aramalar</string>
+    <string name="drive_restore_title">Aramalarınız geri getirilsin mi?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="one">Google Drive\'ınızdaki %d arama bu telefonda yok. Transkripti ve özeti hemen geri gelir, kaydı Drive\'dan oynatılır. Kaydı istediğiniz zaman telefona indirebilirsiniz.</item>
+        <item quantity="other">Google Drive\'ınızdaki %d arama bu telefonda yok. Transkriptleri ve özetleri hemen geri gelir, kayıtları Drive\'dan oynatılır. Herhangi birini istediğiniz zaman telefona indirebilirsiniz.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="one">Drive\'ınızdaki %d arama bu telefonun çöp kutusunda. Aramalarınıza geri döner.</item>
+        <item quantity="other">Drive\'ınızdaki %d arama bu telefonun çöp kutusunda. Aramalarınıza geri dönerler.</item>
+    </plurals>
+    <string name="drive_restore_confirm">Geri getir</string>
+    <string name="drive_not_now">Şimdi değil</string>
+    <string name="drive_restore_none">Drive\'ınızdaki tüm aramalar zaten burada.</string>
+    <string name="drive_checking">Drive\'ınız kontrol ediliyor…</string>
+    <string name="drive_restoring">Aramalar geri getiriliyor, %1$d / %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="one">%d arama geri getirildi.</item>
+        <item quantity="other">%d arama geri getirildi.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="one">%d tanesi okunamadı.</item>
+        <item quantity="other">%d tanesi okunamadı.</item>
+    </plurals>
+    <string name="drive_disconnect">Bağlantıyı kes</string>
+    <string name="drive_disconnect_title">Google Drive bağlantısı kesilsin mi?</string>
+    <string name="drive_disconnect_text">Yedekleme durur. Drive\'ınızdaki aramalar orada kalır. Yalnızca Drive\'da olan aramalar, yeniden bağlanana kadar oynatılamaz.</string>
+    <string name="drive_disconnect_failed">ShizuTalk, Drive\'ınızı kullanmayı bıraktı ancak erişimini kaldırmak için Google\'a ulaşamadı. Erişimi Google Hesabınızda, Güvenlik bölümünden kaldırabilirsiniz.</string>
+    <string name="drive_delete_note">ShizuTalk\'ta bir aramayı silmek onu Drive\'ınızdan silmez.</string>
+    <string name="drive_error_connect">Google Drive\'a bağlanılamadı (%1$s).</string>
+    <string name="drive_error_unavailable">Bu telefonda Google ile oturum açma kullanılamıyor.</string>
+    <string name="drive_error_full">Google Drive\'ınız dolu.</string>
+    <string name="drive_error_auth">Google Drive\'ı Ayarlar, Depolama bölümünden yeniden bağlayın.</string>
+    <string name="drive_error_missing">Bu kayıt artık Google Drive\'ınızda değil.</string>
+    <string name="drive_error_save">Kayıt telefona kaydedilemedi.</string>
+    <string name="drive_reconnect_title">Google Drive\'ı yeniden bağlayın</string>
+    <string name="drive_reconnect_text">Google Drive\'ı yeniden bağlayana kadar ShizuTalk aramalarınızı yedekleyemez.</string>
+    <string name="drive_full_title">Google Drive dolu</string>
+    <string name="drive_full_text">ShizuTalk yeni aramaları yedekleyemiyor. Drive\'ınızda yer açın.</string>
+    <string name="drive_in">Google Drive\'da</string>
+    <string name="drive_only">Yalnızca Google Drive\'da</string>
+    <string name="drive_fetching">Google Drive\'dan alınıyor</string>
+    <string name="drive_download">Telefona indir</string>
+    <string name="drive_downloading">Telefona indiriliyor</string>
+    <string name="drive_connect_to_play">Bu kaydı oynatmak için Ayarlar\'dan Google Drive\'ı bağlayın.</string>
+    <string name="drive_try_again">Tekrar dene</string>
+    <string name="drive_summary_on">Drive\'a yedekleniyor</string>
+    <plurals name="drive_backing_up">
+        <item quantity="one">%d arama yedekleniyor</item>
+        <item quantity="other">%d arama yedekleniyor</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="one">%d arama yedeklenecek</item>
+        <item quantity="other">%d arama yedeklenecek</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="one">%d arama telefona indiriliyor</item>
+        <item quantity="other">%d arama telefona indiriliyor</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="one">%d arama artık telefonda.</item>
+        <item quantity="other">%d arama artık telefonda.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="one">%d arama indirilemedi.</item>
+        <item quantity="other">%d arama indirilemedi.</item>
+    </plurals>
+    <string name="drive_text_duration">Süre: %1$s</string>
+    <string name="drive_text_category">Kategori: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="one">%d arama yalnızca Drive\'da olduğu için paylaşılmadı.</item>
+        <item quantity="other">%d arama yalnızca Drive\'da olduğu için paylaşılmadı.</item>
+    </plurals>
+</resources>

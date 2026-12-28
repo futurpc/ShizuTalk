@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">Finish setting up to record calls</string>
+    <string name="warning_shizuku_missing">Shizuku isn\'t installed, so calls aren\'t recorded</string>
+    <string name="warning_shizuku_stopped">Shizuku isn\'t running, so calls aren\'t recorded</string>
+    <string name="warning_shizuku">Shizuku needs attention, so calls aren\'t recorded</string>
+    <string name="warning_permission">A permission is missing, so calls aren\'t recorded</string>
+    <string name="warning_speech">Calls aren\'t transcribed until you download the %1$s speech model</string>
+    <string name="warning_action_setup">Set up</string>
+    <string name="warning_action_fix">Fix</string>
+    <string name="warning_action_download">Get it</string>
+    <string name="category_all">All</string>
+    <string name="category_empty_title">No calls in %1$s yet</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">ルール</string>
+    <string name="category_rules_text">いずれかのルールに合う新しい通話は、自動的にこのカテゴリに入ります。</string>
+    <string name="category_rule_contacts">いずれか 1 つの連絡先に合えば対象です。</string>
+    <string name="category_rule_only_contacts">いずれか 1 つの連絡先に合えば対象です。連絡先だけのルールでは、1 つの連絡先を登録できるカテゴリは 1 つだけです。</string>
+    <string name="category_rule_remove_title">このルールを削除しますか？</string>
+    <string name="category_add_rule">ルールを追加</string>
+    <string name="category_rule_new">新しいルール</string>
+    <string name="category_rule_edit">ルールを編集</string>
+    <string name="category_rule_text">ここで設定したすべての条件に合う通話が対象です。</string>
+    <string name="category_rule_words">通話中に話された言葉</string>
+    <string name="category_rule_words_hint">言葉はカンマで区切ります。どれか 1 つが含まれていれば対象になります。文字起こしができた時点で確認されます。</string>
+    <plurals name="category_add_earlier">
+        <item quantity="other">以前の通話 %d 件を追加</item>
+    </plurals>
+    <string name="category_rule_apps">電話またはアプリ</string>
+    <string name="category_rule_phone">電話</string>
+</resources>

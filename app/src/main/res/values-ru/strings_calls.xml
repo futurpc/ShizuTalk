@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">Завершите подготовку, чтобы записывать звонки</string>
+    <string name="warning_shizuku_missing">Shizuku не установлен, поэтому звонки не записываются</string>
+    <string name="warning_shizuku_stopped">Shizuku не запущен, поэтому звонки не записываются</string>
+    <string name="warning_shizuku">Shizuku требует внимания, поэтому звонки не записываются</string>
+    <string name="warning_permission">Нет разрешения, поэтому звонки не записываются</string>
+    <string name="warning_speech">Звонки не расшифровываются, пока вы не скачаете речевую модель (%1$s)</string>
+    <string name="warning_action_setup">Настроить</string>
+    <string name="warning_action_fix">Исправить</string>
+    <string name="warning_action_download">Скачать</string>
+    <string name="category_all">Все</string>
+    <string name="category_empty_title">В категории «%1$s» пока нет звонков</string>
+</resources>

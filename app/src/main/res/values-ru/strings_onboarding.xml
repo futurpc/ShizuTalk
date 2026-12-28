@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">Пропустить</string>
+    <string name="onb_next">Далее</string>
+    <string name="onb_get_started">Начать</string>
+    <string name="onb_progress">%1$d из %2$d</string>
+
+    <string name="onb_record_title">Обе стороны каждого звонка</string>
+    <string name="onb_record_body">Запись начинается при соединении и заканчивается вместе со звонком. Ваш голос и голос собеседника сохраняются отдельно.</string>
+    <string name="onb_transcript_title">Кто что сказал, текстом</string>
+    <string name="onb_transcript_body">После звонка каждая сторона расшифровывается на вашем телефоне, без интернета. Нажмите на любую строку, чтобы услышать этот момент.</string>
+    <string name="onb_summary_title">Суть без повторного прослушивания</string>
+    <string name="onb_summary_body">На Pixel 9 и новее Gemini Nano описывает каждый звонок одной строкой с главными деталями прямо на вашем телефоне.</string>
+    <string name="onb_drive_title">Храните звонки на своём Диске</string>
+    <string name="onb_drive_body">Если хотите, откройте «Настройки», «Хранилище» и нажмите «Подключить Google Диск». Звонки сохраняются на вашем собственном Диске, воспроизводятся даже после освобождения места и вернутся на новый телефон.</string>
+    <string name="onb_modes_title">Вы выбираете, какие звонки</string>
+    <string name="onb_modes_body">Выберите, какие звонки записываются автоматически: контакты, номера не из контактов или скрытые номера, входящие или исходящие. Любой другой звонок можно записать кнопкой «Записать».</string>
+    <string name="onb_language_title">Расшифровки на вашем языке</string>
+    <string name="onb_language_body">Выберите английский, иврит, немецкий, русский, арабский, хинди, индонезийский, японский, турецкий или 25 европейских языков. Речевая модель скачивается один раз и работает без интернета.</string>
+
+    <string name="onb_demo_name">Сергей Котов</string>
+    <string name="onb_demo_contact">Даша</string>
+    <string name="onb_demo_now">сейчас</string>
+    <string name="onb_demo_line1">Здравствуйте, это Анна. Я звоню насчёт протечки под раковиной на кухне.</string>
+    <string name="onb_demo_line2">Здравствуйте, Анна, это Сергей. Насколько всё серьёзно?</string>
+    <string name="onb_demo_line3">Капает уже три дня.</string>
+    <string name="onb_demo_line4">Могу приехать в четверг в десять утра.</string>
+    <string name="onb_demo_sum_1">Сантехник Сергей приедет устранить протечку под кухонной раковиной.</string>
+    <string name="onb_demo_sum_2">Визит: четверг, 10:00, 4500 ₽ с новой трубой</string>
+    <string name="onb_demo_sum_3">Адрес: ул. Садовая, д. 12, кв. 5</string>
+</resources>

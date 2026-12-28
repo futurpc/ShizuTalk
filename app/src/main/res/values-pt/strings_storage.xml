@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">Anos</string>
+    <string name="auto_delete_unit">Unidade</string>
+    <string name="storage_place_section">Local</string>
+    <string name="storage_place_title">Onde as gravações ficam</string>
+    <string name="storage_place_app">No ShizuTalk</string>
+    <string name="storage_place_app_hint">Privado. Só o ShizuTalk pode abri-las.</string>
+    <string name="storage_place_app_summary">No ShizuTalk. Privado. Só o ShizuTalk pode abri-las.</string>
+    <string name="storage_place_folder">Em uma pasta que você escolher</string>
+    <string name="storage_place_folder_hint">Outros apps que podem abrir a pasta podem ver e reproduzir as gravações.</string>
+    <string name="storage_place_in_folder">Em %1$s. Outros apps que podem abrir esta pasta podem ver e reproduzir as gravações.</string>
+    <string name="storage_folder_unknown">sua pasta</string>
+    <string name="storage_change_folder">Escolher outra pasta</string>
+    <string name="storage_change_folder_hint">As novas ligações vão para lá. As gravações que já estão em %1$s continuam lá.</string>
+    <string name="storage_move_title">Mover suas gravações também?</string>
+    <plurals name="storage_move_text">
+        <item quantity="one">As novas ligações serão salvas em %1$s. Você tem %2$d gravação no ShizuTalk. Quer movê-la para lá também?</item>
+        <item quantity="many">As novas ligações serão salvas em %1$s. Você tem %2$d gravações no ShizuTalk. Quer movê-las para lá também?</item>
+        <item quantity="other">As novas ligações serão salvas em %1$s. Você tem %2$d gravações no ShizuTalk. Quer movê-las para lá também?</item>
+    </plurals>
+    <string name="storage_move_confirm">Mover</string>
+    <string name="storage_move_only_new">Só novas ligações</string>
+    <string name="storage_back_title">Trazer as gravações de volta?</string>
+    <plurals name="storage_back_text">
+        <item quantity="one">%2$d gravação está em %1$s. Trazer de volta para o ShizuTalk ou deixar lá? O ShizuTalk ainda pode reproduzi-la da pasta.</item>
+        <item quantity="many">%2$d gravações estão em %1$s. Trazer de volta para o ShizuTalk ou deixar lá? O ShizuTalk ainda pode reproduzi-las da pasta.</item>
+        <item quantity="other">%2$d gravações estão em %1$s. Trazer de volta para o ShizuTalk ou deixar lá? O ShizuTalk ainda pode reproduzi-las da pasta.</item>
+    </plurals>
+    <string name="storage_back_confirm">Trazer de volta</string>
+    <string name="storage_back_leave">Deixar lá</string>
+    <string name="storage_moving_to_folder">Movendo gravações para sua pasta, %1$d de %2$d</string>
+    <string name="storage_moving_to_app">Trazendo gravações de volta, %1$d de %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="one">%d gravação movida.</item>
+        <item quantity="many">%d gravações movidas.</item>
+        <item quantity="other">%d gravações movidas.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="one">%d não pôde ser movida e ficou onde estava.</item>
+        <item quantity="many">%d não puderam ser movidas e ficaram onde estavam.</item>
+        <item quantity="other">%d não puderam ser movidas e ficaram onde estavam.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="one">Mover para cá %d gravação restante</item>
+        <item quantity="many">Mover para cá as %d gravações restantes</item>
+        <item quantity="other">Mover para cá as %d gravações restantes</item>
+    </plurals>
+    <string name="storage_move_rest_hint">Gravadas antes de você escolher a pasta, então ainda estão no ShizuTalk.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="one">Trazer %d gravação de volta para o ShizuTalk</item>
+        <item quantity="many">Trazer %d gravações de volta para o ShizuTalk</item>
+        <item quantity="other">Trazer %d gravações de volta para o ShizuTalk</item>
+    </plurals>
+    <string name="storage_back_rest_hint">Ainda estão na sua pasta. O ShizuTalk as reproduz de lá.</string>
+    <string name="storage_audio_missing">A gravação não está mais na pasta. Ela pode ter sido movida ou excluída em outro app. A transcrição e o resumo foram mantidos.</string>
+    <string name="storage_audio_unreadable">Não é possível abrir a gravação. Ela pode ter sido movida ou excluída em outro app.</string>
+</resources>

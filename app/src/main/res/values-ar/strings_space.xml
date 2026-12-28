@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_transcript_models">نماذج النصوص</string>
+    <string name="space_summary_models">نماذج الملخّصات</string>
+    <string name="space_other">التطبيق وملفات أخرى</string>
+</resources>

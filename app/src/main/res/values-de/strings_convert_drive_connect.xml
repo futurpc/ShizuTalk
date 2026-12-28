@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="one">%d Aufnahme ist nur in Google Drive. Verbinde Google Drive in den Einstellungen, um sie herunterzuladen und dann umzuwandeln.</item>
+        <item quantity="other">%d Aufnahmen sind nur in Google Drive. Verbinde Google Drive in den Einstellungen, um sie herunterzuladen und dann umzuwandeln.</item>
+    </plurals>
+</resources>

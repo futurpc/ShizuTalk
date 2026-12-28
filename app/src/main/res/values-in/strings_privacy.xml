@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">Kunci aplikasi</string>
+    <string name="lock_hint">Minta sidik jari, wajah, atau kunci layar untuk membuka ShizuTalk. Notifikasi tidak lagi menampilkan siapa yang menelepon dan apa yang dibicarakan.</string>
+    <string name="lock_unavailable">Setel kunci layar di ponsel Anda terlebih dahulu.</string>
+    <string name="lock_after">Kunci setelah</string>
+    <string name="lock_after_now">Segera</string>
+    <string name="lock_after_1m">1 menit di latar belakang</string>
+    <string name="lock_after_5m">5 menit di latar belakang</string>
+    <string name="hide_recents">Sembunyikan dari aplikasi terbaru</string>
+    <string name="hide_recents_hint">Kosongkan pratinjau di aplikasi terbaru. Ini juga memblokir screenshot ShizuTalk.</string>
+    <string name="lock_prompt_title">Buka kunci ShizuTalk</string>
+    <string name="lock_screen_title">ShizuTalk terkunci</string>
+    <string name="lock_screen_text">Panggilan tetap direkam saat aplikasi terkunci.</string>
+    <string name="lock_unlock">Buka kunci</string>
+    <string name="lock_notification_text">Ada panggilan yang siap. Buka kunci ShizuTalk untuk melihatnya.</string>
+</resources>

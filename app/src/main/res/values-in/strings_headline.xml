@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">Edit deskripsi</string>
+    <string name="description">Deskripsi</string>
+    <string name="description_hint">Biarkan kosong agar deskripsi ditulis setelah ringkasan dibuat.</string>
+</resources>

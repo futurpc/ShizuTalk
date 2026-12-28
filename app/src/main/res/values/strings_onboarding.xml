@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">Skip</string>
+    <string name="onb_next">Next</string>
+    <string name="onb_get_started">Get started</string>
+    <string name="onb_progress">%1$d of %2$d</string>
+
+    <string name="onb_record_title">Both sides of every call</string>
+    <string name="onb_record_body">Recording starts when a call connects and stops when it ends. Your voice and the other side are saved separately.</string>
+    <string name="onb_transcript_title">Who said what, in writing</string>
+    <string name="onb_transcript_body">After the call, each side is transcribed on your phone, offline. Tap any line to hear that moment.</string>
+    <string name="onb_summary_title">The gist, without listening again</string>
+    <string name="onb_summary_body">On Pixel 9 and newer, Gemini Nano sums up each call in one line with the key details, right on your phone.</string>
+    <string name="onb_drive_title">Keep your calls in your Drive</string>
+    <string name="onb_drive_body">If you want, tap Connect Google Drive in Settings, Storage. Your calls back up to your own Drive, still play after you free up space and come back on a new phone.</string>
+    <string name="onb_modes_title">You choose which calls</string>
+    <string name="onb_modes_body">Pick which calls record on their own: contacts, numbers not in your contacts or hidden numbers, incoming or outgoing. Record any other call with the Record button.</string>
+    <string name="onb_language_title">Transcripts in your language</string>
+    <string name="onb_language_body">Choose English, Hebrew, German, Russian, Arabic, Hindi, Indonesian, Japanese, Turkish or 25 European languages. The speech model downloads once and works offline.</string>
+
+    <string name="onb_demo_name">Mike Carter</string>
+    <string name="onb_demo_contact">Dana</string>
+    <string name="onb_demo_now">now</string>
+    <string name="onb_demo_line1">Hi, this is Sarah. I\'m calling about the leak under my kitchen sink.</string>
+    <string name="onb_demo_line2">Hi Sarah, Mike here. How bad is it?</string>
+    <string name="onb_demo_line3">It has been dripping for three days.</string>
+    <string name="onb_demo_line4">I can come on Thursday at ten in the morning.</string>
+    <string name="onb_demo_sum_1">Mike the plumber will come to fix the leak under the kitchen sink.</string>
+    <string name="onb_demo_sum_2">Visit: Thursday 10:00, $120 with a new pipe</string>
+    <string name="onb_demo_sum_3">Address: 12 Oak Street, apartment 5</string>
+</resources>

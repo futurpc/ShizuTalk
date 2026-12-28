@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nano_hint">من تطوير Google ومدمج في هذا الهاتف. لا يسمح له Android بالعمل إلا عندما يكون ShizuTalk مفتوحًا.</string>
+    <string name="local_model_choice_hint">يستخدم ShizuTalk نموذج Gemini Nano إلى أن تختار نموذجًا آخر. تُنزَّل النماذج الأخرى مرة واحدة ثم تعمل على هاتفك بدون إنترنت. وهي تعمل أيضًا عندما يكون ShizuTalk مغلقًا، وتستغرق نحو نصف دقيقة لكل مكالمة، وتعمل بأفضل شكل على الهواتف ذات ذاكرة 6 غيغابايت أو أكثر.</string>
+    <string name="auto_summarize_local_hint">على هاتفك، فور جاهزية النص.</string>
+</resources>

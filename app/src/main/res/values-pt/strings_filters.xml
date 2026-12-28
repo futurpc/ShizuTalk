@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filter_pinned">Fixadas</string>
+    <string name="filter_empty_incoming">Nenhuma ligação recebida ainda</string>
+    <string name="filter_empty_outgoing">Nenhuma ligação realizada ainda</string>
+    <string name="filter_empty_pinned">Nenhuma ligação fixada ainda</string>
+    <string name="filter_empty_pinned_text">Toque e mantenha pressionadas as ligações e escolha Fixar para mantê-las aqui.</string>
+</resources>

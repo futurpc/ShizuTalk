@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">Terminez la configuration pour enregistrer les appels</string>
+    <string name="warning_shizuku_missing">Shizuku n\'est pas installé, les appels ne sont donc pas enregistrés</string>
+    <string name="warning_shizuku_stopped">Shizuku n\'est pas actif, les appels ne sont donc pas enregistrés</string>
+    <string name="warning_shizuku">Shizuku requiert votre attention, les appels ne sont donc pas enregistrés</string>
+    <string name="warning_permission">Une autorisation manque, les appels ne sont donc pas enregistrés</string>
+    <string name="warning_speech">Les appels ne seront transcrits qu\'après le téléchargement du modèle vocal (%1$s)</string>
+    <string name="warning_action_setup">Configurer</string>
+    <string name="warning_action_fix">Corriger</string>
+    <string name="warning_action_download">Télécharger</string>
+    <string name="category_all">Tous</string>
+    <string name="category_empty_title">Aucun appel dans %1$s pour le moment</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_updates">Updates</string>
+    <string name="update_notice_tap">Tap to see what\'s new and update.</string>
+    <string name="update_notice_see">See what\'s new</string>
+    <string name="notify_update">New version available</string>
+    <string name="notify_update_hint">When ShizuTalk finds an update on its daily check.</string>
+</resources>

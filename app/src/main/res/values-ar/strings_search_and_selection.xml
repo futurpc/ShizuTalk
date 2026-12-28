@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">الفئة</string>
+    <string name="selection_backup">نسخ احتياطي</string>
+    <string name="selection_download">تنزيل</string>
+    <string name="selection_more">المزيد</string>
+    <string name="search_open">بحث</string>
+    <string name="search_hint">البحث في المكالمات والنصوص</string>
+    <string name="search_clear">محو</string>
+    <string name="search_close">إغلاق البحث</string>
+    <string name="search_start_title">البحث في كل شيء</string>
+    <string name="search_start_text">الأسماء والأرقام والأوصاف والملخّصات وكل كلمة قيلت في مكالماتك.</string>
+    <string name="search_none">لا توجد مكالمات مطابقة</string>
+    <string name="search_none_text">يمكنك تجربة كلمات أقل أو إزالة أحد الفلاتر.</string>
+    <plurals name="search_count">
+        <item quantity="zero">%d مكالمة</item>
+        <item quantity="one">%d مكالمة</item>
+        <item quantity="two">%d مكالمة</item>
+        <item quantity="few">%d مكالمات</item>
+        <item quantity="many">%d مكالمة</item>
+        <item quantity="other">%d مكالمة</item>
+    </plurals>
+    <string name="filter_contact">جهة الاتصال</string>
+    <string name="filter_length">المدة</string>
+    <string name="filter_date">التاريخ</string>
+    <string name="filter_category">الفئة</string>
+    <string name="filter_direction">الاتجاه</string>
+    <string name="filter_clear_all">محو الفلاتر</string>
+    <string name="filter_incoming">واردة</string>
+    <string name="filter_outgoing">صادرة</string>
+    <string name="filter_any">الكل</string>
+    <string name="filter_apply">تطبيق</string>
+    <string name="filter_length_title">مدة المكالمة</string>
+    <string name="filter_length_range">من %1$s إلى %2$s</string>
+    <string name="filter_length_over">أكثر من %1$s</string>
+    <string name="filter_length_under">أقل من %1$s</string>
+    <plurals name="filter_minutes">
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">%d دقيقة</item>
+        <item quantity="two">%d دقيقة</item>
+        <item quantity="few">%d دقيقة</item>
+        <item quantity="many">%d دقيقة</item>
+        <item quantity="other">%d دقيقة</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ دقيقة</string>
+    <string name="filter_date_range">من %1$s إلى %2$s</string>
+    <string name="match_transcript">%1$s عند %2$s</string>
+    <string name="match_transcript_at">في النص عند %1$s</string>
+    <string name="match_summary">في الملخّص</string>
+    <string name="match_description">في الوصف</string>
+    <string name="match_category">الفئة</string>
+    <string name="match_name">الاسم</string>
+    <string name="match_number">الرقم</string>
+    <string name="row_own_note">تتضمّن ملاحظتك</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="zero">حذف %d مكالمة مثبّتة أيضًا؟</item>
+        <item quantity="one">حذف المكالمة المثبّتة أيضًا؟</item>
+        <item quantity="two">حذف %d مكالمة مثبّتة أيضًا؟</item>
+        <item quantity="few">حذف %d مكالمات مثبّتة أيضًا؟</item>
+        <item quantity="many">حذف %d مكالمة مثبّتة أيضًا؟</item>
+        <item quantity="other">حذف %d مكالمة مثبّتة أيضًا؟</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="zero">حددت %d مكالمة.</item>
+        <item quantity="one">حددت %d مكالمة.</item>
+        <item quantity="two">حددت %d مكالمة.</item>
+        <item quantity="few">حددت %d مكالمات.</item>
+        <item quantity="many">حددت %d مكالمة.</item>
+        <item quantity="other">حددت %d مكالمة.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="zero">%d منها مثبّتة.</item>
+        <item quantity="one">%d منها مثبّتة.</item>
+        <item quantity="two">%d منها مثبّتة.</item>
+        <item quantity="few">%d منها مثبّتة.</item>
+        <item quantity="many">%d منها مثبّتة.</item>
+        <item quantity="other">%d منها مثبّتة.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="zero">المكالمات الـ %d كلها مثبّتة.</item>
+        <item quantity="one">هذه المكالمة مثبّتة.</item>
+        <item quantity="two">المكالمات الـ %d كلها مثبّتة.</item>
+        <item quantity="few">المكالمات الـ %d كلها مثبّتة.</item>
+        <item quantity="many">المكالمات الـ %d كلها مثبّتة.</item>
+        <item quantity="other">المكالمات الـ %d كلها مثبّتة.</item>
+    </plurals>
+    <string name="delete_pinned_keep">إبقاء المثبّتة</string>
+    <string name="delete_pinned_all">حذف الكل</string>
+</resources>

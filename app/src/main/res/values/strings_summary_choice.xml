@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nano_hint">Made by Google and built into this phone. Android lets it work only while ShizuTalk is open.</string>
+    <string name="local_model_choice_hint">ShizuTalk uses Gemini Nano until you choose another model. The other models are downloaded once, then run on your phone, offline. They also work while ShizuTalk is closed, take about half a minute per call, and work best on phones with 6 GB of memory or more.</string>
+    <string name="auto_summarize_local_hint">On your phone, as soon as the transcript is ready.</string>
+</resources>

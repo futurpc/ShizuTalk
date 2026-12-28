@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">テキスト ファイルとして保存</string>
+    <string name="text_file_saved">テキスト ファイルを保存しました</string>
+    <string name="text_file_failed">テキスト ファイルを保存できませんでした</string>
+</resources>

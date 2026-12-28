@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">Panggilan %1$s</string>
+    <string name="call_apps_section">Aplikasi</string>
+    <string name="call_apps_title">Panggilan di aplikasi</string>
+    <string name="call_apps_all">Semua aplikasi mengikuti pilihan Anda</string>
+    <string name="call_apps_off">Tidak pernah direkam: %1$s</string>
+    <string name="call_apps_list">Rekam panggilan di</string>
+    <string name="call_apps_hint">Panggilan di aplikasi ini tidak memiliki nomor telepon, jadi direkam seperti panggilan lain tanpa nomor. Jika Anda menonaktifkan aplikasi, panggilannya tidak pernah direkam, dan tombol Rekam tidak ditawarkan.</string>
+    <string name="call_apps_unsure">Saat panggilan dimulai, ShizuTalk memeriksa aplikasi tempat panggilan itu berlangsung. Jika tidak bisa diketahui, panggilan mengikuti pilihan Anda seperti biasa.</string>
+    <string name="call_apps_empty">Tidak ada aplikasi panggilan</string>
+    <string name="call_apps_empty_hint">Aplikasi untuk menelepon, seperti WhatsApp atau Google Meet, muncul di sini setelah diinstal</string>
+    <string name="call_apps_personal">Pribadi</string>
+    <string name="call_apps_work">Kerja</string>
+</resources>

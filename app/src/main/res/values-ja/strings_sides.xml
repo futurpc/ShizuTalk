@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_split_until">%1$s まで双方を別々に録音</string>
+    <string name="together_mono">モノラル設定がオンだったため、双方をまとめて録音しました。各行に話者は表示されません。</string>
+    <string name="together_one_sound">この電話機は通話を 1 つの音声として渡したため、各行に話者は表示されません。</string>
+    <string name="together_at_start">最初に片方の音声が無音だったため、双方をまとめて録音しました。各行に話者は表示されません。</string>
+    <string name="together_from">%1$s 以降は双方を別々に録音できなかったため、残りはまとめて録音しました。その部分の行に話者は表示されません。</string>
+    <string name="together_unknown">双方をまとめて録音したため、各行に話者は表示されません。</string>
+</resources>

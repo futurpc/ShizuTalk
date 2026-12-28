@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">要約を更新</string>
+    <string name="summary_outdated">この要約の作成後に文字起こしが編集されました。</string>
+    <string name="add_description">説明を追加</string>
+    <string name="section_appearance">外観</string>
+    <string name="appearance_theme">テーマ</string>
+    <string name="theme_system">システム</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="theme_system_hint">スマートフォンのダークモード設定に従います。</string>
+    <string name="theme_fixed_hint">スマートフォンの設定に関係なく、ShizuTalk はこの表示のままになります。</string>
+    <string name="appearance_dynamic">壁紙の色を使用</string>
+    <string name="appearance_dynamic_hint">ShizuTalk のティールではなく、スマートフォンの色を使います。</string>
+    <string name="appearance_summary_dynamic">%1$s · 壁紙の色</string>
+    <string name="app_language">言語</string>
+    <string name="language_system">システムのデフォルト</string>
+    <string name="transcript_edit">編集</string>
+    <string name="transcript_edit_done">完了</string>
+    <string name="transcript_edit_hint">行をタップすると修正、+ をタップすると追加できます。</string>
+    <string name="transcript_edit_tip">言葉が間違っていませんか？「編集」をタップすると、どの行でも修正できます。修正した内容は要約にも使われます。</string>
+    <string name="transcript_edit_tip_dismiss">ヒントを閉じる</string>
+</resources>

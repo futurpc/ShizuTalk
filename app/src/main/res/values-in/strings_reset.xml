@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">Reset setelan</string>
+    <string name="reset_settings_hint">Kembali ke default. Panggilan Anda dan panggilan mana yang direkam tetap sama.</string>
+    <string name="reset_settings_title">Reset setelan?</string>
+    <string name="reset_settings_text">Kualitas rekaman dan Mono, pemutaran, notifikasi, tema, tindakan geser, dan preferensi lainnya kembali ke default. Panggilan Anda, panggilan mana yang direkam, hapus otomatis, penyimpanan, cadangan Drive, kunci aplikasi, dan bahasa tetap seperti semula.</string>
+    <string name="reset_settings_confirm">Reset</string>
+    <string name="reset_settings_done">Setelan direset</string>
+</resources>

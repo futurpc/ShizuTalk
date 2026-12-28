@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">חיבור ל-Google Drive</string>
+    <string name="drive_connect_hint">גיבוי השיחות ל-Google Drive שלך. ShizuTalk רואה רק את הקבצים שהוא עצמו שומר שם.</string>
+    <string name="drive_connecting">מתחבר…</string>
+    <string name="drive_connected">מחובר</string>
+    <string name="drive_needs_reconnect">Google מבקשת להתחבר שוב. אפשר להקיש כדי להתחבר מחדש.</string>
+    <string name="drive_backup">גיבוי ההקלטות</string>
+    <string name="drive_backup_hint">ההקלטות, התמלילים והסיכומים נשמרים בתיקייה ShizuTalk ב-Drive שלך. כל שיחה נשמרת כהקלטה וקובץ פרטים קטן, כדי שאפשר יהיה להחזיר אותה בכל טלפון. התמלילים והסיכומים נשמרים גם כקובץ טקסט שאפשר לקרוא.</string>
+    <string name="drive_wifi">רק ב-Wi-Fi</string>
+    <string name="drive_charging">רק בזמן טעינה</string>
+    <string name="drive_pinned">רק שיחות מוצמדות</string>
+    <string name="drive_pinned_hint">שאר השיחות נשארות רק בטלפון הזה.</string>
+    <string name="drive_on_phone">בטלפון הזה</string>
+    <string name="drive_keep">השארת עותק בטלפון</string>
+    <string name="drive_keep_hint">ההקלטות נשארות כאן ונמצאות גם ב-Drive.</string>
+    <string name="drive_remove">הסרה מהטלפון אחרי ההעלאה</string>
+    <string name="drive_remove_hint">מפנה מקום. התמלילים והסיכומים נשארים כאן, וההקלטות מושמעות מ-Drive.</string>
+    <string name="drive_now">גיבוי עכשיו</string>
+    <string name="drive_last">הגיבוי האחרון: %1$s</string>
+    <string name="drive_never">עדיין לא בוצע גיבוי</string>
+    <plurals name="drive_pending">
+        <item quantity="one">%d שיחה ממתינה</item>
+        <item quantity="two">%d שיחות ממתינות</item>
+        <item quantity="other">%d שיחות ממתינות</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="one">לא ניתן היה לגבות %d שיחה, אפשר להקיש לניסיון חוזר</item>
+        <item quantity="two">לא ניתן היה לגבות %d שיחות, אפשר להקיש לניסיון חוזר</item>
+        <item quantity="other">לא ניתן היה לגבות %d שיחות, אפשר להקיש לניסיון חוזר</item>
+    </plurals>
+    <string name="drive_waiting_wifi">ממתין ל-Wi-Fi</string>
+    <string name="drive_waiting_network">ממתין לחיבור</string>
+    <string name="drive_waiting_charging">ממתין לטעינת הטלפון</string>
+    <string name="drive_waiting_soon">יתחיל בקרוב</string>
+    <string name="drive_running">מגבה, %1$d מתוך %2$d</string>
+    <string name="drive_failed">הגיבוי האחרון לא הסתיים: %1$s</string>
+    <string name="drive_restore">החזרת שיחות מ-Drive</string>
+    <string name="drive_restore_hint">שיחות ב-Drive שלך שלא נמצאות בטלפון הזה</string>
+    <string name="drive_restore_title">להחזיר את השיחות?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="one">%d שיחה ב-Google Drive שלך לא נמצאת בטלפון הזה. התמליל והסיכום שלה חוזרים מיד, וההקלטה מושמעת מ-Drive. אפשר להוריד אותה לטלפון בכל זמן.</item>
+        <item quantity="two">%d שיחות ב-Google Drive שלך לא נמצאות בטלפון הזה. התמלילים והסיכומים שלהן חוזרים מיד, וההקלטות מושמעות מ-Drive. אפשר להוריד כל אחת מהן לטלפון בכל זמן.</item>
+        <item quantity="other">%d שיחות ב-Google Drive שלך לא נמצאות בטלפון הזה. התמלילים והסיכומים שלהן חוזרים מיד, וההקלטות מושמעות מ-Drive. אפשר להוריד כל אחת מהן לטלפון בכל זמן.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="one">%d שיחה מה-Drive שלך נמצאת בסל המחזור בטלפון הזה. היא תחזור לשיחות שלך.</item>
+        <item quantity="two">%d שיחות מה-Drive שלך נמצאות בסל המחזור בטלפון הזה. הן יחזרו לשיחות שלך.</item>
+        <item quantity="other">%d שיחות מה-Drive שלך נמצאות בסל המחזור בטלפון הזה. הן יחזרו לשיחות שלך.</item>
+    </plurals>
+    <string name="drive_restore_confirm">החזרה</string>
+    <string name="drive_not_now">לא עכשיו</string>
+    <string name="drive_restore_none">כל השיחות שב-Drive שלך כבר נמצאות כאן.</string>
+    <string name="drive_checking">בודק את ה-Drive שלך…</string>
+    <string name="drive_restoring">מחזיר שיחות, %1$d מתוך %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="one">%d שיחה הוחזרה.</item>
+        <item quantity="two">%d שיחות הוחזרו.</item>
+        <item quantity="other">%d שיחות הוחזרו.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="one">לא ניתן היה לקרוא %d.</item>
+        <item quantity="two">לא ניתן היה לקרוא %d.</item>
+        <item quantity="other">לא ניתן היה לקרוא %d.</item>
+    </plurals>
+    <string name="drive_disconnect">ניתוק</string>
+    <string name="drive_disconnect_title">לנתק את Google Drive?</string>
+    <string name="drive_disconnect_text">הגיבויים ייעצרו. שיחות שכבר נמצאות ב-Drive שלך יישארו שם. אי אפשר יהיה להשמיע שיחות שנמצאות רק ב-Drive עד לחיבור מחדש.</string>
+    <string name="drive_disconnect_failed">ShizuTalk הפסיק להשתמש ב-Drive שלך, אבל לא הצליח להגיע ל-Google כדי להסיר את הגישה שלו. אפשר להסיר אותה בחשבון Google, בקטע אבטחה.</string>
+    <string name="drive_delete_note">מחיקת שיחה ב-ShizuTalk לא מוחקת אותה מה-Drive שלך.</string>
+    <string name="drive_error_connect">לא ניתן היה להתחבר ל-Google Drive (%1$s).</string>
+    <string name="drive_error_unavailable">הכניסה עם Google לא זמינה בטלפון הזה.</string>
+    <string name="drive_error_full">ה-Google Drive שלך מלא.</string>
+    <string name="drive_error_auth">צריך לחבר מחדש את Google Drive בהגדרות, אחסון.</string>
+    <string name="drive_error_missing">ההקלטה הזו כבר לא נמצאת ב-Google Drive שלך.</string>
+    <string name="drive_error_save">לא ניתן היה לשמור את ההקלטה בטלפון.</string>
+    <string name="drive_reconnect_title">צריך לחבר מחדש את Google Drive</string>
+    <string name="drive_reconnect_text">ShizuTalk לא יכול לגבות את השיחות עד לחיבור מחדש של Google Drive.</string>
+    <string name="drive_full_title">Google Drive מלא</string>
+    <string name="drive_full_text">ShizuTalk לא יכול לגבות שיחות חדשות. צריך לפנות מקום ב-Drive.</string>
+    <string name="drive_in">ב-Google Drive</string>
+    <string name="drive_only">רק ב-Google Drive</string>
+    <string name="drive_fetching">מביא מ-Google Drive</string>
+    <string name="drive_download">הורדה לטלפון</string>
+    <string name="drive_downloading">מוריד לטלפון</string>
+    <string name="drive_connect_to_play">כדי להשמיע את ההקלטה הזו, צריך לחבר את Google Drive בהגדרות.</string>
+    <string name="drive_try_again">ניסיון חוזר</string>
+    <string name="drive_summary_on">מגובה ב-Drive</string>
+    <plurals name="drive_backing_up">
+        <item quantity="one">מגבה %d שיחה</item>
+        <item quantity="two">מגבה %d שיחות</item>
+        <item quantity="other">מגבה %d שיחות</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="one">%d שיחה בתור לגיבוי</item>
+        <item quantity="two">%d שיחות בתור לגיבוי</item>
+        <item quantity="other">%d שיחות בתור לגיבוי</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="one">מוריד %d שיחה לטלפון</item>
+        <item quantity="two">מוריד %d שיחות לטלפון</item>
+        <item quantity="other">מוריד %d שיחות לטלפון</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="one">%d שיחה נמצאת עכשיו בטלפון.</item>
+        <item quantity="two">%d שיחות נמצאות עכשיו בטלפון.</item>
+        <item quantity="other">%d שיחות נמצאות עכשיו בטלפון.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="one">לא ניתן היה להוריד %d שיחה.</item>
+        <item quantity="two">לא ניתן היה להוריד %d שיחות.</item>
+        <item quantity="other">לא ניתן היה להוריד %d שיחות.</item>
+    </plurals>
+    <string name="drive_text_duration">משך: %1$s</string>
+    <string name="drive_text_category">קטגוריה: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="one">%d שיחה נמצאת רק ב-Drive ולכן לא שותפה.</item>
+        <item quantity="two">%d שיחות נמצאות רק ב-Drive ולכן לא שותפו.</item>
+        <item quantity="other">%d שיחות נמצאות רק ב-Drive ולכן לא שותפו.</item>
+    </plurals>
+</resources>

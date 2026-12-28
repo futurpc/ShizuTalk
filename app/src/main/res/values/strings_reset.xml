@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">Reset settings</string>
+    <string name="reset_settings_hint">Go back to the defaults. Your calls and which calls get recorded stay.</string>
+    <string name="reset_settings_title">Reset settings?</string>
+    <string name="reset_settings_text">Recording quality and Mono, playback, notifications, theme, swipe actions and other preferences go back to their defaults. Your calls, which calls get recorded, auto-delete, storage, Drive backup, app lock and language stay as they are.</string>
+    <string name="reset_settings_confirm">Reset</string>
+    <string name="reset_settings_done">Settings reset</string>
+</resources>

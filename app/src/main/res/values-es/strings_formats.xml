@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">Se reproduce en cualquier teléfono, computadora o auto. Los archivos son más grandes y cada llamada tarda unos segundos más en guardarse.</string>
+    <string name="share_mixing">Juntando ambas voces para compartir…</string>
+    <string name="convert_menu">Convertir a…</string>
+    <string name="convert_short">Convertir</string>
+    <string name="convert_title_one">Convertir grabación</string>
+    <plurals name="convert_title_many">
+        <item quantity="one">Convertir %d grabación</item>
+        <item quantity="many">Convertir %d grabaciones</item>
+        <item quantity="other">Convertir %d grabaciones</item>
+    </plurals>
+    <string name="convert_text">La grabación se reemplaza por una copia en el nuevo formato. La transcripción, el resumen y la descripción se conservan.</string>
+    <string name="convert_same">Ya está en este formato.</string>
+    <string name="convert_default">Las llamadas nuevas se guardan en formato %1$s. Puedes cambiarlo en %2$s.</string>
+    <string name="convert_action">Convertir</string>
+    <string name="convert_working">Convirtiendo %1$d de %2$d</string>
+    <string name="convert_background">Puedes cerrar esto. Seguirá en segundo plano.</string>
+    <plurals name="convert_done">
+        <item quantity="one">Se convirtió %1$d grabación a %2$s.</item>
+        <item quantity="many">Se convirtieron %1$d grabaciones a %2$s.</item>
+        <item quantity="other">Se convirtieron %1$d grabaciones a %2$s.</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="one">No se pudo convertir %d grabación.</item>
+        <item quantity="many">No se pudieron convertir %d grabaciones.</item>
+        <item quantity="other">No se pudieron convertir %d grabaciones.</item>
+    </plurals>
+    <string name="convert_hide">Ocultar</string>
+    <string name="import_section">Importar</string>
+    <string name="import_title">Importar grabaciones</string>
+    <string name="import_hint">Archivos de audio de este teléfono, como MP3, M4A, OGG, WAV o AMR. Se copian en ShizuTalk y se transcriben si las transcripciones están activadas.</string>
+    <string name="import_working">Importando %1$d de %2$d</string>
+    <plurals name="import_done">
+        <item quantity="one">Se importó %d grabación</item>
+        <item quantity="many">Se importaron %d grabaciones</item>
+        <item quantity="other">Se importaron %d grabaciones</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="one">%d ya estaba importada</item>
+        <item quantity="many">%d ya estaban importadas</item>
+        <item quantity="other">%d ya estaban importadas</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="one">%d superaba los 2 GB</item>
+        <item quantity="many">%d superaban los 2 GB</item>
+        <item quantity="other">%d superaban los 2 GB</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="one">%d no se pudo leer</item>
+        <item quantity="many">%d no se pudieron leer</item>
+        <item quantity="other">%d no se pudieron leer</item>
+    </plurals>
+    <string name="import_ok">Aceptar</string>
+    <string name="import_label">Grabación importada</string>
+    <string name="share_too_many">Son demasiadas llamadas para compartir a la vez. Selecciona menos y vuelve a intentarlo.</string>
+</resources>

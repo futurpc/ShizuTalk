@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">Звонок в %1$s</string>
+    <string name="call_apps_section">Приложения</string>
+    <string name="call_apps_title">Звонки в приложениях</string>
+    <string name="call_apps_all">Все приложения следуют вашим настройкам</string>
+    <string name="call_apps_off">Никогда не записываются: %1$s</string>
+    <string name="call_apps_list">Записывать звонки в</string>
+    <string name="call_apps_hint">У звонков в этих приложениях нет номера телефона, поэтому они записываются так же, как другие звонки без номера. Если выключить приложение, его звонки никогда не записываются, и кнопка «Записать» не предлагается.</string>
+    <string name="call_apps_unsure">В начале звонка ShizuTalk проверяет, в каком приложении он идёт. Если определить это не удаётся, звонок записывается по вашим настройкам, как обычно.</string>
+    <string name="call_apps_empty">Приложения для звонков не найдены</string>
+    <string name="call_apps_empty_hint">Приложения для звонков, например WhatsApp или Google Meet, появятся здесь после установки</string>
+    <string name="call_apps_personal">Личные</string>
+    <string name="call_apps_work">Рабочие</string>
+</resources>

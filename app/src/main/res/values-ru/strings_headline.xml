@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">Изменить описание</string>
+    <string name="description">Описание</string>
+    <string name="description_hint">Оставьте поле пустым, чтобы описание было составлено после сводки.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_transcript_models">מודלים לתמלול</string>
+    <string name="space_summary_models">מודלים לסיכום</string>
+    <string name="space_other">האפליקציה וקבצים אחרים</string>
+</resources>

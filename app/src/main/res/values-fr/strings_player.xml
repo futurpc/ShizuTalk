@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">Lecture</string>
+    <string name="player_speed">Vitesse</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">Ignorer les silences</string>
+    <string name="player_split_sides">Une voix dans chaque oreille</string>
+    <string name="player_split_sides_hint">Désactivé : vous entendez les deux personnes dans les deux oreilles. Les fichiers enregistrés gardent les voix séparées, donc les autres lecteurs les séparent.</string>
+    <string name="player_even_sides">Équilibrer les deux voix</string>
+    <string name="player_earpiece">Écouteur quand le téléphone est à l\'oreille</string>
+    <string name="player_back">Reculer de 10 secondes</string>
+    <string name="player_forward">Avancer de 10 secondes</string>
+    <string name="playback_channel">Lecture</string>
+</resources>

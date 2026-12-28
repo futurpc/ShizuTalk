@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_section">Google Drive</string>
+    <string name="drive_connect">Hubungkan Google Drive</string>
+    <string name="drive_connect_hint">Cadangkan panggilan Anda ke Google Drive milik Anda sendiri. ShizuTalk hanya dapat melihat file yang disimpannya di sana.</string>
+    <string name="drive_connecting">Menghubungkan…</string>
+    <string name="drive_connected">Terhubung</string>
+    <string name="drive_needs_reconnect">Google meminta Anda menghubungkan lagi. Ketuk untuk menghubungkan ulang.</string>
+    <string name="drive_backup">Cadangkan rekaman</string>
+    <string name="drive_backup_hint">Rekaman, transkrip, dan ringkasan masuk ke folder ShizuTalk di Drive Anda. Setiap panggilan disimpan sebagai rekamannya dan sebuah file detail kecil, agar dapat dikembalikan di ponsel mana pun. Transkrip dan ringkasan juga disimpan sebagai file teks yang dapat Anda baca.</string>
+    <string name="drive_wifi">Hanya saat Wi-Fi</string>
+    <string name="drive_charging">Hanya saat mengisi daya</string>
+    <string name="drive_pinned">Hanya panggilan yang disematkan</string>
+    <string name="drive_pinned_hint">Panggilan lain hanya tersimpan di ponsel ini.</string>
+    <string name="drive_on_phone">Di ponsel ini</string>
+    <string name="drive_keep">Simpan salinan di ponsel</string>
+    <string name="drive_keep_hint">Rekaman tetap ada di sini dan juga ada di Drive.</string>
+    <string name="drive_remove">Hapus dari ponsel setelah diupload</string>
+    <string name="drive_remove_hint">Mengosongkan ruang. Transkrip dan ringkasan tetap di sini, dan rekaman diputar dari Drive.</string>
+    <string name="drive_now">Cadangkan sekarang</string>
+    <string name="drive_last">Pencadangan terakhir %1$s</string>
+    <string name="drive_never">Belum dicadangkan</string>
+    <plurals name="drive_pending">
+        <item quantity="other">%d panggilan menunggu</item>
+    </plurals>
+    <plurals name="drive_stuck">
+        <item quantity="other">%d panggilan tidak dapat dicadangkan, ketuk untuk mencoba lagi</item>
+    </plurals>
+    <string name="drive_waiting_wifi">Menunggu Wi-Fi</string>
+    <string name="drive_waiting_network">Menunggu koneksi</string>
+    <string name="drive_waiting_charging">Menunggu ponsel diisi daya</string>
+    <string name="drive_waiting_soon">Segera dimulai</string>
+    <string name="drive_running">Mencadangkan, %1$d dari %2$d</string>
+    <string name="drive_failed">Pencadangan terakhir tidak selesai: %1$s</string>
+    <string name="drive_restore">Kembalikan panggilan dari Drive</string>
+    <string name="drive_restore_hint">Panggilan di Drive Anda yang tidak ada di ponsel ini</string>
+    <string name="drive_restore_title">Kembalikan panggilan Anda?</string>
+    <plurals name="drive_restore_text">
+        <item quantity="other">%d panggilan di Google Drive Anda tidak ada di ponsel ini. Transkrip dan ringkasannya langsung kembali, dan rekamannya diputar dari Drive. Anda dapat mendownload rekaman mana pun ke ponsel kapan saja.</item>
+    </plurals>
+    <plurals name="drive_restore_bin">
+        <item quantity="other">%d panggilan dari Drive Anda ada di Sampah ponsel ini dan akan kembali ke daftar panggilan Anda.</item>
+    </plurals>
+    <string name="drive_restore_confirm">Kembalikan</string>
+    <string name="drive_not_now">Lain kali</string>
+    <string name="drive_restore_none">Semua panggilan di Drive Anda sudah ada di sini.</string>
+    <string name="drive_checking">Memeriksa Drive Anda…</string>
+    <string name="drive_restoring">Mengembalikan panggilan, %1$d dari %2$d</string>
+    <plurals name="drive_restored">
+        <item quantity="other">%d panggilan dikembalikan.</item>
+    </plurals>
+    <plurals name="drive_restore_failed">
+        <item quantity="other">%d tidak dapat dibaca.</item>
+    </plurals>
+    <string name="drive_disconnect">Putuskan</string>
+    <string name="drive_disconnect_title">Putuskan Google Drive?</string>
+    <string name="drive_disconnect_text">Pencadangan berhenti. Panggilan yang sudah ada di Drive Anda tetap di sana. Panggilan yang hanya ada di Drive tidak dapat diputar sampai Anda menghubungkannya lagi.</string>
+    <string name="drive_disconnect_failed">ShizuTalk berhenti menggunakan Drive Anda, tetapi tidak dapat menghubungi Google untuk menghapus aksesnya. Anda dapat menghapusnya di Akun Google Anda, di bagian Keamanan.</string>
+    <string name="drive_delete_note">Menghapus panggilan di ShizuTalk tidak menghapusnya dari Drive Anda.</string>
+    <string name="drive_error_connect">Tidak dapat terhubung ke Google Drive (%1$s).</string>
+    <string name="drive_error_unavailable">Login dengan Google tidak tersedia di ponsel ini.</string>
+    <string name="drive_error_full">Google Drive Anda penuh.</string>
+    <string name="drive_error_auth">Hubungkan ulang Google Drive di Setelan, Penyimpanan.</string>
+    <string name="drive_error_missing">Rekaman ini sudah tidak ada di Google Drive Anda.</string>
+    <string name="drive_error_save">Rekaman tidak dapat disimpan di ponsel.</string>
+    <string name="drive_reconnect_title">Hubungkan ulang Google Drive</string>
+    <string name="drive_reconnect_text">ShizuTalk tidak dapat mencadangkan panggilan Anda sampai Anda menghubungkan Google Drive lagi.</string>
+    <string name="drive_full_title">Google Drive penuh</string>
+    <string name="drive_full_text">ShizuTalk tidak dapat mencadangkan panggilan baru. Kosongkan ruang di Drive Anda.</string>
+    <string name="drive_in">Di Google Drive</string>
+    <string name="drive_only">Hanya di Google Drive</string>
+    <string name="drive_fetching">Mengambil dari Google Drive</string>
+    <string name="drive_download">Download ke ponsel</string>
+    <string name="drive_downloading">Mendownload ke ponsel</string>
+    <string name="drive_connect_to_play">Hubungkan Google Drive di Setelan untuk memutar rekaman ini.</string>
+    <string name="drive_try_again">Coba lagi</string>
+    <string name="drive_summary_on">Dicadangkan ke Drive</string>
+    <plurals name="drive_backing_up">
+        <item quantity="other">Mencadangkan %d panggilan</item>
+    </plurals>
+    <plurals name="drive_backup_queued">
+        <item quantity="other">%d panggilan akan dicadangkan</item>
+    </plurals>
+    <plurals name="drive_downloading_calls">
+        <item quantity="other">Mendownload %d panggilan ke ponsel</item>
+    </plurals>
+    <plurals name="drive_downloaded">
+        <item quantity="other">%d panggilan kini ada di ponsel.</item>
+    </plurals>
+    <plurals name="drive_download_failed">
+        <item quantity="other">%d panggilan tidak dapat didownload.</item>
+    </plurals>
+    <string name="drive_text_duration">Durasi: %1$s</string>
+    <string name="drive_text_category">Kategori: %1$s</string>
+    <plurals name="share_only_in_drive">
+        <item quantity="other">%d panggilan hanya ada di Drive, jadi tidak dibagikan.</item>
+    </plurals>
+</resources>

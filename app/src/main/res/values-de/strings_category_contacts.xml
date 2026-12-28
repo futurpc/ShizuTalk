@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">Regeln</string>
+    <string name="category_rules_text">Neue Anrufe, die zu einer dieser Regeln passen, kommen automatisch in diese Kategorie.</string>
+    <string name="category_rule_contacts">Einer dieser Kontakte genügt.</string>
+    <string name="category_rule_only_contacts">Einer dieser Kontakte genügt. In einer Regel nur mit Kontakten kann jeder Kontakt in einer Kategorie sein.</string>
+    <string name="category_rule_remove_title">Diese Regel entfernen?</string>
+    <string name="category_add_rule">Regel hinzufügen</string>
+    <string name="category_rule_new">Neue Regel</string>
+    <string name="category_rule_edit">Regel bearbeiten</string>
+    <string name="category_rule_text">Ein Anruf muss zu allem passen, was du hier festlegst.</string>
+    <string name="category_rule_words">Im Anruf gesagte Wörter</string>
+    <string name="category_rule_words_hint">Trenne Wörter mit Kommas. Eines davon genügt. Sie werden geprüft, sobald das Transkript fertig ist.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="one">%d früheren Anruf hinzufügen</item>
+        <item quantity="other">%d frühere Anrufe hinzufügen</item>
+    </plurals>
+    <string name="category_rule_apps">Telefon oder App</string>
+    <string name="category_rule_phone">Telefonanrufe</string>
+</resources>

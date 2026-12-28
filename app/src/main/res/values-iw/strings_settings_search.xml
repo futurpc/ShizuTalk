@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">חיפוש בהגדרות</string>
+    <string name="settings_search_recent">חיפושים אחרונים</string>
+    <string name="settings_search_start">חיפוש הגדרה</string>
+    <string name="settings_search_start_text">אפשר לחפש לפי שם ההגדרה או לפי מה שהיא עושה.</string>
+    <string name="settings_search_none">אין הגדרות תואמות</string>
+    <string name="settings_search_none_text">כדאי לנסות מילה אחרת.</string>
+</resources>

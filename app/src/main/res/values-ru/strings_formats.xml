@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">Воспроизводится на любом телефоне, компьютере и в машине. Файлы больше, и сохранение каждого звонка занимает на несколько секунд дольше.</string>
+    <string name="share_mixing">Объединение сторон для отправки…</string>
+    <string name="convert_menu">Конвертировать в…</string>
+    <string name="convert_short">Формат</string>
+    <string name="convert_title_one">Конвертировать запись</string>
+    <plurals name="convert_title_many">
+        <item quantity="one">Конвертировать %d запись</item>
+        <item quantity="few">Конвертировать %d записи</item>
+        <item quantity="many">Конвертировать %d записей</item>
+        <item quantity="other">Конвертировать %d записей</item>
+    </plurals>
+    <string name="convert_text">Запись будет заменена копией в новом формате. Расшифровка, сводка и описание сохранятся.</string>
+    <string name="convert_same">Уже в этом формате.</string>
+    <string name="convert_default">Новые звонки сохраняются в формате %1$s. Изменить это можно в разделе «%2$s».</string>
+    <string name="convert_action">Конвертировать</string>
+    <string name="convert_working">Конвертация: %1$d из %2$d</string>
+    <string name="convert_background">Это окно можно закрыть. Конвертация продолжится в фоне.</string>
+    <plurals name="convert_done">
+        <item quantity="one">Конвертирована %1$d запись в %2$s.</item>
+        <item quantity="few">Конвертированы %1$d записи в %2$s.</item>
+        <item quantity="many">Конвертировано %1$d записей в %2$s.</item>
+        <item quantity="other">Конвертировано %1$d записей в %2$s.</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="one">Не удалось конвертировать %d запись.</item>
+        <item quantity="few">Не удалось конвертировать %d записи.</item>
+        <item quantity="many">Не удалось конвертировать %d записей.</item>
+        <item quantity="other">Не удалось конвертировать %d записей.</item>
+    </plurals>
+    <string name="convert_hide">Скрыть</string>
+    <string name="import_section">Импорт</string>
+    <string name="import_title">Импорт записей</string>
+    <string name="import_hint">Аудиофайлы с этого телефона, например MP3, M4A, OGG, WAV или AMR. Они копируются в ShizuTalk и расшифровываются, если расшифровка включена.</string>
+    <string name="import_working">Импорт: %1$d из %2$d</string>
+    <plurals name="import_done">
+        <item quantity="one">Импортирована %d запись</item>
+        <item quantity="few">Импортированы %d записи</item>
+        <item quantity="many">Импортировано %d записей</item>
+        <item quantity="other">Импортировано %d записей</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="one">Импортировано ранее: %d</item>
+        <item quantity="few">Импортировано ранее: %d</item>
+        <item quantity="many">Импортировано ранее: %d</item>
+        <item quantity="other">Импортировано ранее: %d</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="one">Больше 2 ГБ: %d</item>
+        <item quantity="few">Больше 2 ГБ: %d</item>
+        <item quantity="many">Больше 2 ГБ: %d</item>
+        <item quantity="other">Больше 2 ГБ: %d</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="one">Не удалось прочитать: %d</item>
+        <item quantity="few">Не удалось прочитать: %d</item>
+        <item quantity="many">Не удалось прочитать: %d</item>
+        <item quantity="other">Не удалось прочитать: %d</item>
+    </plurals>
+    <string name="import_ok">ОК</string>
+    <string name="import_label">Импортированная запись</string>
+    <string name="share_too_many">Слишком много звонков, чтобы отправить их сразу. Выберите меньше и повторите попытку.</string>
+</resources>

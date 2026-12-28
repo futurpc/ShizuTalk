@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_updates">التحديثات</string>
+    <string name="update_notice_tap">يمكنك النقر لمعرفة الجديد والتحديث.</string>
+    <string name="update_notice_see">ما الجديد</string>
+    <string name="notify_update">يتوفّر إصدار جديد</string>
+    <string name="notify_update_hint">عندما يعثر ShizuTalk على تحديث خلال البحث اليومي.</string>
+</resources>

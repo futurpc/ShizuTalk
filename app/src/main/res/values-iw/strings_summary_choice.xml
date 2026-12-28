@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nano_hint">של Google, ומובנה בטלפון הזה. Android מאפשר לו לפעול רק כש-ShizuTalk פתוח.</string>
+    <string name="local_model_choice_hint">ShizuTalk משתמש ב-Gemini Nano עד שבוחרים מודל אחר. את המודלים האחרים מורידים פעם אחת, והם פועלים בטלפון בלי אינטרנט. הם פועלים גם כש-ShizuTalk סגור, סיכום של שיחה לוקח בערך חצי דקה, והם מתאימים בעיקר לטלפונים עם 6GB זיכרון ומעלה.</string>
+    <string name="auto_summarize_local_hint">בטלפון שלך, מיד כשהתמליל מוכן.</string>
+</resources>

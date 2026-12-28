@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">Selesaikan penyiapan untuk merekam panggilan</string>
+    <string name="warning_shizuku_missing">Shizuku belum terinstal, jadi panggilan tidak direkam</string>
+    <string name="warning_shizuku_stopped">Shizuku tidak berjalan, jadi panggilan tidak direkam</string>
+    <string name="warning_shizuku">Shizuku perlu diperiksa, jadi panggilan tidak direkam</string>
+    <string name="warning_permission">Ada izin yang belum diberikan, jadi panggilan tidak direkam</string>
+    <string name="warning_speech">Panggilan tidak dibuatkan transkrip sampai Anda mendownload model ucapan %1$s</string>
+    <string name="warning_action_setup">Siapkan</string>
+    <string name="warning_action_fix">Perbaiki</string>
+    <string name="warning_action_download">Download</string>
+    <string name="category_all">Semua</string>
+    <string name="category_empty_title">Belum ada panggilan di %1$s</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">כללים</string>
+    <string name="category_rules_text">שיחות חדשות שמתאימות לאחד הכללים האלה ייכנסו לקטגוריה הזו אוטומטית.</string>
+    <string name="category_rule_contacts">מספיק אחד מאנשי הקשר האלה.</string>
+    <string name="category_rule_only_contacts">מספיק אחד מאנשי הקשר האלה. בכלל שיש בו רק אנשי קשר, כל איש קשר יכול להיות בקטגוריה אחת.</string>
+    <string name="category_rule_remove_title">להסיר את הכלל הזה?</string>
+    <string name="category_add_rule">הוספת כלל</string>
+    <string name="category_rule_new">כלל חדש</string>
+    <string name="category_rule_edit">עריכת כלל</string>
+    <string name="category_rule_text">השיחה צריכה להתאים לכל מה שמוגדר כאן.</string>
+    <string name="category_rule_words">מילים שנאמרו בשיחה</string>
+    <string name="category_rule_words_hint">יש להפריד בין מילים בפסיקים. מספיקה אחת מהן. הבדיקה נעשית כשהתמליל מוכן.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="one">הוספת %d שיחה קודמת</item>
+        <item quantity="two">הוספת %d שיחות קודמות</item>
+        <item quantity="other">הוספת %d שיחות קודמות</item>
+    </plurals>
+    <string name="category_rule_apps">טלפון או אפליקציה</string>
+    <string name="category_rule_phone">שיחות טלפון</string>
+</resources>

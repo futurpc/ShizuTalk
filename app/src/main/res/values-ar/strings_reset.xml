@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">إعادة ضبط الإعدادات</string>
+    <string name="reset_settings_hint">العودة إلى الإعدادات التلقائية. تبقى مكالماتك واختيار المكالمات التي يتم تسجيلها كما هي.</string>
+    <string name="reset_settings_title">هل تريد إعادة ضبط الإعدادات؟</string>
+    <string name="reset_settings_text">ستعود جودة التسجيل والصوت الأحادي والتشغيل والإشعارات والسمة وإجراءات التمرير والتفضيلات الأخرى إلى الإعدادات التلقائية. وتبقى مكالماتك والمكالمات التي يتم تسجيلها والحذف التلقائي ومساحة التخزين والنسخ الاحتياطي على Drive وقفل التطبيق واللغة كما هي.</string>
+    <string name="reset_settings_confirm">إعادة الضبط</string>
+    <string name="reset_settings_done">تمت إعادة ضبط الإعدادات</string>
+</resources>

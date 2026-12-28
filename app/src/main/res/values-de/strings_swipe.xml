@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">Anrufliste</string>
+    <string name="swipe_right">Nach rechts wischen</string>
+    <string name="swipe_left">Nach links wischen</string>
+    <string name="swipe_pin">Anheften oder loslösen</string>
+    <string name="swipe_backup">In Drive sichern</string>
+    <string name="swipe_backup_off">Verfügbar, wenn die Sicherung in Google Drive an ist</string>
+    <string name="swipe_off">Aus</string>
+    <string name="swipe_deleted">Anruf in den Papierkorb verschoben</string>
+    <string name="undo">Rückgängig</string>
+</resources>

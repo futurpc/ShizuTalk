@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">Правила</string>
+    <string name="category_rules_text">Новые звонки, подходящие под одно из этих правил, автоматически попадают в эту категорию.</string>
+    <string name="category_rule_contacts">Достаточно одного из этих контактов.</string>
+    <string name="category_rule_only_contacts">Достаточно одного из этих контактов. В правиле только с контактами каждый контакт может быть лишь в одной категории.</string>
+    <string name="category_rule_remove_title">Удалить это правило?</string>
+    <string name="category_add_rule">Добавить правило</string>
+    <string name="category_rule_new">Новое правило</string>
+    <string name="category_rule_edit">Изменить правило</string>
+    <string name="category_rule_text">Звонок должен подходить под всё, что здесь указано.</string>
+    <string name="category_rule_words">Слова, сказанные в звонке</string>
+    <string name="category_rule_words_hint">Разделяйте слова запятыми. Достаточно одного из них. Они проверяются, когда готова расшифровка.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="one">Добавить %d прошлый звонок</item>
+        <item quantity="few">Добавить %d прошлых звонка</item>
+        <item quantity="many">Добавить %d прошлых звонков</item>
+        <item quantity="other">Добавить %d прошлого звонка</item>
+    </plurals>
+    <string name="category_rule_apps">Телефон или приложение</string>
+    <string name="category_rule_phone">Телефонные звонки</string>
+</resources>

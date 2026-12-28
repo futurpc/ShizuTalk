@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">कॉल रिकॉर्ड करने के लिए सेटअप पूरा करें</string>
+    <string name="warning_shizuku_missing">Shizuku इंस्टॉल नहीं है, इसलिए कॉल रिकॉर्ड नहीं हो रहीं</string>
+    <string name="warning_shizuku_stopped">Shizuku नहीं चल रहा, इसलिए कॉल रिकॉर्ड नहीं हो रहीं</string>
+    <string name="warning_shizuku">Shizuku पर ध्यान देने की ज़रूरत है, इसलिए कॉल रिकॉर्ड नहीं हो रहीं</string>
+    <string name="warning_permission">एक अनुमति नहीं मिली है, इसलिए कॉल रिकॉर्ड नहीं हो रहीं</string>
+    <string name="warning_speech">%1$s स्पीच मॉडल डाउनलोड करने तक कॉल ट्रांसक्राइब नहीं होंगी</string>
+    <string name="warning_action_setup">सेटअप करें</string>
+    <string name="warning_action_fix">ठीक करें</string>
+    <string name="warning_action_download">डाउनलोड करें</string>
+    <string name="category_all">सभी</string>
+    <string name="category_empty_title">%1$s में अभी कोई कॉल नहीं है</string>
+</resources>

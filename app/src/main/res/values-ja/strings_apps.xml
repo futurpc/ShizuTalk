@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">%1$s通話</string>
+    <string name="call_apps_section">アプリ</string>
+    <string name="call_apps_title">アプリでの通話</string>
+    <string name="call_apps_all">すべてのアプリで設定どおりに録音</string>
+    <string name="call_apps_off">録音しない: %1$s</string>
+    <string name="call_apps_list">通話を録音するアプリ</string>
+    <string name="call_apps_hint">これらのアプリでの通話には電話番号がないため、番号のない他の通話と同じように録音されます。アプリをオフにすると、その通話は録音されず、録音ボタンも表示されません。</string>
+    <string name="call_apps_unsure">通話が始まると、ShizuTalk はどのアプリでの通話かを確認します。判別できない場合は、いつもどおり設定に従います。</string>
+    <string name="call_apps_empty">通話アプリが見つかりません</string>
+    <string name="call_apps_empty_hint">WhatsApp や Google Meet など通話できるアプリは、インストールするとここに表示されます</string>
+    <string name="call_apps_personal">個人用</string>
+    <string name="call_apps_work">仕事用</string>
+</resources>

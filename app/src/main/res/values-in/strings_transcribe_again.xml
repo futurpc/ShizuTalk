@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_again">Buat transkrip lagi</string>
+    <string name="transcribe_again_title">Buat transkrip lagi?</string>
+    <string name="transcribe_again_text">Hasil edit Anda pada transkrip ini akan diganti dengan transkrip baru.</string>
+</resources>

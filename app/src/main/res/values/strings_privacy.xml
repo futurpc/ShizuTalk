@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">App lock</string>
+    <string name="lock_hint">Ask for your fingerprint, face or screen lock to open ShizuTalk. Notifications stop showing who called and what was said.</string>
+    <string name="lock_unavailable">Set a screen lock on your phone first.</string>
+    <string name="lock_after">Lock after</string>
+    <string name="lock_after_now">Right away</string>
+    <string name="lock_after_1m">1 minute in the background</string>
+    <string name="lock_after_5m">5 minutes in the background</string>
+    <string name="hide_recents">Hide from recent apps</string>
+    <string name="hide_recents_hint">Blank the preview in recent apps. This also blocks screenshots of ShizuTalk.</string>
+    <string name="lock_prompt_title">Unlock ShizuTalk</string>
+    <string name="lock_screen_title">ShizuTalk is locked</string>
+    <string name="lock_screen_text">Calls are still recorded while the app is locked.</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_notification_text">A call is ready. Unlock ShizuTalk to see it.</string>
+</resources>

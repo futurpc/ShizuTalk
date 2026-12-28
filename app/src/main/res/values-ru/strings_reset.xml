@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">Сбросить настройки</string>
+    <string name="reset_settings_hint">Вернуть значения по умолчанию. Ваши звонки и выбор записываемых звонков сохранятся.</string>
+    <string name="reset_settings_title">Сбросить настройки?</string>
+    <string name="reset_settings_text">Качество записи и моно, воспроизведение, уведомления, тема, действия при смахивании и другие параметры вернутся к значениям по умолчанию. Ваши звонки, выбор записываемых звонков, автоудаление, хранилище, резервное копирование на Google Диск, блокировка приложения и язык останутся без изменений.</string>
+    <string name="reset_settings_confirm">Сбросить</string>
+    <string name="reset_settings_done">Настройки сброшены</string>
+</resources>

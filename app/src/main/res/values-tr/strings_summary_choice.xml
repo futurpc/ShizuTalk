@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nano_hint">Google tarafından geliştirildi ve bu telefonda yerleşik. Android yalnızca ShizuTalk açıkken çalışmasına izin verir.</string>
+    <string name="local_model_choice_hint">Başka bir model seçene kadar ShizuTalk, Gemini Nano kullanır. Diğer modeller bir kez indirilir ve telefonunda çevrimdışı çalışır. ShizuTalk kapalıyken de çalışırlar, arama başına yaklaşık yarım dakika sürerler ve en iyi 6 GB veya daha fazla belleği olan telefonlarda çalışırlar.</string>
+    <string name="auto_summarize_local_hint">Telefonunda, döküm hazır olur olmaz.</string>
+</resources>

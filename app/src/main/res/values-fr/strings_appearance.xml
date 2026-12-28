@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">Mettre à jour le résumé</string>
+    <string name="summary_outdated">Vous avez modifié la transcription après ce résumé.</string>
+    <string name="add_description">Ajouter une description</string>
+    <string name="section_appearance">Apparence</string>
+    <string name="appearance_theme">Thème</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_system_hint">Suit le paramètre de thème sombre de votre téléphone.</string>
+    <string name="theme_fixed_hint">ShizuTalk garde cette apparence, quel que soit le thème de votre téléphone.</string>
+    <string name="appearance_dynamic">Couleurs du fond d\'écran</string>
+    <string name="appearance_dynamic_hint">Utiliser les couleurs de votre téléphone au lieu du bleu-vert de ShizuTalk.</string>
+    <string name="appearance_summary_dynamic">%1$s · couleurs du fond d\'écran</string>
+    <string name="app_language">Langue</string>
+    <string name="language_system">Langue du système</string>
+    <string name="transcript_edit">Modifier</string>
+    <string name="transcript_edit_done">Terminé</string>
+    <string name="transcript_edit_hint">Appuyez sur une ligne pour la corriger, ou sur + pour en ajouter une.</string>
+    <string name="transcript_edit_tip">Un mot erroné ? Appuyez sur Modifier pour corriger une ligne. Le résumé pourra ensuite utiliser votre correction.</string>
+    <string name="transcript_edit_tip_dismiss">Ignorer l\'astuce</string>
+</resources>

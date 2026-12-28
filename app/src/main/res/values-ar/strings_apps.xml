@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">مكالمة %1$s</string>
+    <string name="call_apps_section">التطبيقات</string>
+    <string name="call_apps_title">المكالمات في التطبيقات</string>
+    <string name="call_apps_all">كل التطبيقات تتبع اختياراتك</string>
+    <string name="call_apps_off">لا تُسجَّل أبدًا: %1$s</string>
+    <string name="call_apps_list">تسجيل المكالمات في</string>
+    <string name="call_apps_hint">المكالمات في هذه التطبيقات ليس لها رقم هاتف، لذلك تُسجَّل مثل المكالمات الأخرى التي ليس لها رقم. عند إيقاف تطبيق، لا تُسجَّل مكالماته أبدًا، ولا يظهر زر التسجيل.</string>
+    <string name="call_apps_unsure">عند بدء المكالمة، يتحقق ShizuTalk من التطبيق الذي تجري فيه. إذا لم يتمكن من معرفته، تتبع المكالمة اختياراتك كالمعتاد.</string>
+    <string name="call_apps_empty">لم يتم العثور على تطبيقات اتصال</string>
+    <string name="call_apps_empty_hint">تظهر هنا التطبيقات التي تُجري مكالمات، مثل WhatsApp أو Google Meet، بعد تثبيتها</string>
+    <string name="call_apps_personal">شخصي</string>
+    <string name="call_apps_work">العمل</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">השמעה</string>
+    <string name="player_speed">מהירות</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">דילוג על שתיקות</string>
+    <string name="player_split_sides">כל צד באוזן אחרת</string>
+    <string name="player_split_sides_hint">כשהאפשרות כבויה, שומעים את שני הצדדים בשתי האוזניים. בקבצים השמורים הצדדים נשארים נפרדים, כך שנגנים אחרים מפרידים ביניהם.</string>
+    <string name="player_even_sides">איזון העוצמה של שני הצדדים</string>
+    <string name="player_earpiece">השמעה ברמקול השיחה כשהטלפון צמוד לאוזן</string>
+    <string name="player_back">10 שניות אחורה</string>
+    <string name="player_forward">10 שניות קדימה</string>
+    <string name="playback_channel">השמעה</string>
+</resources>

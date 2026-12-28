@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">Pesquisar nas configurações</string>
+    <string name="settings_search_recent">Pesquisas recentes</string>
+    <string name="settings_search_start">Encontre uma configuração</string>
+    <string name="settings_search_start_text">Pesquise pelo nome de uma configuração ou pelo que ela faz.</string>
+    <string name="settings_search_none">Nenhuma configuração encontrada</string>
+    <string name="settings_search_none_text">Tente outra palavra.</string>
+</resources>

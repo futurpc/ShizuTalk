@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_icon">סמל</string>
+    <string name="category_icon_none">ללא סמל</string>
+    <string name="category_icon_number">סמל %1$d</string>
+    <string name="category_emoji">או להקליד אימוג\'י</string>
+    <string name="category_color">צבע</string>
+    <string name="category_color_number">צבע %1$d</string>
+</resources>

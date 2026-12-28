@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">Обе стороны молчали, поэтому звук звонка, возможно, не был записан.</string>
+    <string name="summary_no_speech">Речи нет, поэтому составлять сводку не из чего.</string>
+    <string name="row_no_speech">Нет речи</string>
+    <string name="summary_too_little">В этом звонке было сказано слишком мало для сводки.</string>
+</resources>

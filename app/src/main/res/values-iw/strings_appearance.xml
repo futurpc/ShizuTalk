@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">עדכון הסיכום</string>
+    <string name="summary_outdated">התמליל נערך אחרי שהסיכום הזה נוצר.</string>
+    <string name="add_description">הוספת תיאור</string>
+    <string name="section_appearance">מראה</string>
+    <string name="appearance_theme">עיצוב</string>
+    <string name="theme_system">לפי המערכת</string>
+    <string name="theme_light">בהיר</string>
+    <string name="theme_dark">כהה</string>
+    <string name="theme_system_hint">לפי הגדרת העיצוב הכהה בטלפון.</string>
+    <string name="theme_fixed_hint">ShizuTalk שומר על המראה הזה, בלי קשר להגדרה בטלפון.</string>
+    <string name="appearance_dynamic">צבעים מהטפט</string>
+    <string name="appearance_dynamic_hint">שימוש בצבעים של הטלפון במקום בצבע הטורקיז של ShizuTalk.</string>
+    <string name="appearance_summary_dynamic">%1$s · צבעי הטפט</string>
+    <string name="app_language">שפה</string>
+    <string name="language_system">לפי המערכת</string>
+    <string name="transcript_edit">עריכה</string>
+    <string name="transcript_edit_done">סיום</string>
+    <string name="transcript_edit_hint">אפשר להקיש על שורה כדי לתקן אותה, או על + כדי להוסיף שורה.</string>
+    <string name="transcript_edit_tip">מילה שגויה? אפשר להקיש על \"עריכה\" כדי לתקן כל שורה. אחר כך הסיכום יוכל להשתמש בתיקון.</string>
+    <string name="transcript_edit_tip_dismiss">סגירת הטיפ</string>
+</resources>

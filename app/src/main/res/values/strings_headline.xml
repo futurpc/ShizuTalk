@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">Edit description</string>
+    <string name="description">Description</string>
+    <string name="description_hint">Leave it empty to get a description written after the summary.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nano_hint">Googleが開発し、このスマートフォンに組み込まれています。Androidの制限により、ShizuTalkを開いている間だけ動作します。</string>
+    <string name="local_model_choice_hint">別のモデルを選ぶまで、ShizuTalkはGemini Nanoを使います。ほかのモデルは一度ダウンロードすれば、スマートフォン上でオフラインで動作します。ShizuTalkを閉じていても動作し、1件の通話に約30秒かかります。メモリが6GB以上のスマートフォンに適しています。</string>
+    <string name="auto_summarize_local_hint">文字起こしができしだい、スマートフォン上で要約します。</string>
+</resources>

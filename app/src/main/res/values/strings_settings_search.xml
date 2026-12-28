@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">Search settings</string>
+    <string name="settings_search_recent">Recent searches</string>
+    <string name="settings_search_start">Find a setting</string>
+    <string name="settings_search_start_text">Search by a setting\'s name or by what it does.</string>
+    <string name="settings_search_none">No settings match</string>
+    <string name="settings_search_none_text">Try another word.</string>
+</resources>

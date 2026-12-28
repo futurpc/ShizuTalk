@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">साल</string>
+    <string name="auto_delete_unit">इकाई</string>
+    <string name="storage_place_section">जगह</string>
+    <string name="storage_place_title">रिकॉर्डिंग कहां रखी जाती हैं</string>
+    <string name="storage_place_app">ShizuTalk में</string>
+    <string name="storage_place_app_hint">निजी। इन्हें सिर्फ़ ShizuTalk खोल सकता है।</string>
+    <string name="storage_place_app_summary">ShizuTalk में। निजी। इन्हें सिर्फ़ ShizuTalk खोल सकता है।</string>
+    <string name="storage_place_folder">आपके चुने हुए फ़ोल्डर में</string>
+    <string name="storage_place_folder_hint">जो दूसरे ऐप उस फ़ोल्डर को खोल सकते हैं, वे इन्हें देख और चला सकते हैं।</string>
+    <string name="storage_place_in_folder">%1$s में। जो दूसरे ऐप इस फ़ोल्डर को खोल सकते हैं, वे इन्हें देख और चला सकते हैं।</string>
+    <string name="storage_folder_unknown">आपके फ़ोल्डर</string>
+    <string name="storage_change_folder">दूसरा फ़ोल्डर चुनें</string>
+    <string name="storage_change_folder_hint">नई कॉल वहां जाएंगी। जो रिकॉर्डिंग पहले से %1$s में हैं, वे वहीं रहेंगी।</string>
+    <string name="storage_move_title">अपनी रिकॉर्डिंग भी ले जाएं?</string>
+    <plurals name="storage_move_text">
+        <item quantity="one">नई कॉल %1$s में सेव होंगी। ShizuTalk में आपकी %2$d रिकॉर्डिंग है। क्या उसे भी वहां ले जाएं?</item>
+        <item quantity="other">नई कॉल %1$s में सेव होंगी। ShizuTalk में आपकी %2$d रिकॉर्डिंग हैं। क्या उन्हें भी वहां ले जाएं?</item>
+    </plurals>
+    <string name="storage_move_confirm">उन्हें ले जाएं</string>
+    <string name="storage_move_only_new">सिर्फ़ नई कॉल</string>
+    <string name="storage_back_title">रिकॉर्डिंग वापस लाएं?</string>
+    <plurals name="storage_back_text">
+        <item quantity="one">%2$d रिकॉर्डिंग %1$s में है। इसे ShizuTalk में वापस लाएं या वहीं रहने दें? ShizuTalk इसे फ़ोल्डर से भी चला सकता है।</item>
+        <item quantity="other">%2$d रिकॉर्डिंग %1$s में हैं। इन्हें ShizuTalk में वापस लाएं या वहीं रहने दें? ShizuTalk इन्हें फ़ोल्डर से भी चला सकता है।</item>
+    </plurals>
+    <string name="storage_back_confirm">उन्हें वापस लाएं</string>
+    <string name="storage_back_leave">वहीं रहने दें</string>
+    <string name="storage_moving_to_folder">रिकॉर्डिंग आपके फ़ोल्डर में ले जाई जा रही हैं, %2$d में से %1$d</string>
+    <string name="storage_moving_to_app">रिकॉर्डिंग वापस लाई जा रही हैं, %2$d में से %1$d</string>
+    <plurals name="storage_moved">
+        <item quantity="one">%d रिकॉर्डिंग ले जाई गई।</item>
+        <item quantity="other">%d रिकॉर्डिंग ले जाई गईं।</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="one">%d रिकॉर्डिंग नहीं ले जाई जा सकी और जहां थी, वहीं रही।</item>
+        <item quantity="other">%d रिकॉर्डिंग नहीं ले जाई जा सकीं और जहां थीं, वहीं रहीं।</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="one">बाकी %d रिकॉर्डिंग भी यहां ले जाएं</item>
+        <item quantity="other">बाकी %d रिकॉर्डिंग भी यहां ले जाएं</item>
+    </plurals>
+    <string name="storage_move_rest_hint">ये फ़ोल्डर चुनने से पहले रिकॉर्ड हुई थीं, इसलिए अभी भी ShizuTalk में हैं।</string>
+    <plurals name="storage_back_rest">
+        <item quantity="one">%d रिकॉर्डिंग ShizuTalk में वापस लाएं</item>
+        <item quantity="other">%d रिकॉर्डिंग ShizuTalk में वापस लाएं</item>
+    </plurals>
+    <string name="storage_back_rest_hint">अब भी आपके फ़ोल्डर में हैं। ShizuTalk इन्हें वहीं से चलाता है।</string>
+    <string name="storage_audio_missing">रिकॉर्डिंग अब अपने फ़ोल्डर में नहीं है। हो सकता है कि इसे किसी दूसरे ऐप में ले जाया या मिटाया गया हो। ट्रांसक्रिप्ट और सारांश रखे गए हैं।</string>
+    <string name="storage_audio_unreadable">रिकॉर्डिंग खोली नहीं जा सकती। हो सकता है कि इसे किसी दूसरे ऐप में ले जाया या मिटाया गया हो।</string>
+</resources>

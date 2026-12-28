@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">שיחת %1$s</string>
+    <string name="call_apps_section">אפליקציות</string>
+    <string name="call_apps_title">שיחות באפליקציות</string>
+    <string name="call_apps_all">כל האפליקציות פועלות לפי הבחירות שלך</string>
+    <string name="call_apps_off">אף פעם לא מוקלטות: %1$s</string>
+    <string name="call_apps_list">הקלטת שיחות באפליקציות</string>
+    <string name="call_apps_hint">לשיחות באפליקציות האלה אין מספר טלפון, ולכן הן מוקלטות כמו שיחות אחרות בלי מספר. כשמכבים אפליקציה, השיחות בה אף פעם לא מוקלטות, ולא מוצע לחצן הקלטה.</string>
+    <string name="call_apps_unsure">כשהשיחה מתחילה, ShizuTalk בודק באיזו אפליקציה היא מתנהלת. אם אי אפשר לדעת, השיחה פועלת לפי הבחירות שלך כרגיל.</string>
+    <string name="call_apps_empty">לא נמצאו אפליקציות שיחה</string>
+    <string name="call_apps_empty_hint">אפליקציות שמבצעות שיחות, כמו WhatsApp או Google Meet, יופיעו כאן אחרי שיותקנו</string>
+    <string name="call_apps_personal">אישי</string>
+    <string name="call_apps_work">עבודה</string>
+</resources>

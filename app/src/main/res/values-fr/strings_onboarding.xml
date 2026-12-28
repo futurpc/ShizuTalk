@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">Passer</string>
+    <string name="onb_next">Suivant</string>
+    <string name="onb_get_started">Commencer</string>
+    <string name="onb_progress">%1$d sur %2$d</string>
+
+    <string name="onb_record_title">Les deux voix de chaque appel</string>
+    <string name="onb_record_body">L\'enregistrement démarre quand l\'appel est connecté et s\'arrête quand il se termine. Votre voix et celle de votre interlocuteur sont enregistrées séparément.</string>
+    <string name="onb_transcript_title">Qui a dit quoi, par écrit</string>
+    <string name="onb_transcript_body">Après l\'appel, chaque voix est transcrite sur votre téléphone, hors connexion. Appuyez sur une ligne pour réécouter ce moment.</string>
+    <string name="onb_summary_title">L\'essentiel, sans tout réécouter</string>
+    <string name="onb_summary_body">Sur les Pixel 9 et modèles plus récents, Gemini Nano résume chaque appel en une ligne avec les détails clés, directement sur votre téléphone.</string>
+    <string name="onb_drive_title">Gardez vos appels dans votre Drive</string>
+    <string name="onb_drive_body">Si vous le souhaitez, appuyez sur Connecter Google Drive dans Paramètres, Stockage. Vos appels sont sauvegardés dans votre propre Drive, restent lisibles quand vous libérez de l\'espace et reviennent sur un nouveau téléphone.</string>
+    <string name="onb_modes_title">Vous choisissez les appels</string>
+    <string name="onb_modes_body">Choisissez les appels enregistrés automatiquement : contacts, numéros hors de vos contacts ou numéros masqués, entrants ou sortants. Enregistrez tout autre appel avec le bouton Enregistrer.</string>
+    <string name="onb_language_title">Des transcriptions dans votre langue</string>
+    <string name="onb_language_body">Choisissez l\'anglais, l\'hébreu, l\'allemand, le russe, l\'arabe, l\'hindi, l\'indonésien, le japonais, le turc ou 25 langues européennes. Le modèle vocal se télécharge une seule fois et fonctionne hors connexion.</string>
+
+    <string name="onb_demo_name">Marc Lefèvre</string>
+    <string name="onb_demo_contact">Julie</string>
+    <string name="onb_demo_now">maintenant</string>
+    <string name="onb_demo_line1">Bonjour, c\'est Sophie. Je vous appelle pour la fuite sous l\'évier de ma cuisine.</string>
+    <string name="onb_demo_line2">Bonjour Sophie, ici Marc. C\'est grave ?</string>
+    <string name="onb_demo_line3">Ça goutte depuis trois jours.</string>
+    <string name="onb_demo_line4">Je peux passer jeudi à dix heures du matin.</string>
+    <string name="onb_demo_sum_1">Marc, le plombier, viendra réparer la fuite sous l\'évier de la cuisine.</string>
+    <string name="onb_demo_sum_2">Visite : jeudi 10 h, 120 € avec un tuyau neuf</string>
+    <string name="onb_demo_sum_3">Adresse : 12 rue des Chênes, appartement 5</string>
+</resources>

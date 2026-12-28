@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">Remove from phone</string>
+    <string name="drive_remove_copy_title">Remove from this phone?</string>
+    <string name="drive_remove_copy_text">The recording stays in your Google Drive and plays from there. The transcript and summary stay on this phone.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">%d recording removed from the phone.</item>
+        <item quantity="other">%d recordings removed from the phone.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d recording stayed on the phone, because its copy in Google Drive couldn\'t be checked.</item>
+        <item quantity="other">%d recordings stayed on the phone, because their copies in Google Drive couldn\'t be checked.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">Kedua sisi hening, jadi audio panggilan mungkin tidak terekam.</string>
+    <string name="summary_no_speech">Tidak ada ucapan, jadi tidak ada yang bisa diringkas.</string>
+    <string name="row_no_speech">Tidak ada ucapan</string>
+    <string name="summary_too_little">Terlalu sedikit yang diucapkan dalam panggilan ini untuk diringkas.</string>
+</resources>

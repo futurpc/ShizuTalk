@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_icon">आइकन</string>
+    <string name="category_icon_none">कोई आइकन नहीं</string>
+    <string name="category_icon_number">आइकन %1$d</string>
+    <string name="category_emoji">या कोई इमोजी लिखें</string>
+    <string name="category_color">रंग</string>
+    <string name="category_color_number">रंग %1$d</string>
+</resources>

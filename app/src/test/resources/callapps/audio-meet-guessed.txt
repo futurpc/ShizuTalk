@@ -1,0 +1,109 @@
+  AudioModeSessions:
+    [bbbb] actual=uid=1000 pid=1500 pkg=com.android.server.telecom onBehalfOf=uid=10201 pid=-1 pkg=null token=android.media.AudioManager$6@1bbbb reqMode=MODE_IN_COMMUNICATION (3) isDisplayActive=true noFocusModes=[0, 4]
+
+## Audio mode: 
+- Requested mode = MODE_IN_COMMUNICATION
+- Actual mode = MODE_IN_COMMUNICATION
+- Mode change count = 11
+- Mode owner: 
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+- Mode owner stack: 
+  Requester # 1:
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+  Requester # 2:
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+  Requester # 3:
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+  Requester # 4:
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+  Requester # 5:
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+  Requester # 6:
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+  Requester # 7:
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+  Requester # 8:
+  - Mode: MODE_IN_COMMUNICATION
+  - Binder: android.os.Binder@a0a0a0a
+  - Pid: 1500
+  - Uid: 1000
+  - Package: com.android.server.telecom
+  - Privileged: true
+  - Active: true
+    Playback active: false
+    Recording active: false
+  - update time: 01-01 11:00:00:000
+
+  mAudioModeOwner: AudioDeviceBroker$AudioModeInfo[mMode=3, mPid=1500, mUid=1000, mToken=android.os.Binder@a0a0a0a]

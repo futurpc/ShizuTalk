@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">%1$s कॉल</string>
+    <string name="call_apps_section">ऐप</string>
+    <string name="call_apps_title">ऐप में कॉल</string>
+    <string name="call_apps_all">सभी ऐप आपके चुने गए विकल्पों के हिसाब से चलते हैं</string>
+    <string name="call_apps_off">कभी रिकॉर्ड नहीं होतीं: %1$s</string>
+    <string name="call_apps_list">इन ऐप की कॉल रिकॉर्ड करें</string>
+    <string name="call_apps_hint">इन ऐप की कॉल में कोई फ़ोन नंबर नहीं होता, इसलिए वे बिना नंबर वाली दूसरी कॉल की तरह रिकॉर्ड होती हैं। किसी ऐप को बंद करने पर उसकी कॉल कभी रिकॉर्ड नहीं होतीं, और रिकॉर्ड बटन भी नहीं दिखाया जाता।</string>
+    <string name="call_apps_unsure">कॉल शुरू होने पर ShizuTalk देखता है कि वह किस ऐप में है। अगर यह पता नहीं चलता, तो कॉल हमेशा की तरह आपके चुने गए विकल्पों के हिसाब से रिकॉर्ड होती है।</string>
+    <string name="call_apps_empty">कॉल करने वाला कोई ऐप नहीं मिला</string>
+    <string name="call_apps_empty_hint">WhatsApp या Google Meet जैसे कॉल करने वाले ऐप इंस्टॉल होने के बाद यहां दिखेंगे</string>
+    <string name="call_apps_personal">निजी</string>
+    <string name="call_apps_work">ऑफ़िस</string>
+</resources>

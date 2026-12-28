@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_transcript_models">ट्रांसक्रिप्ट के मॉडल</string>
+    <string name="space_summary_models">सारांश के मॉडल</string>
+    <string name="space_other">ऐप और दूसरी फ़ाइलें</string>
+</resources>

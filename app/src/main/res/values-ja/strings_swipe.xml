@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">通話リスト</string>
+    <string name="swipe_right">右にスワイプ</string>
+    <string name="swipe_left">左にスワイプ</string>
+    <string name="swipe_pin">ピン留めまたは解除</string>
+    <string name="swipe_backup">ドライブにバックアップ</string>
+    <string name="swipe_backup_off">Google ドライブへのバックアップがオンのときに使えます</string>
+    <string name="swipe_off">オフ</string>
+    <string name="swipe_deleted">通話をごみ箱に移動しました</string>
+    <string name="undo">元に戻す</string>
+</resources>

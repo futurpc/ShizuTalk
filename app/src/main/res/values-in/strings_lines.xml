@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">Tambah baris di bawah</string>
+    <string name="line_add_title">Tambah baris</string>
+    <string name="line_add">Tambah</string>
+    <string name="line_deleted">Baris dihapus</string>
+    <string name="line_added">Baris ditambahkan</string>
+    <string name="line_copy">Salin</string>
+    <plurals name="lines_deleted">
+        <item quantity="other">%d baris dihapus</item>
+    </plurals>
+</resources>

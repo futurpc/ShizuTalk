@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="one">%d recording is only in Google Drive. Connect Google Drive in Settings to download it, then convert it.</item>
+        <item quantity="other">%d recordings are only in Google Drive. Connect Google Drive in Settings to download them, then convert them.</item>
+    </plurals>
+</resources>

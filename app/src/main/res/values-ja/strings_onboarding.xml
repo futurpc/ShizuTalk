@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">スキップ</string>
+    <string name="onb_next">次へ</string>
+    <string name="onb_get_started">始める</string>
+    <string name="onb_progress">%1$d / %2$d</string>
+
+    <string name="onb_record_title">すべての通話を、双方とも録音</string>
+    <string name="onb_record_body">通話がつながると録音が始まり、終わると止まります。自分の声と相手の声は別々に保存されます。</string>
+    <string name="onb_transcript_title">誰が何を話したか、文字で確認</string>
+    <string name="onb_transcript_body">通話の後、それぞれの声がスマートフォン上でオフラインのまま文字起こしされます。行をタップすると、その場面を聞けます。</string>
+    <string name="onb_summary_title">聞き直さなくても要点がわかる</string>
+    <string name="onb_summary_body">Pixel 9 以降では、Gemini Nano が各通話の重要な情報を 1 行にまとめます。処理はすべてスマートフォン上で行われます。</string>
+    <string name="onb_drive_title">通話をご自身のドライブに保存</string>
+    <string name="onb_drive_body">必要なら、「設定」の「ストレージ」で「Google ドライブに接続」をタップします。通話はご自身のドライブにバックアップされ、空き容量を増やしても再生でき、新しいスマートフォンでも復元できます。</string>
+    <string name="onb_modes_title">録音する通話を選べる</string>
+    <string name="onb_modes_body">自動で録音する通話を選べます。連絡先、連絡先にない番号、非通知の通話を、着信と発信に分けて設定できます。それ以外の通話は「録音」ボタンで録音できます。</string>
+    <string name="onb_language_title">使う言語で文字起こし</string>
+    <string name="onb_language_body">英語、ヘブライ語、ドイツ語、ロシア語、アラビア語、ヒンディー語、インドネシア語、日本語、トルコ語、ヨーロッパの 25 言語から選べます。音声モデルは一度ダウンロードすれば、オフラインで使えます。</string>
+
+    <string name="onb_demo_name">佐藤 健一</string>
+    <string name="onb_demo_contact">山本 花子</string>
+    <string name="onb_demo_now">たった今</string>
+    <string name="onb_demo_line1">もしもし、田中です。キッチンのシンクの下の水漏れの件でお電話しました。</string>
+    <string name="onb_demo_line2">田中さん、佐藤です。漏れはどのくらいですか？</string>
+    <string name="onb_demo_line3">3 日前からずっと水が垂れているんです。</string>
+    <string name="onb_demo_line4">木曜日の午前 10 時に伺えます。</string>
+    <string name="onb_demo_sum_1">水道業者の佐藤さんが、キッチンのシンク下の水漏れを直しに来ます。</string>
+    <string name="onb_demo_sum_2">訪問: 木曜日 10:00、新しい配管込みで 15,000 円</string>
+    <string name="onb_demo_sum_3">住所: 桜町 12 番地、501 号室</string>
+</resources>

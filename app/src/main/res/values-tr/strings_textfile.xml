@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">Metin dosyası olarak kaydet</string>
+    <string name="text_file_saved">Metin dosyası kaydedildi</string>
+    <string name="text_file_failed">Metin dosyası kaydedilemedi</string>
+</resources>

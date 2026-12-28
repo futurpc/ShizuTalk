@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_icon">Ícone</string>
+    <string name="category_icon_none">Sem ícone</string>
+    <string name="category_icon_number">Ícone %1$d</string>
+    <string name="category_emoji">Ou digite um emoji</string>
+    <string name="category_color">Cor</string>
+    <string name="category_color_number">Cor %1$d</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">Hapus dari ponsel</string>
+    <string name="drive_remove_copy_title">Hapus dari ponsel ini?</string>
+    <string name="drive_remove_copy_text">Rekaman tetap ada di Google Drive Anda dan diputar dari sana. Transkrip dan ringkasan tetap di ponsel ini.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="other">%d rekaman dihapus dari ponsel.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="other">%d rekaman tetap di ponsel karena salinannya di Google Drive tidak dapat diperiksa.</item>
+    </plurals>
+</resources>

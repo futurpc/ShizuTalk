@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">Appel %1$s</string>
+    <string name="call_apps_section">Applications</string>
+    <string name="call_apps_title">Appels dans les applications</string>
+    <string name="call_apps_all">Toutes les applications suivent vos choix</string>
+    <string name="call_apps_off">Jamais enregistrés : %1$s</string>
+    <string name="call_apps_list">Enregistrer les appels dans</string>
+    <string name="call_apps_hint">Les appels dans ces applications n\'ont pas de numéro de téléphone, ils sont donc enregistrés comme les autres appels sans numéro. Si vous désactivez une application, ses appels ne sont jamais enregistrés, et aucun bouton Enregistrer n\'est proposé.</string>
+    <string name="call_apps_unsure">Quand un appel commence, ShizuTalk vérifie dans quelle application il a lieu. S\'il ne peut pas le savoir, l\'appel suit vos choix comme d\'habitude.</string>
+    <string name="call_apps_empty">Aucune application d\'appel trouvée</string>
+    <string name="call_apps_empty_hint">Les applications qui passent des appels, comme WhatsApp ou Google Meet, apparaissent ici une fois installées</string>
+    <string name="call_apps_personal">Personnel</string>
+    <string name="call_apps_work">Professionnel</string>
+</resources>

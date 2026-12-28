@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">Beschreibung bearbeiten</string>
+    <string name="description">Beschreibung</string>
+    <string name="description_hint">Lass das Feld leer, damit nach der Zusammenfassung eine Beschreibung geschrieben wird.</string>
+</resources>

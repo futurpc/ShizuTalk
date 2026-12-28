@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_again">Расшифровать заново</string>
+    <string name="transcribe_again_title">Расшифровать заново?</string>
+    <string name="transcribe_again_text">Ваши изменения в этой расшифровке будут заменены новой расшифровкой.</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">הסרה מהטלפון</string>
+    <string name="drive_remove_copy_title">להסיר מהטלפון?</string>
+    <string name="drive_remove_copy_text">ההקלטה נשארת ב-Google Drive שלך ומושמעת משם. התמליל והסיכום נשארים בטלפון.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">%d הקלטה הוסרה מהטלפון.</item>
+        <item quantity="two">%d הקלטות הוסרו מהטלפון.</item>
+        <item quantity="other">%d הקלטות הוסרו מהטלפון.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d הקלטה נשארה בטלפון, כי לא ניתן היה לבדוק את העותק שלה ב-Google Drive.</item>
+        <item quantity="two">%d הקלטות נשארו בטלפון, כי לא ניתן היה לבדוק את העותקים שלהן ב-Google Drive.</item>
+        <item quantity="other">%d הקלטות נשארו בטלפון, כי לא ניתן היה לבדוק את העותקים שלהן ב-Google Drive.</item>
+    </plurals>
+</resources>

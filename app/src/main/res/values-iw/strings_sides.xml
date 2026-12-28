@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_split_until">כל צד הוקלט בנפרד עד %1$s</string>
+    <string name="together_mono">הגדרת מונו הייתה פעילה, לכן שני הצדדים הוקלטו יחד והשורות לא מראות מי דיבר.</string>
+    <string name="together_one_sound">הטלפון מסר את השיחה הזו כצליל אחד, לכן השורות לא מראות מי דיבר.</string>
+    <string name="together_at_start">בהתחלה אחד הצדדים הגיע שקט, לכן השיחה הוקלטה עם שני הצדדים יחד והשורות לא מראות מי דיבר.</string>
+    <string name="together_from">החל מהדקה %1$s כבר לא היה אפשר להקליט את הצדדים בנפרד, לכן ההמשך הוקלט יחד והשורות האלה לא מראות מי דיבר.</string>
+    <string name="together_unknown">שני הצדדים הוקלטו יחד, לכן השורות לא מראות מי דיבר.</string>
+</resources>

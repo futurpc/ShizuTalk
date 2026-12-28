@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">يعمل على أي هاتف أو كمبيوتر أو سيارة. الملفات أكبر حجمًا، ويستغرق حفظ كل مكالمة بضع ثوانٍ إضافية.</string>
+    <string name="share_mixing">جارٍ دمج الطرفين للمشاركة…</string>
+    <string name="convert_menu">تحويل إلى…</string>
+    <string name="convert_short">تحويل</string>
+    <string name="convert_title_one">تحويل التسجيل</string>
+    <plurals name="convert_title_many">
+        <item quantity="zero">تحويل %d تسجيل</item>
+        <item quantity="one">تحويل %d تسجيل</item>
+        <item quantity="two">تحويل %d تسجيل</item>
+        <item quantity="few">تحويل %d تسجيلات</item>
+        <item quantity="many">تحويل %d تسجيلًا</item>
+        <item quantity="other">تحويل %d تسجيل</item>
+    </plurals>
+    <string name="convert_text">سيتم استبدال التسجيل بنسخة بالتنسيق الجديد. سيبقى النص والملخّص والوصف.</string>
+    <string name="convert_same">بهذا التنسيق بالفعل.</string>
+    <string name="convert_default">يتم حفظ المكالمات الجديدة بتنسيق %1$s. يمكنك تغيير ذلك من %2$s.</string>
+    <string name="convert_action">تحويل</string>
+    <string name="convert_working">جارٍ التحويل: %1$d من %2$d</string>
+    <string name="convert_background">يمكنك إغلاق هذه النافذة. سيستمر التحويل في الخلفية.</string>
+    <plurals name="convert_done">
+        <item quantity="zero">تم تحويل %1$d تسجيل إلى %2$s.</item>
+        <item quantity="one">تم تحويل %1$d تسجيل إلى %2$s.</item>
+        <item quantity="two">تم تحويل %1$d تسجيل إلى %2$s.</item>
+        <item quantity="few">تم تحويل %1$d تسجيلات إلى %2$s.</item>
+        <item quantity="many">تم تحويل %1$d تسجيلًا إلى %2$s.</item>
+        <item quantity="other">تم تحويل %1$d تسجيل إلى %2$s.</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="zero">تعذّر تحويل %d تسجيل.</item>
+        <item quantity="one">تعذّر تحويل %d تسجيل.</item>
+        <item quantity="two">تعذّر تحويل %d تسجيل.</item>
+        <item quantity="few">تعذّر تحويل %d تسجيلات.</item>
+        <item quantity="many">تعذّر تحويل %d تسجيلًا.</item>
+        <item quantity="other">تعذّر تحويل %d تسجيل.</item>
+    </plurals>
+    <string name="convert_hide">إخفاء</string>
+    <string name="import_section">الاستيراد</string>
+    <string name="import_title">استيراد التسجيلات</string>
+    <string name="import_hint">ملفات صوتية من هذا الهاتف، مثل MP3 أو M4A أو OGG أو WAV أو AMR. يتم نسخها إلى ShizuTalk وتحويلها إلى نص عند تفعيل النصوص.</string>
+    <string name="import_working">جارٍ الاستيراد: %1$d من %2$d</string>
+    <plurals name="import_done">
+        <item quantity="zero">تم استيراد %d تسجيل</item>
+        <item quantity="one">تم استيراد %d تسجيل</item>
+        <item quantity="two">تم استيراد %d تسجيل</item>
+        <item quantity="few">تم استيراد %d تسجيلات</item>
+        <item quantity="many">تم استيراد %d تسجيلًا</item>
+        <item quantity="other">تم استيراد %d تسجيل</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="zero">سبق استيراد %d</item>
+        <item quantity="one">سبق استيراد %d</item>
+        <item quantity="two">سبق استيراد %d</item>
+        <item quantity="few">سبق استيراد %d</item>
+        <item quantity="many">سبق استيراد %d</item>
+        <item quantity="other">سبق استيراد %d</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="zero">%d أكبر من 2 GB</item>
+        <item quantity="one">%d أكبر من 2 GB</item>
+        <item quantity="two">%d أكبر من 2 GB</item>
+        <item quantity="few">%d أكبر من 2 GB</item>
+        <item quantity="many">%d أكبر من 2 GB</item>
+        <item quantity="other">%d أكبر من 2 GB</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="zero">تعذّرت قراءة %d</item>
+        <item quantity="one">تعذّرت قراءة %d</item>
+        <item quantity="two">تعذّرت قراءة %d</item>
+        <item quantity="few">تعذّرت قراءة %d</item>
+        <item quantity="many">تعذّرت قراءة %d</item>
+        <item quantity="other">تعذّرت قراءة %d</item>
+    </plurals>
+    <string name="import_ok">حسنًا</string>
+    <string name="import_label">تسجيل مستورد</string>
+    <string name="share_too_many">عدد المكالمات كبير جدًا لمشاركتها مرة واحدة. حدّد عددًا أقل وحاول مرة أخرى.</string>
+</resources>

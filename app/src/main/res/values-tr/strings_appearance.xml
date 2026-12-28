@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">Özeti güncelle</string>
+    <string name="summary_outdated">Transkripti bu özetten sonra düzenlediniz.</string>
+    <string name="add_description">Açıklama ekle</string>
+    <string name="section_appearance">Görünüm</string>
+    <string name="appearance_theme">Tema</string>
+    <string name="theme_system">Sisteme göre</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_system_hint">Telefonunuzun koyu tema ayarına uyar.</string>
+    <string name="theme_fixed_hint">ShizuTalk, telefonunuz hangi temayı kullanırsa kullansın bu görünümü korur.</string>
+    <string name="appearance_dynamic">Duvar kağıdı renkleri</string>
+    <string name="appearance_dynamic_hint">ShizuTalk\'ın turkuaz rengi yerine telefonunuzun renklerini kullanır.</string>
+    <string name="appearance_summary_dynamic">%1$s · duvar kağıdı renkleri</string>
+    <string name="app_language">Dil</string>
+    <string name="language_system">Sisteme göre</string>
+    <string name="transcript_edit">Düzenle</string>
+    <string name="transcript_edit_done">Bitti</string>
+    <string name="transcript_edit_hint">Düzeltmek için bir satıra, eklemek için + simgesine dokunun.</string>
+    <string name="transcript_edit_tip">Yanlış bir kelime mi var? Herhangi bir satırı düzeltmek için Düzenle\'ye dokunun. Özet daha sonra düzeltmenizi kullanabilir.</string>
+    <string name="transcript_edit_tip_dismiss">İpucunu kapat</string>
+</resources>

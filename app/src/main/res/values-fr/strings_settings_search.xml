@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">Rechercher dans les paramètres</string>
+    <string name="settings_search_recent">Recherches récentes</string>
+    <string name="settings_search_start">Trouver un paramètre</string>
+    <string name="settings_search_start_text">Cherchez un paramètre par son nom ou par ce qu\'il fait.</string>
+    <string name="settings_search_none">Aucun paramètre ne correspond</string>
+    <string name="settings_search_none_text">Essayez un autre mot.</string>
+</resources>

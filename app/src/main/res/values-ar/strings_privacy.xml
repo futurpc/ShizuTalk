@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">قفل التطبيق</string>
+    <string name="lock_hint">طلب بصمة الإصبع أو الوجه أو قفل الشاشة لفتح ShizuTalk. تتوقف الإشعارات عن عرض المتصل وما قيل.</string>
+    <string name="lock_unavailable">يجب ضبط قفل شاشة على هاتفك أولًا.</string>
+    <string name="lock_after">القفل بعد</string>
+    <string name="lock_after_now">فورًا</string>
+    <string name="lock_after_1m">دقيقة واحدة في الخلفية</string>
+    <string name="lock_after_5m">5 دقائق في الخلفية</string>
+    <string name="hide_recents">الإخفاء من التطبيقات الحديثة</string>
+    <string name="hide_recents_hint">تظهر المعاينة فارغة في التطبيقات الحديثة. ويمنع ذلك أيضًا أخذ لقطات شاشة لـ ShizuTalk.</string>
+    <string name="lock_prompt_title">فتح قفل ShizuTalk</string>
+    <string name="lock_screen_title">ShizuTalk مقفل</string>
+    <string name="lock_screen_text">يستمر تسجيل المكالمات أثناء قفل التطبيق.</string>
+    <string name="lock_unlock">فتح القفل</string>
+    <string name="lock_notification_text">هناك مكالمة جاهزة. يمكنك فتح قفل ShizuTalk لعرضها.</string>
+</resources>

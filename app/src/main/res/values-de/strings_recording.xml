@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">Aufnahmequalität</string>
+    <string name="quality_format">Format</string>
+    <string name="format_opus_hint">Empfohlen: bis zu halb so groß wie MP3 bei gleich klarer Sprache. Wähle MP3, um Aufnahmen in jeder App zu öffnen.</string>
+    <string name="format_aac_hint">Läuft in jedem Player und Editor. Die Dateien sind etwa doppelt so groß.</string>
+    <string name="quality_level">Qualität</string>
+    <string name="quality_small">Klein</string>
+    <string name="quality_standard">Standard</string>
+    <string name="quality_high">Hoch</string>
+    <string name="quality_size">Etwa %1$s pro Stunde Anrufe.</string>
+    <string name="quality_channels">Seiten des Anrufs</string>
+    <string name="channels_stereo">Stereo</string>
+    <string name="channels_mono">Mono</string>
+    <string name="channels_stereo_hint">Du und die andere Person auf getrennten Kanälen, damit das Transkript weiß, wer was gesagt hat.</string>
+    <string name="channels_mono_hint">Beide Seiten in einem Kanal gemischt, für kleinere Dateien. Das Transkript kann nicht unterscheiden, wer gesprochen hat.</string>
+    <string name="quality_next_call">Änderungen gelten ab dem nächsten Anruf.</string>
+    <string name="rules_always">Immer aufnehmen</string>
+    <string name="rules_never">Nie aufnehmen</string>
+    <string name="rules_number">Telefonnummer</string>
+    <string name="rules_add">Hinzufügen</string>
+    <string name="rules_remove">Entfernen</string>
+    <string name="vibrate_title">Vibrieren, wenn die Aufnahme beginnt und endet</string>
+    <string name="vibrate_hint">Einmal kurz zu Beginn, zweimal am Ende.</string>
+</resources>

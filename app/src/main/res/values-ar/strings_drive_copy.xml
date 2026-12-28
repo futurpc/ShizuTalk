@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">الحذف من الهاتف</string>
+    <string name="drive_remove_copy_title">هل تريد الحذف من هذا الهاتف؟</string>
+    <string name="drive_remove_copy_text">يبقى التسجيل في Google Drive ويُشغَّل من هناك. ويبقى النص والملخّص على الهاتف.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="zero">حُذف %d تسجيل من الهاتف.</item>
+        <item quantity="one">حُذف %d تسجيل من الهاتف.</item>
+        <item quantity="two">حُذف %d تسجيلين من الهاتف.</item>
+        <item quantity="few">حُذفت %d تسجيلات من الهاتف.</item>
+        <item quantity="many">حُذف %d تسجيلًا من الهاتف.</item>
+        <item quantity="other">حُذف %d تسجيل من الهاتف.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="zero">بقي %d تسجيل على الهاتف لتعذّر التحقق من نسخته في Google Drive.</item>
+        <item quantity="one">بقي %d تسجيل على الهاتف لتعذّر التحقق من نسخته في Google Drive.</item>
+        <item quantity="two">بقي %d تسجيلين على الهاتف لتعذّر التحقق من نسختيهما في Google Drive.</item>
+        <item quantity="few">بقيت %d تسجيلات على الهاتف لتعذّر التحقق من نسخها في Google Drive.</item>
+        <item quantity="many">بقي %d تسجيلًا على الهاتف لتعذّر التحقق من نسخها في Google Drive.</item>
+        <item quantity="other">بقي %d تسجيل على الهاتف لتعذّر التحقق من نسخها في Google Drive.</item>
+    </plurals>
+</resources>

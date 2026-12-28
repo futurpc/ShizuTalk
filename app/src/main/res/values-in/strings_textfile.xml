@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">Simpan sebagai file teks</string>
+    <string name="text_file_saved">File teks disimpan</string>
+    <string name="text_file_failed">File teks tidak dapat disimpan</string>
+</resources>

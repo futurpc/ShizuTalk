@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">Telefondan kaldır</string>
+    <string name="drive_remove_copy_title">Bu telefondan kaldırılsın mı?</string>
+    <string name="drive_remove_copy_text">Kayıt Google Drive\'ınızda kalır ve oradan oynatılır. Transkript ve özet telefonda kalır.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">%d kayıt telefondan kaldırıldı.</item>
+        <item quantity="other">%d kayıt telefondan kaldırıldı.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d kayıt telefonda kaldı, çünkü Google Drive\'daki kopyası kontrol edilemedi.</item>
+        <item quantity="other">%d kayıt telefonda kaldı, çünkü Google Drive\'daki kopyaları kontrol edilemedi.</item>
+    </plurals>
+</resources>

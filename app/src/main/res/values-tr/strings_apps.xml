@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">%1$s araması</string>
+    <string name="call_apps_section">Uygulamalar</string>
+    <string name="call_apps_title">Uygulamalardaki aramalar</string>
+    <string name="call_apps_all">Tüm uygulamalar seçimlerinize uyar</string>
+    <string name="call_apps_off">Hiç kaydedilmez: %1$s</string>
+    <string name="call_apps_list">Aramaların kaydedileceği uygulamalar</string>
+    <string name="call_apps_hint">Bu uygulamalardaki aramaların telefon numarası yoktur, bu yüzden numarasız diğer aramalar gibi kaydedilir. Bir uygulamayı kapatırsanız aramaları hiçbir zaman kaydedilmez ve Kaydet düğmesi gösterilmez.</string>
+    <string name="call_apps_unsure">Bir arama başladığında ShizuTalk hangi uygulamada olduğunu kontrol eder. Bunu anlayamazsa arama her zamanki gibi seçimlerinize göre kaydedilir.</string>
+    <string name="call_apps_empty">Arama uygulaması bulunamadı</string>
+    <string name="call_apps_empty_hint">WhatsApp veya Google Meet gibi arama yapan uygulamalar yüklendiğinde burada görünür</string>
+    <string name="call_apps_personal">Kişisel</string>
+    <string name="call_apps_work">İş</string>
+</resources>

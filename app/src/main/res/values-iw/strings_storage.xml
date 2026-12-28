@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">שנים</string>
+    <string name="auto_delete_unit">יחידה</string>
+    <string name="storage_place_section">מיקום</string>
+    <string name="storage_place_title">איפה נשמרות ההקלטות</string>
+    <string name="storage_place_app">בתוך ShizuTalk</string>
+    <string name="storage_place_app_hint">פרטי. רק ShizuTalk יכול לפתוח אותן.</string>
+    <string name="storage_place_app_summary">בתוך ShizuTalk. פרטי. רק ShizuTalk יכול לפתוח אותן.</string>
+    <string name="storage_place_folder">בתיקייה לבחירתך</string>
+    <string name="storage_place_folder_hint">אפליקציות אחרות שיכולות לפתוח את התיקייה יכולות לראות אותן ולהפעיל אותן.</string>
+    <string name="storage_place_in_folder">בתיקייה %1$s. אפליקציות אחרות שיכולות לפתוח את התיקייה הזו יכולות לראות אותן ולהפעיל אותן.</string>
+    <string name="storage_folder_unknown">שבחרת</string>
+    <string name="storage_change_folder">בחירת תיקייה אחרת</string>
+    <string name="storage_change_folder_hint">שיחות חדשות יישמרו שם. הקלטות שכבר נמצאות בתיקייה %1$s יישארו שם.</string>
+    <string name="storage_move_title">להעביר גם את ההקלטות הקיימות?</string>
+    <plurals name="storage_move_text">
+        <item quantity="one">שיחות חדשות יישמרו בתיקייה %1$s. יש לך %2$d הקלטה בתוך ShizuTalk. להעביר גם אותה לשם?</item>
+        <item quantity="two">שיחות חדשות יישמרו בתיקייה %1$s. יש לך %2$d הקלטות בתוך ShizuTalk. להעביר גם אותן לשם?</item>
+        <item quantity="other">שיחות חדשות יישמרו בתיקייה %1$s. יש לך %2$d הקלטות בתוך ShizuTalk. להעביר גם אותן לשם?</item>
+    </plurals>
+    <string name="storage_move_confirm">העברה</string>
+    <string name="storage_move_only_new">רק שיחות חדשות</string>
+    <string name="storage_back_title">להחזיר את ההקלטות?</string>
+    <plurals name="storage_back_text">
+        <item quantity="one">%2$d הקלטה נמצאת בתיקייה %1$s. להחזיר אותה אל ShizuTalk או להשאיר אותה שם? ShizuTalk יכול להמשיך להפעיל אותה מהתיקייה.</item>
+        <item quantity="two">%2$d הקלטות נמצאות בתיקייה %1$s. להחזיר אותן אל ShizuTalk או להשאיר אותן שם? ShizuTalk יכול להמשיך להפעיל אותן מהתיקייה.</item>
+        <item quantity="other">%2$d הקלטות נמצאות בתיקייה %1$s. להחזיר אותן אל ShizuTalk או להשאיר אותן שם? ShizuTalk יכול להמשיך להפעיל אותן מהתיקייה.</item>
+    </plurals>
+    <string name="storage_back_confirm">החזרה</string>
+    <string name="storage_back_leave">השארה בתיקייה</string>
+    <string name="storage_moving_to_folder">ההקלטות עוברות לתיקייה שלך, %1$d מתוך %2$d</string>
+    <string name="storage_moving_to_app">ההקלטות חוזרות, %1$d מתוך %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="one">%d הקלטה הועברה.</item>
+        <item quantity="two">%d הקלטות הועברו.</item>
+        <item quantity="other">%d הקלטות הועברו.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="one">לא ניתן היה להעביר %d הקלטה, והיא נשארה במקומה.</item>
+        <item quantity="two">לא ניתן היה להעביר %d הקלטות, והן נשארו במקומן.</item>
+        <item quantity="other">לא ניתן היה להעביר %d הקלטות, והן נשארו במקומן.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="one">העברת %d הקלטה נוספת לכאן</item>
+        <item quantity="two">העברת %d ההקלטות הנוספות לכאן</item>
+        <item quantity="other">העברת %d ההקלטות הנוספות לכאן</item>
+    </plurals>
+    <string name="storage_move_rest_hint">הוקלטו לפני שבחרת את התיקייה, ולכן עדיין נמצאות בתוך ShizuTalk.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="one">החזרת %d הקלטה אל ShizuTalk</item>
+        <item quantity="two">החזרת %d הקלטות אל ShizuTalk</item>
+        <item quantity="other">החזרת %d הקלטות אל ShizuTalk</item>
+    </plurals>
+    <string name="storage_back_rest_hint">עדיין בתיקייה שלך. ShizuTalk מפעיל אותן משם.</string>
+    <string name="storage_audio_missing">ההקלטה כבר לא נמצאת בתיקייה שלה. ייתכן שהיא הועברה או נמחקה באפליקציה אחרת. התמליל והסיכום נשמרו.</string>
+    <string name="storage_audio_unreadable">אי אפשר לפתוח את ההקלטה. ייתכן שהיא הועברה או נמחקה באפליקציה אחרת.</string>
+</resources>

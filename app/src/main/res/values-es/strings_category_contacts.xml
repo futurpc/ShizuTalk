@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">Reglas</string>
+    <string name="category_rules_text">Las llamadas nuevas que cumplen una de estas reglas van a esta categoría automáticamente.</string>
+    <string name="category_rule_contacts">Basta con uno de estos contactos.</string>
+    <string name="category_rule_only_contacts">Basta con uno de estos contactos. En una regla solo con contactos, cada contacto puede estar en una sola categoría.</string>
+    <string name="category_rule_remove_title">¿Quitar esta regla?</string>
+    <string name="category_add_rule">Añadir regla</string>
+    <string name="category_rule_new">Nueva regla</string>
+    <string name="category_rule_edit">Editar regla</string>
+    <string name="category_rule_text">La llamada tiene que cumplir todo lo que elijas aquí.</string>
+    <string name="category_rule_words">Palabras dichas en la llamada</string>
+    <string name="category_rule_words_hint">Separa las palabras con comas. Basta con una de ellas. Se comprueban cuando la transcripción está lista.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="one">Agregar %d llamada anterior</item>
+        <item quantity="many">Agregar %d llamadas anteriores</item>
+        <item quantity="other">Agregar %d llamadas anteriores</item>
+    </plurals>
+    <string name="category_rule_apps">Teléfono o app</string>
+    <string name="category_rule_phone">Llamadas telefónicas</string>
+</resources>

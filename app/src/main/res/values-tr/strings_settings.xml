@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">Depolama</string>
+    <string name="section_privacy_security">Gizlilik ve güvenlik</string>
+    <string name="section_setup">Shizuku ve kurulum</string>
+    <string name="settings_audio">Ses ve titreşim</string>
+    <string name="settings_recordings">Kayıtlar</string>
+    <string name="settings_more">Diğer</string>
+    <string name="settings_good_to_know">Bilmekte fayda var</string>
+    <string name="settings_after_each_call">Her aramadan sonra</string>
+    <string name="settings_when_you_ask">İstediğinizde</string>
+
+    <string name="storage_used">Kullanılan alan</string>
+    <string name="bin_open">Çöp kutusunu aç</string>
+    <string name="storage_summary_used">%1$s kullanılıyor</string>
+    <string name="storage_summary_delete">%1$s silinir</string>
+    <string name="storage_summary_keep">Silene kadar saklanır</string>
+
+    <string name="language_packs_note">Aramaların transkripti seçili modelle oluşturulur. Yer açmak için kullanmadığınız modelleri silin.</string>
+    <string name="pack_multilingual_short">Çok dilli</string>
+    <string name="transcripts_summary_missing">%1$s, indirilmedi</string>
+
+    <string name="summaries_summary_needs_model">Özet modeli gerekiyor</string>
+
+    <string name="notify_about">Bildirim konuları</string>
+    <string name="notify_summary_one">Arama başına bir</string>
+    <string name="notify_summary_each">Her adımda bir</string>
+    <string name="notify_summary_all">Tümü açık</string>
+    <string name="notify_summary_none">Tümü kapalı</string>
+    <string name="notify_summary_some">%1$d / %2$d açık</string>
+
+    <string name="privacy_summary_lock_off">Uygulama kilidi kapalı</string>
+    <string name="privacy_summary_lock_now">Hemen kilitlenir</string>
+    <string name="privacy_summary_lock_1m">1 dakikada kilitlenir</string>
+    <string name="privacy_summary_lock_5m">5 dakikada kilitlenir</string>
+    <string name="privacy_summary_hidden">Son uygulamalarda gizli</string>
+
+    <string name="setup_open">Kurulum adımları</string>
+    <plurals name="setup_open_hint">
+        <item quantity="one">%1$d / %2$d tamamlandı. İzinler, pil ve konuşma modeli.</item>
+        <item quantity="other">%1$d / %2$d tamamlandı. İzinler, pil ve konuşma modeli.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku çalışıyor</string>
+    <string name="setup_summary_no_permission">Shizuku izin bekliyor</string>
+    <string name="setup_summary_not_running">Shizuku çalışmıyor</string>
+    <string name="setup_summary_not_installed">Shizuku yüklü değil</string>
+    <string name="setup_summary_too_old">Shizuku güncellenmeli</string>
+    <string name="setup_summary_done">Kurulum tamamlandı</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="one">%1$d / %2$d adım tamamlandı</item>
+        <item quantity="other">%1$d / %2$d adım tamamlandı</item>
+    </plurals>
+
+    <string name="about_summary_version">Sürüm %1$s</string>
+    <string name="about_summary_update">Güncelleme var</string>
+</resources>

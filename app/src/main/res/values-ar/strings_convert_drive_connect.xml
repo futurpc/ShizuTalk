@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="zero">%d تسجيل في Google Drive فقط. اربط Google Drive من الإعدادات لتنزيله ثم تحويله.</item>
+        <item quantity="one">%d تسجيل في Google Drive فقط. اربط Google Drive من الإعدادات لتنزيله ثم تحويله.</item>
+        <item quantity="two">%d تسجيل في Google Drive فقط. اربط Google Drive من الإعدادات لتنزيلهما ثم تحويلهما.</item>
+        <item quantity="few">%d تسجيلات في Google Drive فقط. اربط Google Drive من الإعدادات لتنزيلها ثم تحويلها.</item>
+        <item quantity="many">%d تسجيلًا في Google Drive فقط. اربط Google Drive من الإعدادات لتنزيلها ثم تحويلها.</item>
+        <item quantity="other">%d تسجيل في Google Drive فقط. اربط Google Drive من الإعدادات لتنزيلها ثم تحويلها.</item>
+    </plurals>
+</resources>

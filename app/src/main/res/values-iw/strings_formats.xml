@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">אפשר להפעיל בכל טלפון, מחשב או רכב. הקבצים גדולים יותר, ושמירת כל שיחה לוקחת עוד כמה שניות.</string>
+    <string name="share_mixing">מתבצע מיזוג של שני הצדדים לשיתוף…</string>
+    <string name="convert_menu">המרה ל…</string>
+    <string name="convert_short">המרה</string>
+    <string name="convert_title_one">המרת ההקלטה</string>
+    <plurals name="convert_title_many">
+        <item quantity="one">המרת %d הקלטה</item>
+        <item quantity="two">המרת %d הקלטות</item>
+        <item quantity="other">המרת %d הקלטות</item>
+    </plurals>
+    <string name="convert_text">ההקלטה תוחלף בעותק בפורמט החדש. התמליל, הסיכום והתיאור יישארו.</string>
+    <string name="convert_same">כבר בפורמט הזה.</string>
+    <string name="convert_default">שיחות חדשות נשמרות בפורמט %1$s. אפשר לשנות את זה כאן: %2$s.</string>
+    <string name="convert_action">המרה</string>
+    <string name="convert_working">מתבצעת המרה: %1$d מתוך %2$d</string>
+    <string name="convert_background">אפשר לסגור את החלון. ההמרה תמשיך ברקע.</string>
+    <plurals name="convert_done">
+        <item quantity="one">%1$d הקלטה הומרה ל-%2$s.</item>
+        <item quantity="two">%1$d הקלטות הומרו ל-%2$s.</item>
+        <item quantity="other">%1$d הקלטות הומרו ל-%2$s.</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="one">לא ניתן היה להמיר %d הקלטה.</item>
+        <item quantity="two">לא ניתן היה להמיר %d הקלטות.</item>
+        <item quantity="other">לא ניתן היה להמיר %d הקלטות.</item>
+    </plurals>
+    <string name="convert_hide">הסתרה</string>
+    <string name="import_section">ייבוא</string>
+    <string name="import_title">ייבוא הקלטות</string>
+    <string name="import_hint">קובצי אודיו מהטלפון, כמו MP3, M4A, OGG, WAV או AMR. הם מועתקים ל-ShizuTalk ומתומללים כשהתמלול מופעל.</string>
+    <string name="import_working">מתבצע ייבוא: %1$d מתוך %2$d</string>
+    <plurals name="import_done">
+        <item quantity="one">יובאה %d הקלטה</item>
+        <item quantity="two">יובאו %d הקלטות</item>
+        <item quantity="other">יובאו %d הקלטות</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="one">%d כבר יובאה בעבר</item>
+        <item quantity="two">%d כבר יובאו בעבר</item>
+        <item quantity="other">%d כבר יובאו בעבר</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="one">%d גדולה מ-2 GB</item>
+        <item quantity="two">%d גדולות מ-2 GB</item>
+        <item quantity="other">%d גדולות מ-2 GB</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="one">לא ניתן היה לקרוא %d</item>
+        <item quantity="two">לא ניתן היה לקרוא %d</item>
+        <item quantity="other">לא ניתן היה לקרוא %d</item>
+    </plurals>
+    <string name="import_ok">אישור</string>
+    <string name="import_label">הקלטה מיובאת</string>
+    <string name="share_too_many">יותר מדי שיחות לשיתוף בבת אחת. אפשר לבחור פחות שיחות ולנסות שוב.</string>
+</resources>

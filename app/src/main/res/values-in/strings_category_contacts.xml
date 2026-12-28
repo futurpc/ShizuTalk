@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">Aturan</string>
+    <string name="category_rules_text">Panggilan baru yang cocok dengan salah satu aturan ini otomatis masuk ke kategori ini.</string>
+    <string name="category_rule_contacts">Salah satu dari kontak ini sudah cukup.</string>
+    <string name="category_rule_only_contacts">Salah satu dari kontak ini sudah cukup. Dalam aturan yang hanya berisi kontak, setiap kontak hanya bisa berada di satu kategori.</string>
+    <string name="category_rule_remove_title">Hapus aturan ini?</string>
+    <string name="category_add_rule">Tambah aturan</string>
+    <string name="category_rule_new">Aturan baru</string>
+    <string name="category_rule_edit">Edit aturan</string>
+    <string name="category_rule_text">Panggilan harus cocok dengan semua yang Anda atur di sini.</string>
+    <string name="category_rule_words">Kata yang diucapkan dalam panggilan</string>
+    <string name="category_rule_words_hint">Pisahkan kata dengan koma. Salah satunya sudah cukup. Kata diperiksa saat transkrip siap.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="other">Tambahkan %d panggilan sebelumnya</item>
+    </plurals>
+    <string name="category_rule_apps">Telepon atau aplikasi</string>
+    <string name="category_rule_phone">Panggilan telepon</string>
+</resources>

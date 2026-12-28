@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive">
+        <item quantity="one">%d रिकॉर्डिंग सिर्फ़ Google Drive में है। कन्वर्ट करने के लिए पहले इसे फ़ोन पर डाउनलोड करें।</item>
+        <item quantity="other">%d रिकॉर्डिंग सिर्फ़ Google Drive में हैं। कन्वर्ट करने के लिए पहले इन्हें फ़ोन पर डाउनलोड करें।</item>
+    </plurals>
+    <plurals name="convert_skip_gone">
+        <item quantity="one">%d रिकॉर्डिंग का ऑडियो अब इस फ़ोन पर नहीं है, इसलिए इसे कन्वर्ट नहीं किया जा सकता।</item>
+        <item quantity="other">%d रिकॉर्डिंग का ऑडियो अब इस फ़ोन पर नहीं है, इसलिए इन्हें कन्वर्ट नहीं किया जा सकता।</item>
+    </plurals>
+</resources>

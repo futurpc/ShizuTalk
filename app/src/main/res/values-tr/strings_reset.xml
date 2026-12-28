@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">Ayarları sıfırla</string>
+    <string name="reset_settings_hint">Varsayılanlara döner. Aramalarınız ve hangi aramaların kaydedileceği değişmez.</string>
+    <string name="reset_settings_title">Ayarlar sıfırlansın mı?</string>
+    <string name="reset_settings_text">Kayıt kalitesi ve Mono, oynatma, bildirimler, tema, kaydırma işlemleri ve diğer tercihler varsayılanlarına döner. Aramalarınız, hangi aramaların kaydedileceği, otomatik silme, depolama, Drive yedeklemesi, uygulama kilidi ve dil olduğu gibi kalır.</string>
+    <string name="reset_settings_confirm">Sıfırla</string>
+    <string name="reset_settings_done">Ayarlar sıfırlandı</string>
+</resources>

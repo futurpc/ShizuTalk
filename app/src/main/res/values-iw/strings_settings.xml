@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">אחסון</string>
+    <string name="section_privacy_security">פרטיות ואבטחה</string>
+    <string name="section_setup">Shizuku והגדרה</string>
+    <string name="settings_audio">אודיו ורטט</string>
+    <string name="settings_recordings">הקלטות</string>
+    <string name="settings_more">עוד</string>
+    <string name="settings_good_to_know">כדאי לדעת</string>
+    <string name="settings_after_each_call">אחרי כל שיחה</string>
+    <string name="settings_when_you_ask">לפי בקשה</string>
+
+    <string name="storage_used">נפח בשימוש</string>
+    <string name="bin_open">פתיחת סל המחזור</string>
+    <string name="storage_summary_used">%1$s בשימוש</string>
+    <string name="storage_summary_delete">נמחקות %1$s</string>
+    <string name="storage_summary_keep">נשמרות עד שמוחקים אותן</string>
+
+    <string name="language_packs_note">השיחות מתומללות עם המודל שנבחר. כדי לפנות מקום, אפשר למחוק מודלים שלא בשימוש.</string>
+    <string name="pack_multilingual_short">רב-לשוני</string>
+    <string name="transcripts_summary_missing">%1$s, לא מותקן</string>
+
+    <string name="summaries_summary_needs_model">צריך את מודל הסיכום</string>
+
+    <string name="notify_about">התראות על</string>
+    <string name="notify_summary_one">התראה אחת לשיחה</string>
+    <string name="notify_summary_each">התראה לכל שלב</string>
+    <string name="notify_summary_all">הכול מופעל</string>
+    <string name="notify_summary_none">הכול כבוי</string>
+    <string name="notify_summary_some">%1$d מתוך %2$d מופעלות</string>
+
+    <string name="privacy_summary_lock_off">נעילת האפליקציה כבויה</string>
+    <string name="privacy_summary_lock_now">ננעלת מיד</string>
+    <string name="privacy_summary_lock_1m">ננעלת אחרי דקה</string>
+    <string name="privacy_summary_lock_5m">ננעלת אחרי 5 דקות</string>
+    <string name="privacy_summary_hidden">מוסתרת מהאחרונות</string>
+
+    <string name="setup_open">שלבי ההגדרה</string>
+    <plurals name="setup_open_hint">
+        <item quantity="one">הושלמו: %1$d מתוך %2$d. הרשאות, סוללה ומודל הדיבור.</item>
+        <item quantity="two">הושלמו: %1$d מתוך %2$d. הרשאות, סוללה ומודל הדיבור.</item>
+        <item quantity="other">הושלמו: %1$d מתוך %2$d. הרשאות, סוללה ומודל הדיבור.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku פועל</string>
+    <string name="setup_summary_no_permission">צריך הרשאה ב-Shizuku</string>
+    <string name="setup_summary_not_running">Shizuku לא פועל</string>
+    <string name="setup_summary_not_installed">Shizuku לא מותקן</string>
+    <string name="setup_summary_too_old">צריך לעדכן את Shizuku</string>
+    <string name="setup_summary_done">ההגדרה הושלמה</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="one">הושלם %1$d מתוך %2$d שלב</item>
+        <item quantity="two">הושלמו %1$d מתוך %2$d שלבים</item>
+        <item quantity="other">הושלמו %1$d מתוך %2$d שלבים</item>
+    </plurals>
+
+    <string name="about_summary_version">גרסה %1$s</string>
+    <string name="about_summary_update">יש עדכון זמין</string>
+</resources>

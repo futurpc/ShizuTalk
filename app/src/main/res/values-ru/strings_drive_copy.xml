@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">Удалить с телефона</string>
+    <string name="drive_remove_copy_title">Удалить с этого телефона?</string>
+    <string name="drive_remove_copy_text">Запись останется на вашем Google Диске и будет воспроизводиться оттуда. Расшифровка и сводка останутся на телефоне.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">С телефона удалена %d запись.</item>
+        <item quantity="few">С телефона удалено %d записи.</item>
+        <item quantity="many">С телефона удалено %d записей.</item>
+        <item quantity="other">С телефона удалено %d записи.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d запись осталась на телефоне: не удалось проверить её копию на Google Диске.</item>
+        <item quantity="few">%d записи остались на телефоне: не удалось проверить их копии на Google Диске.</item>
+        <item quantity="many">%d записей осталось на телефоне: не удалось проверить их копии на Google Диске.</item>
+        <item quantity="other">%d записи осталось на телефоне: не удалось проверить их копии на Google Диске.</item>
+    </plurals>
+</resources>

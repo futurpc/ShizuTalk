@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">Lista de ligações</string>
+    <string name="swipe_right">Deslizar para a direita</string>
+    <string name="swipe_left">Deslizar para a esquerda</string>
+    <string name="swipe_pin">Fixar ou desafixar</string>
+    <string name="swipe_backup">Fazer backup no Drive</string>
+    <string name="swipe_backup_off">Disponível quando o backup no Google Drive está ativado</string>
+    <string name="swipe_off">Desativado</string>
+    <string name="swipe_deleted">Ligação movida para a lixeira</string>
+    <string name="undo">Desfazer</string>
+</resources>

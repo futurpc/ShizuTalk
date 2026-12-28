@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">録音品質</string>
+    <string name="quality_format">形式</string>
+    <string name="format_opus_hint">おすすめ: MP3 と同じクリアな音声で、サイズは最大で半分ほどです。どのアプリでも録音を開けるようにするには MP3 を選んでください。</string>
+    <string name="format_aac_hint">どのプレーヤーや編集アプリでも再生できます。ファイルサイズは約 2 倍です。</string>
+    <string name="quality_level">品質</string>
+    <string name="quality_small">軽量</string>
+    <string name="quality_standard">標準</string>
+    <string name="quality_high">高音質</string>
+    <string name="quality_size">通話 1 時間あたり約 %1$s です。</string>
+    <string name="quality_channels">通話の双方</string>
+    <string name="channels_stereo">ステレオ</string>
+    <string name="channels_mono">モノラル</string>
+    <string name="channels_stereo_hint">自分と相手を別々のチャンネルに録音するので、文字起こしで誰が話したかがわかります。</string>
+    <string name="channels_mono_hint">双方を 1 つのチャンネルにまとめて、ファイルを小さくします。文字起こしでは話者を区別できません。</string>
+    <string name="quality_next_call">変更は次の通話から適用されます。</string>
+    <string name="rules_always">常に録音</string>
+    <string name="rules_never">録音しない</string>
+    <string name="rules_number">電話番号</string>
+    <string name="rules_add">追加</string>
+    <string name="rules_remove">削除</string>
+    <string name="vibrate_title">録音の開始時と停止時にバイブレーション</string>
+    <string name="vibrate_hint">開始時に短く 1 回、停止時に 2 回振動します。</string>
+</resources>

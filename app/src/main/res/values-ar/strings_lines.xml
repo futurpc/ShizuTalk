@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">إضافة سطر أسفله</string>
+    <string name="line_add_title">إضافة سطر</string>
+    <string name="line_add">إضافة</string>
+    <string name="line_deleted">تم حذف السطر</string>
+    <string name="line_added">تمت إضافة السطر</string>
+    <string name="line_copy">نسخ</string>
+    <plurals name="lines_deleted">
+        <item quantity="zero">لم يتم حذف أي سطر (%d)</item>
+        <item quantity="one">تم حذف سطر واحد (%d)</item>
+        <item quantity="two">تم حذف سطرين (%d)</item>
+        <item quantity="few">تم حذف %d أسطر</item>
+        <item quantity="many">تم حذف %d سطرًا</item>
+        <item quantity="other">تم حذف %d سطر</item>
+    </plurals>
+</resources>

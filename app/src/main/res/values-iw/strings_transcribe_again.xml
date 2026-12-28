@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_again">תמלול מחדש</string>
+    <string name="transcribe_again_title">לתמלל מחדש?</string>
+    <string name="transcribe_again_text">השינויים שעשית בתמליל הזה יוחלפו בתמליל החדש.</string>
+</resources>

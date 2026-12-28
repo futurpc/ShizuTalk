@@ -1,0 +1,24 @@
+
+  RouteSelectionStack:
+    Mode owner token: null
+    Clients (top of stack first):
+
+  AudioModeSessions:
+    None
+    01-01 10:00:00:000 [aaaa] create: actual=uid=1000 pid=1500 pkg=com.android.server.telecom onBehalfOf=uid=10201 pid=-1 pkg=null token=android.media.AudioManager$6@100aaaa reqMode=MODE_IN_COMMUNICATION (3) isDisplayActive=true noFocusModes=[0, 4]
+    01-01 10:05:00:000 [aaaa] close: actual=uid=1000 pid=1500 pkg=com.android.server.telecom onBehalfOf=uid=10201 pid=-1 pkg=null token=android.media.AudioManager$6@100aaaa isLeAudio=false
+
+## Audio mode: 
+- Requested mode = MODE_NORMAL
+- Actual mode = MODE_NORMAL
+- Mode change count = 10
+- Mode owner: 
+   None
+- Mode owner stack: 
+   Empty
+
+## Routing events
+  01-01 10:00:00:000 setMode(MODE_IN_COMMUNICATION) from package=com.android.server.telecom pid=1500 selected mode=MODE_IN_COMMUNICATION by pid=1500
+  01-01 10:05:00:000 setMode(MODE_NORMAL) from package=com.android.server.telecom pid=1500 selected mode=MODE_NORMAL by pid=0
+  01-01 10:06:00:000 setMode(MODE_IN_COMMUNICATION) from package=com.android.server.telecom pid=1500 selected mode=MODE_IN_COMMUNICATION by pid=1500
+  01-01 10:30:00:000 setMode(MODE_NORMAL) from package=com.android.server.telecom pid=1500 selected mode=MODE_NORMAL by pid=0

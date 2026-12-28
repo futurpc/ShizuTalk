@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">Сохранить как текстовый файл</string>
+    <string name="text_file_saved">Текстовый файл сохранён</string>
+    <string name="text_file_failed">Не удалось сохранить текстовый файл</string>
+</resources>

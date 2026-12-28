@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">Omitir</string>
+    <string name="onb_next">Siguiente</string>
+    <string name="onb_get_started">Comenzar</string>
+    <string name="onb_progress">%1$d de %2$d</string>
+
+    <string name="onb_record_title">Las dos voces de cada llamada</string>
+    <string name="onb_record_body">La grabación empieza cuando se conecta una llamada y se detiene cuando termina. Tu voz y la de la otra persona se guardan por separado.</string>
+    <string name="onb_transcript_title">Quién dijo qué, por escrito</string>
+    <string name="onb_transcript_body">Después de la llamada, cada voz se transcribe en tu teléfono, sin conexión. Toca cualquier línea para escuchar ese momento.</string>
+    <string name="onb_summary_title">Lo esencial, sin volver a escuchar</string>
+    <string name="onb_summary_body">En Pixel 9 y modelos posteriores, Gemini Nano resume cada llamada en una línea con los detalles clave, directamente en tu teléfono.</string>
+    <string name="onb_drive_title">Guarda tus llamadas en tu Drive</string>
+    <string name="onb_drive_body">Si quieres, toca Conectar Google Drive en Configuración, Almacenamiento. Tus llamadas se guardan en tu propio Drive, se siguen reproduciendo aunque liberes espacio y las recuperas en un teléfono nuevo.</string>
+    <string name="onb_modes_title">Tú eliges qué llamadas</string>
+    <string name="onb_modes_body">Elige qué llamadas se graban automáticamente: contactos, números fuera de tus contactos o números ocultos, entrantes o salientes. Graba cualquier otra llamada con el botón Grabar.</string>
+    <string name="onb_language_title">Transcripciones en tu idioma</string>
+    <string name="onb_language_body">Elige inglés, hebreo, alemán, ruso, árabe, hindi, indonesio, japonés, turco o 25 idiomas europeos. El modelo de voz se descarga una vez y funciona sin conexión.</string>
+
+    <string name="onb_demo_name">Miguel Torres</string>
+    <string name="onb_demo_contact">Lucía</string>
+    <string name="onb_demo_now">ahora</string>
+    <string name="onb_demo_line1">Hola, habla Sofía. Llamo por la fuga debajo del fregadero de mi cocina.</string>
+    <string name="onb_demo_line2">Hola, Sofía, habla Miguel. ¿Qué tan grave es?</string>
+    <string name="onb_demo_line3">Lleva tres días goteando.</string>
+    <string name="onb_demo_line4">Puedo ir el jueves a las diez de la mañana.</string>
+    <string name="onb_demo_sum_1">Miguel, el plomero, vendrá a arreglar la fuga debajo del fregadero de la cocina.</string>
+    <string name="onb_demo_sum_2">Visita: jueves 10:00, $950 con un tubo nuevo</string>
+    <string name="onb_demo_sum_3">Dirección: Calle Los Robles 12, departamento 5</string>
+</resources>

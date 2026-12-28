@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">Supprimer du téléphone</string>
+    <string name="drive_remove_copy_title">Supprimer du téléphone ?</string>
+    <string name="drive_remove_copy_text">L\'enregistrement reste dans votre Google Drive et se lit depuis Drive. La transcription et le résumé restent sur le téléphone.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">%d enregistrement supprimé du téléphone.</item>
+        <item quantity="many">%d enregistrements supprimés du téléphone.</item>
+        <item quantity="other">%d enregistrements supprimés du téléphone.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d enregistrement est resté sur le téléphone, car sa copie dans Google Drive n\'a pas pu être vérifiée.</item>
+        <item quantity="many">%d enregistrements sont restés sur le téléphone, car leurs copies dans Google Drive n\'ont pas pu être vérifiées.</item>
+        <item quantity="other">%d enregistrements sont restés sur le téléphone, car leurs copies dans Google Drive n\'ont pas pu être vérifiées.</item>
+    </plurals>
+</resources>

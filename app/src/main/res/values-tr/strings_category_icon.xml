@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_icon">Simge</string>
+    <string name="category_icon_none">Simge yok</string>
+    <string name="category_icon_number">Simge %1$d</string>
+    <string name="category_emoji">Veya bir emoji yazın</string>
+    <string name="category_color">Renk</string>
+    <string name="category_color_number">Renk %1$d</string>
+</resources>

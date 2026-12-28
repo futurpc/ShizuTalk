@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">AI खोज</string>
+    <string name="ai_search_hint">कॉल को उसके विषय से खोजता है, भले ही आपको शब्द याद न हों। सब कुछ आपके फ़ोन पर ही रहता है।</string>
+    <string name="ai_search_offer">कॉल को उसके विषय से खोजें, भले ही आपको शब्द याद न हों। यह %1$s का एक ही डाउनलोड है और सब कुछ आपके फ़ोन पर ही रहता है।</string>
+    <string name="ai_search_closest">सबसे मिलती-जुलती कॉल</string>
+    <string name="ai_search_failed">AI खोज अभी नहीं चल सकती</string>
+    <string name="ai_search_failed_text">एक मिनट बाद फिर से कोशिश करें।</string>
+    <string name="ai_search_busy_text">ShizuTalk अभी किसी कॉल, ट्रांसक्रिप्ट या सारांश में व्यस्त है। वह पूरा होने पर खोज अपने आप शुरू होगी।</string>
+    <string name="ai_search_memory_text">आपके फ़ोन में मेमोरी कम है। कुछ ऐप बंद करें, खोज अपने आप शुरू होगी।</string>
+    <string name="ai_search_model_text">AI खोज का मॉडल लोड नहीं हुआ। सेटिंग में AI खोज से उसे मिटाएँ और फिर से डाउनलोड करें।</string>
+    <string name="notif_downloading_search_model">AI खोज मॉडल डाउनलोड हो रहा है</string>
+    <string name="problem_download_search_model">AI खोज मॉडल डाउनलोड नहीं हुआ</string>
+    <string name="ai_search_model">AI खोज का मॉडल</string>
+    <string name="ai_search_model_note">AI खोज बंद करने पर मॉडल आपके फ़ोन पर ही रहता है। मॉडल मिटाने से जगह खाली होती है और आप उसे कभी भी फिर से डाउनलोड कर सकते हैं।</string>
+    <string name="ai_search_on">चालू</string>
+    <string name="ai_search_off">बंद</string>
+    <string name="ai_search_none">डाउनलोड नहीं किया गया</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">%2$d में से %1$d कॉल तैयार हो रही है</item>
+        <item quantity="other">%2$d में से %1$d कॉल तैयार हो रही हैं</item>
+    </plurals>
+    <string name="ai_search_all_dates">सभी तारीखों में खोजें</string>
+</resources>

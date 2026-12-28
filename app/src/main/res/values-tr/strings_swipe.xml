@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">Arama listesi</string>
+    <string name="swipe_right">Sağa kaydır</string>
+    <string name="swipe_left">Sola kaydır</string>
+    <string name="swipe_pin">Sabitle veya sabitlemeyi kaldır</string>
+    <string name="swipe_backup">Drive\'a yedekle</string>
+    <string name="swipe_backup_off">Google Drive yedeklemesi açıkken kullanılabilir</string>
+    <string name="swipe_off">Kapalı</string>
+    <string name="swipe_deleted">Arama çöp kutusuna taşındı</string>
+    <string name="undo">Geri al</string>
+</resources>

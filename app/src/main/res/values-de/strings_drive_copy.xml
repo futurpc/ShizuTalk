@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">Vom Smartphone entfernen</string>
+    <string name="drive_remove_copy_title">Vom Smartphone entfernen?</string>
+    <string name="drive_remove_copy_text">Die Aufnahme bleibt in deinem Google Drive und wird von dort abgespielt. Transkript und Zusammenfassung bleiben auf dem Smartphone.</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="one">%d Aufnahme vom Smartphone entfernt.</item>
+        <item quantity="other">%d Aufnahmen vom Smartphone entfernt.</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="one">%d Aufnahme blieb auf dem Smartphone, weil ihre Kopie in Google Drive nicht geprüft werden konnte.</item>
+        <item quantity="other">%d Aufnahmen blieben auf dem Smartphone, weil ihre Kopien in Google Drive nicht geprüft werden konnten.</item>
+    </plurals>
+</resources>

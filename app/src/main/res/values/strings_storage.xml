@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">Years</string>
+    <string name="auto_delete_unit">Unit</string>
+    <string name="storage_place_section">Location</string>
+    <string name="storage_place_title">Where recordings are kept</string>
+    <string name="storage_place_app">In ShizuTalk</string>
+    <string name="storage_place_app_hint">Private. Only ShizuTalk can open them.</string>
+    <string name="storage_place_app_summary">In ShizuTalk. Private. Only ShizuTalk can open them.</string>
+    <string name="storage_place_folder">In a folder you choose</string>
+    <string name="storage_place_folder_hint">Other apps that can open the folder can see and play them.</string>
+    <string name="storage_place_in_folder">In %1$s. Other apps that can open this folder can see and play them.</string>
+    <string name="storage_folder_unknown">your folder</string>
+    <string name="storage_change_folder">Choose another folder</string>
+    <string name="storage_change_folder_hint">New calls go there. Recordings already in %1$s stay there.</string>
+    <string name="storage_move_title">Move your recordings too?</string>
+    <plurals name="storage_move_text">
+        <item quantity="one">New calls will be saved in %1$s. You have %2$d recording in ShizuTalk. Move it there as well?</item>
+        <item quantity="other">New calls will be saved in %1$s. You have %2$d recordings in ShizuTalk. Move them there as well?</item>
+    </plurals>
+    <string name="storage_move_confirm">Move them</string>
+    <string name="storage_move_only_new">Only new calls</string>
+    <string name="storage_back_title">Bring recordings back?</string>
+    <plurals name="storage_back_text">
+        <item quantity="one">%2$d recording is in %1$s. Bring it back into ShizuTalk, or leave it there? ShizuTalk can still play it from the folder.</item>
+        <item quantity="other">%2$d recordings are in %1$s. Bring them back into ShizuTalk, or leave them there? ShizuTalk can still play them from the folder.</item>
+    </plurals>
+    <string name="storage_back_confirm">Bring them back</string>
+    <string name="storage_back_leave">Leave them there</string>
+    <string name="storage_moving_to_folder">Moving recordings to your folder, %1$d of %2$d</string>
+    <string name="storage_moving_to_app">Bringing recordings back, %1$d of %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="one">%d recording moved.</item>
+        <item quantity="other">%d recordings moved.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="one">%d couldn\'t be moved and stayed where it was.</item>
+        <item quantity="other">%d couldn\'t be moved and stayed where they were.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="one">Move the other %d recording here</item>
+        <item quantity="other">Move the other %d recordings here</item>
+    </plurals>
+    <string name="storage_move_rest_hint">Recorded before you chose the folder, so still in ShizuTalk.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="one">Bring %d recording back into ShizuTalk</item>
+        <item quantity="other">Bring %d recordings back into ShizuTalk</item>
+    </plurals>
+    <string name="storage_back_rest_hint">Still in your folder. ShizuTalk plays them from there.</string>
+    <string name="storage_audio_missing">The recording isn\'t in its folder anymore. It may have been moved or deleted in another app. The transcript and summary are kept.</string>
+    <string name="storage_audio_unreadable">The recording can\'t be opened. It may have been moved or deleted in another app.</string>
+</resources>

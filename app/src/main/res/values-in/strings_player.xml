@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">Pemutaran</string>
+    <string name="player_speed">Kecepatan</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">Lewati bagian hening</string>
+    <string name="player_split_sides">Tiap sisi di telinga terpisah</string>
+    <string name="player_split_sides_hint">Nonaktif: Anda mendengar kedua orang di kedua telinga. File yang disimpan tetap memisahkan kedua sisi, sehingga pemutar lain dapat memisahkannya.</string>
+    <string name="player_even_sides">Seimbangkan volume kedua sisi</string>
+    <string name="player_earpiece">Earpiece saat ponsel di telinga</string>
+    <string name="player_back">Mundur 10 detik</string>
+    <string name="player_forward">Maju 10 detik</string>
+    <string name="playback_channel">Pemutaran</string>
+</resources>

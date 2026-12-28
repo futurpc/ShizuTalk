@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">Yıl</string>
+    <string name="auto_delete_unit">Birim</string>
+    <string name="storage_place_section">Konum</string>
+    <string name="storage_place_title">Kayıtların saklandığı yer</string>
+    <string name="storage_place_app">ShizuTalk içinde</string>
+    <string name="storage_place_app_hint">Gizli. Onları yalnızca ShizuTalk açabilir.</string>
+    <string name="storage_place_app_summary">ShizuTalk içinde. Gizli. Onları yalnızca ShizuTalk açabilir.</string>
+    <string name="storage_place_folder">Seçtiğiniz bir klasörde</string>
+    <string name="storage_place_folder_hint">Klasörü açabilen diğer uygulamalar kayıtları görebilir ve oynatabilir.</string>
+    <string name="storage_place_in_folder">Konum: %1$s klasörü. Bu klasörü açabilen diğer uygulamalar kayıtları görebilir ve oynatabilir.</string>
+    <string name="storage_folder_unknown">kayıt</string>
+    <string name="storage_change_folder">Başka bir klasör seç</string>
+    <string name="storage_change_folder_hint">Yeni aramalar oraya kaydedilir. Şu anda %1$s klasöründe olan kayıtlar orada kalır.</string>
+    <string name="storage_move_title">Kayıtlarınız da taşınsın mı?</string>
+    <plurals name="storage_move_text">
+        <item quantity="one">Yeni aramalar %1$s klasörüne kaydedilecek. ShizuTalk\'ta %2$d kaydınız var. Onu da oraya taşımak ister misiniz?</item>
+        <item quantity="other">Yeni aramalar %1$s klasörüne kaydedilecek. ShizuTalk\'ta %2$d kaydınız var. Onları da oraya taşımak ister misiniz?</item>
+    </plurals>
+    <string name="storage_move_confirm">Taşı</string>
+    <string name="storage_move_only_new">Yalnızca yeniler</string>
+    <string name="storage_back_title">Kayıtlar geri getirilsin mi?</string>
+    <plurals name="storage_back_text">
+        <item quantity="one">%2$d kayıt %1$s klasöründe. ShizuTalk\'a geri getirilsin mi, yoksa orada mı kalsın? ShizuTalk onu klasörden oynatmaya devam edebilir.</item>
+        <item quantity="other">%2$d kayıt %1$s klasöründe. ShizuTalk\'a geri getirilsinler mi, yoksa orada mı kalsınlar? ShizuTalk onları klasörden oynatmaya devam edebilir.</item>
+    </plurals>
+    <string name="storage_back_confirm">Geri getir</string>
+    <string name="storage_back_leave">Orada bırak</string>
+    <string name="storage_moving_to_folder">Kayıtlar klasörünüze taşınıyor, %1$d / %2$d</string>
+    <string name="storage_moving_to_app">Kayıtlar geri getiriliyor, %1$d / %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="one">%d kayıt taşındı.</item>
+        <item quantity="other">%d kayıt taşındı.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="one">%d kayıt taşınamadı ve olduğu yerde kaldı.</item>
+        <item quantity="other">%d kayıt taşınamadı ve olduğu yerde kaldı.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="one">Kalan %d kaydı buraya taşı</item>
+        <item quantity="other">Kalan %d kaydı buraya taşı</item>
+    </plurals>
+    <string name="storage_move_rest_hint">Klasörü seçmeden önce kaydedildi, bu yüzden hâlâ ShizuTalk\'ta.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="one">%d kaydı ShizuTalk\'a geri getir</item>
+        <item quantity="other">%d kaydı ShizuTalk\'a geri getir</item>
+    </plurals>
+    <string name="storage_back_rest_hint">Hâlâ klasörünüzde. ShizuTalk onları oradan oynatır.</string>
+    <string name="storage_audio_missing">Kayıt artık klasöründe değil. Başka bir uygulamada taşınmış veya silinmiş olabilir. Transkript ve özet saklandı.</string>
+    <string name="storage_audio_unreadable">Kayıt açılamıyor. Başka bir uygulamada taşınmış veya silinmiş olabilir.</string>
+</resources>

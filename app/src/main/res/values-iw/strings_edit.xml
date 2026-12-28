@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">שיתוף קטע</string>
+    <string name="share_m4a">שיתוף כ-M4A</string>
+    <string name="trim">חיתוך</string>
+    <string name="clip_title">שיתוף קטע</string>
+    <string name="trim_title">חיתוך ההקלטה</string>
+    <string name="range_hint">אפשר לגרור את שני הקצוות, או להקיש על שורות כדי לבחור אותן.</string>
+    <string name="range_length">משך הקטע: %1$s</string>
+    <string name="range_lines">שורות</string>
+    <string name="range_preview">הפעלת הקטע הזה</string>
+    <string name="range_stop">עצירה</string>
+    <string name="clip_with_text">הוספת השורות האלה כטקסט</string>
+    <string name="clip_as_m4a">שיתוף כ-M4A</string>
+    <string name="clip_share">שיתוף הקטע</string>
+    <string name="clip_working">הקטע בהכנה</string>
+    <string name="trim_keep">השארת החלק הזה בלבד</string>
+    <string name="trim_remove">הסרת החלק הזה</string>
+    <string name="trim_keep_title">להשאיר רק את החלק הזה?</string>
+    <string name="trim_remove_title">להסיר את החלק הזה?</string>
+    <string name="trim_keep_text">כל מה שלפני %1$s ואחרי %2$s יימחק מההקלטה, והתמליל ייחתך בהתאם. אי אפשר לבטל את הפעולה הזו.</string>
+    <string name="trim_remove_text">הקטע מ-%1$s עד %2$s יימחק מההקלטה, התמליל ייחתך בהתאם והסיכום יימחק. אי אפשר לבטל את הפעולה הזו.</string>
+    <string name="trim_copy_note">העותק שבתיקייה שלך לא ישתנה.</string>
+    <string name="trim_keep_confirm">השארת החלק</string>
+    <string name="trim_remove_confirm">הסרה</string>
+    <string name="trim_working">מתבצע חיתוך</string>
+    <string name="edit_failed">הפעולה לא הצליחה, ולכן שום דבר לא השתנה.</string>
+    <string name="m4a_text">קובצי M4A אפשר להפעיל כמעט בכל טלפון או מחשב.</string>
+    <string name="m4a_together">שני הצדדים יחד</string>
+    <string name="m4a_separate">כל צד באוזן אחרת</string>
+    <string name="m4a_working">קובץ ה-M4A בהכנה</string>
+    <string name="m4a_share">שיתוף</string>
+    <string name="clip_text_header">%1$s, %2$s עד %3$s</string>
+</resources>

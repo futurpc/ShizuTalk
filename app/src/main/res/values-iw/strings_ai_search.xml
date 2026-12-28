@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">חיפוש AI</string>
+    <string name="ai_search_hint">מוצא שיחה לפי מה שדובר בה, גם כשלא זוכרים את המילים. הכול נשאר בטלפון. אפשר לכתוב כמו שמדברים, עם מי, מתי או כמה זמן: \"שיחה ארוכה עם אמא מהחודש שעבר על הרכב\".</string>
+    <string name="ai_search_offer">אפשר למצוא שיחה לפי מה שדובר בה, גם כשלא זוכרים את המילים. זו הורדה אחת של %1$s, והכול נשאר בטלפון.</string>
+    <string name="ai_search_closest">השיחות הכי קרובות</string>
+    <string name="ai_search_failed">חיפוש AI לא זמין כרגע</string>
+    <string name="ai_search_failed_text">כדאי לנסות שוב בעוד דקה.</string>
+    <string name="ai_search_busy_text">ShizuTalk באמצע שיחה, תמלול או סיכום. החיפוש יתחיל לבד כשזה יסתיים.</string>
+    <string name="ai_search_memory_text">הזיכרון בטלפון כמעט מלא. אפשר לסגור כמה אפליקציות והחיפוש יתחיל לבד.</string>
+    <string name="ai_search_model_text">המודל של חיפוש AI לא נטען. אפשר למחוק אותו בהגדרות, בחיפוש AI, ולהוריד שוב.</string>
+    <string name="notif_downloading_search_model">מתבצעת הורדה של מודל חיפוש ה-AI</string>
+    <string name="problem_download_search_model">ההורדה של מודל חיפוש ה-AI נכשלה</string>
+    <string name="ai_search_model">המודל של חיפוש ה-AI</string>
+    <string name="ai_search_model_note">כשמכבים את חיפוש ה-AI המודל נשאר בטלפון. מחיקת המודל מפנה את המקום, ואפשר להוריד אותו שוב מתי שרוצים.</string>
+    <string name="ai_search_on">פועל</string>
+    <string name="ai_search_off">כבוי</string>
+    <string name="ai_search_none">לא הורד</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">בהכנה: %1$d מתוך %2$d שיחה</item>
+        <item quantity="two">בהכנה: %1$d מתוך %2$d שיחות</item>
+        <item quantity="other">בהכנה: %1$d מתוך %2$d שיחות</item>
+    </plurals>
+    <string name="ai_search_all_dates">חיפוש בכל התאריכים</string>
+</resources>

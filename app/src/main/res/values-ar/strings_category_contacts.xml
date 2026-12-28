@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">القواعد</string>
+    <string name="category_rules_text">تُضاف المكالمات الجديدة التي تطابق إحدى هذه القواعد إلى هذه الفئة تلقائيًا.</string>
+    <string name="category_rule_contacts">تكفي جهة واحدة من جهات الاتصال هذه.</string>
+    <string name="category_rule_only_contacts">تكفي جهة واحدة من جهات الاتصال هذه. في القاعدة التي تضم جهات اتصال فقط، يمكن أن تكون كل جهة اتصال في فئة واحدة فقط.</string>
+    <string name="category_rule_remove_title">هل تريد إزالة هذه القاعدة؟</string>
+    <string name="category_add_rule">إضافة قاعدة</string>
+    <string name="category_rule_new">قاعدة جديدة</string>
+    <string name="category_rule_edit">تعديل القاعدة</string>
+    <string name="category_rule_text">يجب أن تطابق المكالمة كل ما تحدده هنا.</string>
+    <string name="category_rule_words">كلمات قيلت في المكالمة</string>
+    <string name="category_rule_words_hint">افصل بين الكلمات بفواصل. تكفي كلمة واحدة منها. يتم التحقق منها عندما يصبح النص جاهزًا.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="zero">إضافة %d مكالمة سابقة</item>
+        <item quantity="one">إضافة %d مكالمة سابقة</item>
+        <item quantity="two">إضافة %d مكالمتين سابقتين</item>
+        <item quantity="few">إضافة %d مكالمات سابقة</item>
+        <item quantity="many">إضافة %d مكالمة سابقة</item>
+        <item quantity="other">إضافة %d مكالمة سابقة</item>
+    </plurals>
+    <string name="category_rule_apps">الهاتف أو التطبيق</string>
+    <string name="category_rule_phone">المكالمات الهاتفية</string>
+</resources>

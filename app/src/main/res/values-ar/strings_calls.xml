@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">يجب إكمال الإعداد لتسجيل المكالمات</string>
+    <string name="warning_shizuku_missing">Shizuku غير مثبّت، لذا لا يتم تسجيل المكالمات</string>
+    <string name="warning_shizuku_stopped">Shizuku لا يعمل، لذا لا يتم تسجيل المكالمات</string>
+    <string name="warning_shizuku">هناك مشكلة في Shizuku، لذا لا يتم تسجيل المكالمات</string>
+    <string name="warning_permission">هناك إذن مفقود، لذا لا يتم تسجيل المكالمات</string>
+    <string name="warning_speech">لا يتم تحويل المكالمات إلى نص إلا بعد تنزيل نموذج الكلام (%1$s)</string>
+    <string name="warning_action_setup">إعداد</string>
+    <string name="warning_action_fix">إصلاح</string>
+    <string name="warning_action_download">تنزيل</string>
+    <string name="category_all">الكل</string>
+    <string name="category_empty_title">لا توجد مكالمات في %1$s بعد</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">Telusuri setelan</string>
+    <string name="settings_search_recent">Penelusuran terbaru</string>
+    <string name="settings_search_start">Temukan setelan</string>
+    <string name="settings_search_start_text">Telusuri berdasarkan nama setelan atau fungsinya.</string>
+    <string name="settings_search_none">Tidak ada setelan yang cocok</string>
+    <string name="settings_search_none_text">Coba kata lain.</string>
+</resources>

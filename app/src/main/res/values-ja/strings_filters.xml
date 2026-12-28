@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filter_pinned">ピン留め</string>
+    <string name="filter_empty_incoming">着信はまだありません</string>
+    <string name="filter_empty_outgoing">発信はまだありません</string>
+    <string name="filter_empty_pinned">ピン留めした通話はまだありません</string>
+    <string name="filter_empty_pinned_text">通話を長押しして「ピン留め」を選ぶと、ここに表示されます。</string>
+</resources>

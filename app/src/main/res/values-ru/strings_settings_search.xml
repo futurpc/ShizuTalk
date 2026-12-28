@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">Поиск по настройкам</string>
+    <string name="settings_search_recent">Недавние запросы</string>
+    <string name="settings_search_start">Найдите настройку</string>
+    <string name="settings_search_start_text">Ищите по названию настройки или по тому, что она делает.</string>
+    <string name="settings_search_none">Нет подходящих настроек</string>
+    <string name="settings_search_none_text">Попробуйте другое слово.</string>
+</resources>

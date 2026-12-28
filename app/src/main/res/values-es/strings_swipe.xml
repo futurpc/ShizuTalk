@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">Lista de llamadas</string>
+    <string name="swipe_right">Deslizar a la derecha</string>
+    <string name="swipe_left">Deslizar a la izquierda</string>
+    <string name="swipe_pin">Fijar o no fijar</string>
+    <string name="swipe_backup">Hacer copia en Drive</string>
+    <string name="swipe_backup_off">Disponible cuando la copia en Google Drive está activada</string>
+    <string name="swipe_off">Desactivado</string>
+    <string name="swipe_deleted">Llamada movida a la papelera</string>
+    <string name="undo">Deshacer</string>
+</resources>

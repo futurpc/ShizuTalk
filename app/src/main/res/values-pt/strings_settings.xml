@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">Armazenamento</string>
+    <string name="section_privacy_security">Privacidade e segurança</string>
+    <string name="section_setup">Shizuku e configuração</string>
+    <string name="settings_audio">Áudio e vibração</string>
+    <string name="settings_recordings">Gravações</string>
+    <string name="settings_more">Mais</string>
+    <string name="settings_good_to_know">Bom saber</string>
+    <string name="settings_after_each_call">Depois de cada ligação</string>
+    <string name="settings_when_you_ask">Quando você pedir</string>
+
+    <string name="storage_used">Espaço usado</string>
+    <string name="bin_open">Abrir a lixeira</string>
+    <string name="storage_summary_used">%1$s usados</string>
+    <string name="storage_summary_delete">Excluídas %1$s</string>
+    <string name="storage_summary_keep">Sem exclusão automática</string>
+
+    <string name="language_packs_note">As ligações são transcritas com o modelo selecionado. Exclua os que você não usa para liberar espaço.</string>
+    <string name="pack_multilingual_short">Multilíngue</string>
+    <string name="transcripts_summary_missing">%1$s, não baixado</string>
+
+    <string name="summaries_summary_needs_model">Falta o modelo de resumo</string>
+
+    <string name="notify_about">Notificar sobre</string>
+    <string name="notify_summary_one">Uma por ligação</string>
+    <string name="notify_summary_each">Uma por etapa</string>
+    <string name="notify_summary_all">Todas ativadas</string>
+    <string name="notify_summary_none">Todas desativadas</string>
+    <string name="notify_summary_some">Ativadas: %1$d de %2$d</string>
+
+    <string name="privacy_summary_lock_off">Bloqueio desativado</string>
+    <string name="privacy_summary_lock_now">Bloqueia imediatamente</string>
+    <string name="privacy_summary_lock_1m">Bloqueia após 1 minuto</string>
+    <string name="privacy_summary_lock_5m">Bloqueia após 5 minutos</string>
+    <string name="privacy_summary_hidden">Oculto nos recentes</string>
+
+    <string name="setup_open">Etapas da configuração</string>
+    <plurals name="setup_open_hint">
+        <item quantity="one">%1$d de %2$d etapa concluída. Permissões, bateria e modelo de voz.</item>
+        <item quantity="many">%1$d de %2$d etapas concluídas. Permissões, bateria e modelo de voz.</item>
+        <item quantity="other">%1$d de %2$d etapas concluídas. Permissões, bateria e modelo de voz.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku em execução</string>
+    <string name="setup_summary_no_permission">Shizuku sem permissão</string>
+    <string name="setup_summary_not_running">Shizuku parado</string>
+    <string name="setup_summary_not_installed">Shizuku não instalado</string>
+    <string name="setup_summary_too_old">Atualize o Shizuku</string>
+    <string name="setup_summary_done">Configuração concluída</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="one">%1$d de %2$d etapa concluída</item>
+        <item quantity="many">%1$d de %2$d etapas concluídas</item>
+        <item quantity="other">%1$d de %2$d etapas concluídas</item>
+    </plurals>
+
+    <string name="about_summary_version">Versão %1$s</string>
+    <string name="about_summary_update">Atualização disponível</string>
+</resources>

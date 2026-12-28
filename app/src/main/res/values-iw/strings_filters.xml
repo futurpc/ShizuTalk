@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="filter_pinned">מוצמדות</string>
+    <string name="filter_empty_incoming">עדיין אין שיחות נכנסות</string>
+    <string name="filter_empty_outgoing">עדיין אין שיחות יוצאות</string>
+    <string name="filter_empty_pinned">עדיין אין שיחות מוצמדות</string>
+    <string name="filter_empty_pinned_text">כדי להשאיר כאן שיחות, צריך ללחוץ עליהן לחיצה ארוכה ולבחור \"הצמדה\".</string>
+</resources>

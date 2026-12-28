@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">مشاركة مقطع</string>
+    <string name="share_m4a">مشاركة بتنسيق M4A</string>
+    <string name="trim">قص</string>
+    <string name="clip_title">مشاركة مقطع</string>
+    <string name="trim_title">قص التسجيل</string>
+    <string name="range_hint">يمكنك سحب الطرفين، أو النقر على الأسطر لتحديدها.</string>
+    <string name="range_length">تم تحديد %1$s</string>
+    <string name="range_lines">الأسطر</string>
+    <string name="range_preview">تشغيل هذا الجزء</string>
+    <string name="range_stop">إيقاف</string>
+    <string name="clip_with_text">إضافة هذه الأسطر كنص</string>
+    <string name="clip_as_m4a">مشاركة بتنسيق M4A</string>
+    <string name="clip_share">مشاركة المقطع</string>
+    <string name="clip_working">جارٍ إنشاء المقطع</string>
+    <string name="trim_keep">الاحتفاظ بهذا الجزء فقط</string>
+    <string name="trim_remove">إزالة هذا الجزء</string>
+    <string name="trim_keep_title">الاحتفاظ بهذا الجزء فقط؟</string>
+    <string name="trim_remove_title">إزالة هذا الجزء؟</string>
+    <string name="trim_keep_text">سيتم حذف كل ما قبل %1$s وبعد %2$s من التسجيل، وسيتم قص النص ليتطابق معه. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="trim_remove_text">سيتم حذف الجزء من %1$s إلى %2$s من التسجيل، وقص النص ليتطابق معه، ومسح الملخّص. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="trim_copy_note">لن تتغيّر النسخة الموجودة في مجلدك.</string>
+    <string name="trim_keep_confirm">الاحتفاظ فقط</string>
+    <string name="trim_remove_confirm">إزالة</string>
+    <string name="trim_working">جارٍ القص</string>
+    <string name="edit_failed">لم تنجح العملية، لذا لم يتغيّر أي شيء.</string>
+    <string name="m4a_text">يعمل تنسيق M4A على أي هاتف أو كمبيوتر تقريبًا.</string>
+    <string name="m4a_together">الطرفان معًا</string>
+    <string name="m4a_separate">كل طرف في أذن منفصلة</string>
+    <string name="m4a_working">جارٍ إنشاء ملف M4A</string>
+    <string name="m4a_share">مشاركة</string>
+    <string name="clip_text_header">%1$s، من %2$s إلى %3$s</string>
+</resources>

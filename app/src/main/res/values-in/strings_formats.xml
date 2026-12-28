@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">Dapat diputar di ponsel, komputer, atau mobil apa pun. Ukuran file lebih besar, dan setiap panggilan memerlukan beberapa detik lebih lama untuk disimpan.</string>
+    <string name="share_mixing">Menggabungkan kedua sisi untuk dibagikan…</string>
+    <string name="convert_menu">Konversi ke…</string>
+    <string name="convert_short">Konversi</string>
+    <string name="convert_title_one">Konversi rekaman</string>
+    <plurals name="convert_title_many">
+        <item quantity="other">Konversi %d rekaman</item>
+    </plurals>
+    <string name="convert_text">Rekaman akan diganti dengan salinan dalam format baru. Transkrip, ringkasan, dan deskripsi tetap ada.</string>
+    <string name="convert_same">Sudah dalam format ini.</string>
+    <string name="convert_default">Panggilan baru disimpan sebagai %1$s. Anda dapat mengubahnya di %2$s.</string>
+    <string name="convert_action">Konversi</string>
+    <string name="convert_working">Mengonversi %1$d dari %2$d</string>
+    <string name="convert_background">Anda dapat menutup ini. Prosesnya tetap berjalan di latar belakang.</string>
+    <plurals name="convert_done">
+        <item quantity="other">%1$d rekaman dikonversi ke %2$s.</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="other">%d rekaman tidak dapat dikonversi.</item>
+    </plurals>
+    <string name="convert_hide">Sembunyikan</string>
+    <string name="import_section">Impor</string>
+    <string name="import_title">Impor rekaman</string>
+    <string name="import_hint">File audio dari ponsel ini, seperti MP3, M4A, OGG, WAV, atau AMR. File akan disalin ke ShizuTalk, dan dibuatkan transkrip jika transkrip aktif.</string>
+    <string name="import_working">Mengimpor %1$d dari %2$d</string>
+    <plurals name="import_done">
+        <item quantity="other">%d rekaman diimpor</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="other">%d sudah pernah diimpor</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="other">%d berukuran lebih dari 2 GB</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="other">%d tidak dapat dibaca</item>
+    </plurals>
+    <string name="import_ok">Oke</string>
+    <string name="import_label">Rekaman yang diimpor</string>
+    <string name="share_too_many">Terlalu banyak panggilan untuk dibagikan sekaligus. Pilih lebih sedikit, lalu coba lagi.</string>
+</resources>

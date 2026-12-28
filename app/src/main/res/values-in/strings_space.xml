@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_transcript_models">Model transkrip</string>
+    <string name="space_summary_models">Model ringkasan</string>
+    <string name="space_other">Aplikasi dan file lainnya</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">Überspringen</string>
+    <string name="onb_next">Weiter</string>
+    <string name="onb_get_started">Los geht\'s</string>
+    <string name="onb_progress">%1$d von %2$d</string>
+
+    <string name="onb_record_title">Beide Seiten jedes Anrufs</string>
+    <string name="onb_record_body">Die Aufnahme beginnt, wenn ein Anruf verbunden wird, und endet mit dem Anruf. Deine Stimme und die andere Seite werden getrennt gespeichert.</string>
+    <string name="onb_transcript_title">Wer was gesagt hat, schriftlich</string>
+    <string name="onb_transcript_body">Nach dem Anruf wird jede Seite offline auf deinem Smartphone transkribiert. Tippe auf eine Zeile, um diesen Moment zu hören.</string>
+    <string name="onb_summary_title">Das Wichtigste ohne erneutes Anhören</string>
+    <string name="onb_summary_body">Auf Pixel 9 und neuer fasst Gemini Nano jeden Anruf in einer Zeile mit den wichtigsten Details zusammen, direkt auf deinem Smartphone.</string>
+    <string name="onb_drive_title">Deine Anrufe in deinem Drive</string>
+    <string name="onb_drive_body">Wenn du möchtest, tippe unter Einstellungen, Speicher auf „Google Drive verbinden“. Deine Anrufe werden in deinem eigenen Drive gesichert, bleiben abspielbar, wenn du Platz freigibst, und kommen aufs neue Smartphone mit.</string>
+    <string name="onb_modes_title">Du entscheidest, welche Anrufe</string>
+    <string name="onb_modes_body">Wähle, welche Anrufe automatisch aufgenommen werden: Kontakte, Nummern, die nicht in deinen Kontakten sind, oder unterdrückte Nummern, eingehend oder ausgehend. Jeden anderen Anruf nimmst du mit der Taste „Aufnehmen“ auf.</string>
+    <string name="onb_language_title">Transkripte in deiner Sprache</string>
+    <string name="onb_language_body">Wähle Englisch, Hebräisch, Deutsch, Russisch, Arabisch, Hindi, Indonesisch, Japanisch, Türkisch oder 25 europäische Sprachen. Das Sprachmodell wird einmal heruntergeladen und funktioniert offline.</string>
+
+    <string name="onb_demo_name">Jonas Becker</string>
+    <string name="onb_demo_contact">Lena</string>
+    <string name="onb_demo_now">jetzt</string>
+    <string name="onb_demo_line1">Hallo, hier ist Julia. Ich rufe wegen des Lecks unter meiner Küchenspüle an.</string>
+    <string name="onb_demo_line2">Hallo Julia, hier ist Jonas. Wie schlimm ist es?</string>
+    <string name="onb_demo_line3">Es tropft schon seit drei Tagen.</string>
+    <string name="onb_demo_line4">Ich kann am Donnerstag um zehn Uhr vormittags kommen.</string>
+    <string name="onb_demo_sum_1">Klempner Jonas kommt und repariert das Leck unter der Küchenspüle.</string>
+    <string name="onb_demo_sum_2">Termin: Donnerstag, 10:00 Uhr, 120 € mit neuem Rohr</string>
+    <string name="onb_demo_sum_3">Adresse: Eichenstraße 12, Wohnung 5</string>
+</resources>

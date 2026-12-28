@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">Playback</string>
+    <string name="player_speed">Speed</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">Skip silence</string>
+    <string name="player_split_sides">Keep each side in its own ear</string>
+    <string name="player_split_sides_hint">Off: you hear both people in both ears. Saved files keep the sides apart, so other players split them.</string>
+    <string name="player_even_sides">Even out the two sides</string>
+    <string name="player_earpiece">Earpiece when held to your ear</string>
+    <string name="player_back">Back 10 seconds</string>
+    <string name="player_forward">Forward 10 seconds</string>
+    <string name="playback_channel">Playback</string>
+</resources>

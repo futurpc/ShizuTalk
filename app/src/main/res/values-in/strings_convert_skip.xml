@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive">
+        <item quantity="other">%d rekaman hanya ada di Google Drive. Download ke ponsel terlebih dahulu untuk mengonversinya.</item>
+    </plurals>
+    <plurals name="convert_skip_gone">
+        <item quantity="other">%d rekaman tidak lagi memiliki audio di ponsel ini, jadi tidak dapat dikonversi.</item>
+    </plurals>
+</resources>

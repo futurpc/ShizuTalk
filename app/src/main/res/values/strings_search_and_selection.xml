@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">Category</string>
+    <string name="selection_backup">Back up</string>
+    <string name="selection_download">Download</string>
+    <string name="selection_more">More</string>
+    <string name="search_open">Search</string>
+    <string name="search_hint">Search calls and transcripts</string>
+    <string name="search_clear">Clear</string>
+    <string name="search_close">Close search</string>
+    <string name="search_start_title">Search everything</string>
+    <string name="search_start_text">Names, numbers, descriptions, summaries and every word said in your calls.</string>
+    <string name="search_none">No calls match</string>
+    <string name="search_none_text">Try fewer words or clear a filter.</string>
+    <plurals name="search_count">
+        <item quantity="one">%d call</item>
+        <item quantity="other">%d calls</item>
+    </plurals>
+    <string name="filter_contact">Contact</string>
+    <string name="filter_length">Length</string>
+    <string name="filter_date">Date</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_direction">Direction</string>
+    <string name="filter_clear_all">Clear filters</string>
+    <string name="filter_incoming">Incoming</string>
+    <string name="filter_outgoing">Outgoing</string>
+    <string name="filter_any">Any</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_length_title">Call length</string>
+    <string name="filter_length_range">%1$s to %2$s</string>
+    <string name="filter_length_over">Over %1$s</string>
+    <string name="filter_length_under">Under %1$s</string>
+    <plurals name="filter_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ min</string>
+    <string name="filter_date_range">%1$s to %2$s</string>
+    <string name="match_transcript">%1$s at %2$s</string>
+    <string name="match_transcript_at">In the transcript at %1$s</string>
+    <string name="match_summary">In the summary</string>
+    <string name="match_description">In the description</string>
+    <string name="match_category">Category</string>
+    <string name="match_name">Name</string>
+    <string name="match_number">Number</string>
+    <string name="row_own_note">Has your own note</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="one">Also delete the pinned call?</item>
+        <item quantity="other">Also delete %d pinned calls?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="one">You selected %d call.</item>
+        <item quantity="other">You selected %d calls.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="one">%d of them is pinned.</item>
+        <item quantity="other">%d of them are pinned.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="one">This call is pinned.</item>
+        <item quantity="other">All %d calls are pinned.</item>
+    </plurals>
+    <string name="delete_pinned_keep">Keep pinned</string>
+    <string name="delete_pinned_all">Delete all</string>
+</resources>

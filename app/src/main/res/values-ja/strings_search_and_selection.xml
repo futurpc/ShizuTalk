@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">カテゴリ</string>
+    <string name="selection_backup">バックアップ</string>
+    <string name="selection_download">ダウンロード</string>
+    <string name="selection_more">その他</string>
+    <string name="search_open">検索</string>
+    <string name="search_hint">通話と文字起こしを検索</string>
+    <string name="search_clear">クリア</string>
+    <string name="search_close">検索を閉じる</string>
+    <string name="search_start_title">すべてを検索</string>
+    <string name="search_start_text">名前、番号、説明、要約、そして通話で話されたすべての言葉を検索できます。</string>
+    <string name="search_none">一致する通話はありません</string>
+    <string name="search_none_text">語句を減らすか、フィルタを解除してみてください。</string>
+    <plurals name="search_count">
+        <item quantity="other">%d 件の通話</item>
+    </plurals>
+    <string name="filter_contact">連絡先</string>
+    <string name="filter_length">長さ</string>
+    <string name="filter_date">日付</string>
+    <string name="filter_category">カテゴリ</string>
+    <string name="filter_direction">発着信</string>
+    <string name="filter_clear_all">フィルタをクリア</string>
+    <string name="filter_incoming">着信</string>
+    <string name="filter_outgoing">発信</string>
+    <string name="filter_any">指定なし</string>
+    <string name="filter_apply">適用</string>
+    <string name="filter_length_title">通話の長さ</string>
+    <string name="filter_length_range">%1$s～%2$s</string>
+    <string name="filter_length_over">%1$s以上</string>
+    <string name="filter_length_under">%1$s未満</string>
+    <plurals name="filter_minutes">
+        <item quantity="other">%d 分</item>
+    </plurals>
+    <string name="filter_minutes_open">60 分以上</string>
+    <string name="filter_date_range">%1$s～%2$s</string>
+    <string name="match_transcript">%1$s（%2$s）</string>
+    <string name="match_transcript_at">文字起こし（%1$s）</string>
+    <string name="match_summary">要約内</string>
+    <string name="match_description">説明内</string>
+    <string name="match_category">カテゴリ</string>
+    <string name="match_name">名前</string>
+    <string name="match_number">番号</string>
+    <string name="row_own_note">自分のメモあり</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="other">ピン留めした %d 件の通話も削除しますか？</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="other">%d 件の通話を選択しました。</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="other">そのうち %d 件はピン留めされています。</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="other">選択した %d 件の通話はピン留めされています。</item>
+    </plurals>
+    <string name="delete_pinned_keep">ピン留めは残す</string>
+    <string name="delete_pinned_all">すべて削除</string>
+</resources>

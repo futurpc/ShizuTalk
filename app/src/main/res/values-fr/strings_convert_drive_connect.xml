@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="one">%d enregistrement est uniquement dans Google Drive. Connectez Google Drive dans les paramètres pour le télécharger, puis le convertir.</item>
+        <item quantity="many">%d enregistrements sont uniquement dans Google Drive. Connectez Google Drive dans les paramètres pour les télécharger, puis les convertir.</item>
+        <item quantity="other">%d enregistrements sont uniquement dans Google Drive. Connectez Google Drive dans les paramètres pour les télécharger, puis les convertir.</item>
+    </plurals>
+</resources>

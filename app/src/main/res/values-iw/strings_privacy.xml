@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">נעילת האפליקציה</string>
+    <string name="lock_hint">כדי לפתוח את ShizuTalk יידרשו טביעת אצבע, זיהוי פנים או נעילת המסך. ההתראות יפסיקו להציג מי התקשר ומה נאמר.</string>
+    <string name="lock_unavailable">קודם צריך להגדיר נעילת מסך בטלפון.</string>
+    <string name="lock_after">נעילה אחרי</string>
+    <string name="lock_after_now">מיד</string>
+    <string name="lock_after_1m">דקה ברקע</string>
+    <string name="lock_after_5m">5 דקות ברקע</string>
+    <string name="hide_recents">הסתרה מהאפליקציות האחרונות</string>
+    <string name="hide_recents_hint">התצוגה המקדימה באפליקציות האחרונות תהיה ריקה. זה גם חוסם צילומי מסך של ShizuTalk.</string>
+    <string name="lock_prompt_title">ביטול הנעילה של ShizuTalk</string>
+    <string name="lock_screen_title">ShizuTalk נעול</string>
+    <string name="lock_screen_text">השיחות ממשיכות להיות מוקלטות גם כשהאפליקציה נעולה.</string>
+    <string name="lock_unlock">ביטול נעילה</string>
+    <string name="lock_notification_text">יש שיחה מוכנה. כדי לראות אותה, צריך לבטל את הנעילה של ShizuTalk.</string>
+</resources>

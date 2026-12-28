@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">Yapay zekayla arama</string>
+    <string name="ai_search_hint">Kelimeleri hatırlamasanız bile bir aramayı konusuna göre bulur. Her şey telefonunuzda kalır.</string>
+    <string name="ai_search_offer">Kelimeleri hatırlamasanız bile bir aramayı konusuna göre bulun. %1$s boyutunda tek bir indirme yeterlidir ve her şey telefonunuzda kalır.</string>
+    <string name="ai_search_closest">En yakın aramalar</string>
+    <string name="ai_search_failed">Yapay zekayla arama şu anda çalışamıyor</string>
+    <string name="ai_search_failed_text">Bir dakika sonra tekrar deneyin.</string>
+    <string name="ai_search_busy_text">ShizuTalk bir arama, transkript veya özetle meşgul. Bitince arama kendiliğinden başlar.</string>
+    <string name="ai_search_memory_text">Telefonunuzun belleği az. Birkaç uygulamayı kapatın, arama kendiliğinden başlar.</string>
+    <string name="ai_search_model_text">Yapay zekayla arama modeli yüklenemedi. Ayarlar\'da Yapay zekayla arama bölümünden silip yeniden indirin.</string>
+    <string name="notif_downloading_search_model">Yapay zekayla arama modeli indiriliyor</string>
+    <string name="problem_download_search_model">Yapay zekayla arama modeli indirilemedi</string>
+    <string name="ai_search_model">Yapay zekayla arama modeli</string>
+    <string name="ai_search_model_note">Yapay zekayla aramayı kapatırsanız model telefonunuzda kalır. Modeli silerseniz yer açılır ve istediğiniz zaman yeniden indirebilirsiniz.</string>
+    <string name="ai_search_on">Açık</string>
+    <string name="ai_search_off">Kapalı</string>
+    <string name="ai_search_none">İndirilmedi</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">%1$d/%2$d arama hazırlanıyor</item>
+        <item quantity="other">%1$d/%2$d arama hazırlanıyor</item>
+    </plurals>
+    <string name="ai_search_all_dates">Tüm tarihlerde ara</string>
+</resources>

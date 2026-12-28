@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">सारांश अपडेट करें</string>
+    <string name="summary_outdated">यह सारांश बनने के बाद आपने ट्रांसक्रिप्ट में बदलाव किया है।</string>
+    <string name="add_description">विवरण जोड़ें</string>
+    <string name="section_appearance">दिखावट</string>
+    <string name="appearance_theme">थीम</string>
+    <string name="theme_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_system_hint">आपके फ़ोन की गहरे रंग वाली थीम की सेटिंग के हिसाब से बदलती है।</string>
+    <string name="theme_fixed_hint">आपके फ़ोन की सेटिंग चाहे जो भी हो, ShizuTalk यही थीम रखता है।</string>
+    <string name="appearance_dynamic">वॉलपेपर के रंग</string>
+    <string name="appearance_dynamic_hint">ShizuTalk के टील रंग के बजाय अपने फ़ोन के रंग इस्तेमाल करें।</string>
+    <string name="appearance_summary_dynamic">%1$s · वॉलपेपर के रंग</string>
+    <string name="app_language">भाषा</string>
+    <string name="language_system">सिस्टम की भाषा</string>
+    <string name="transcript_edit">बदलाव करें</string>
+    <string name="transcript_edit_done">हो गया</string>
+    <string name="transcript_edit_hint">किसी लाइन को ठीक करने के लिए उस पर टैप करें, या नई लाइन जोड़ने के लिए + पर टैप करें।</string>
+    <string name="transcript_edit_tip">कोई शब्द गलत है? किसी भी लाइन को ठीक करने के लिए \"बदलाव करें\" पर टैप करें। इसके बाद सारांश आपके सुधार का इस्तेमाल कर सकता है।</string>
+    <string name="transcript_edit_tip_dismiss">टिप हटाएं</string>
+</resources>

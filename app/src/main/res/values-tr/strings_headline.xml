@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_description">Açıklamayı düzenle</string>
+    <string name="description">Açıklama</string>
+    <string name="description_hint">Özetten sonra bir açıklama yazılması için boş bırakın.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_icon">Ikon</string>
+    <string name="category_icon_none">Tanpa ikon</string>
+    <string name="category_icon_number">Ikon %1$d</string>
+    <string name="category_emoji">Atau ketik emoji</string>
+    <string name="category_color">Warna</string>
+    <string name="category_color_number">Warna %1$d</string>
+</resources>

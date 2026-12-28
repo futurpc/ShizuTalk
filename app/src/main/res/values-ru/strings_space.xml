@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="space_transcript_models">Модели расшифровки</string>
+    <string name="space_summary_models">Модели сводок</string>
+    <string name="space_other">Приложение и другие файлы</string>
+</resources>

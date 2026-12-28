@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">تخطّي</string>
+    <string name="onb_next">التالي</string>
+    <string name="onb_get_started">البدء</string>
+    <string name="onb_progress">%1$d من %2$d</string>
+
+    <string name="onb_record_title">طرفا كل مكالمة</string>
+    <string name="onb_record_body">يبدأ التسجيل عند اتصال المكالمة ويتوقف عند انتهائها. يتم حفظ صوتك وصوت الطرف الآخر بشكل منفصل.</string>
+    <string name="onb_transcript_title">من قال ماذا، مكتوبًا</string>
+    <string name="onb_transcript_body">بعد المكالمة، يتم تحويل كلام كل طرف إلى نص على هاتفك بدون إنترنت. يمكنك النقر على أي سطر لسماع تلك اللحظة.</string>
+    <string name="onb_summary_title">الخلاصة بدون إعادة الاستماع</string>
+    <string name="onb_summary_body">على Pixel 9 والأحدث، يلخّص Gemini Nano كل مكالمة في سطر واحد مع أهم التفاصيل، مباشرةً على هاتفك.</string>
+    <string name="onb_drive_title">احتفظ بمكالماتك في Drive الخاص بك</string>
+    <string name="onb_drive_body">إذا أردت، افتح الإعدادات ثم مساحة التخزين وانقر على \"ربط Google Drive\". تُحفظ نسخة احتياطية من مكالماتك في Drive الخاص بك، وتبقى قابلة للتشغيل بعد إخلاء المساحة، وتعود إليك على هاتف جديد.</string>
+    <string name="onb_modes_title">اختيار المكالمات بيدك</string>
+    <string name="onb_modes_body">يمكنك اختيار المكالمات التي تُسجَّل تلقائيًا: جهات الاتصال، أو الأرقام غير المحفوظة في جهات الاتصال، أو الأرقام المخفية، الواردة أو الصادرة. ويمكنك تسجيل أي مكالمة أخرى باستخدام زر \"تسجيل\".</string>
+    <string name="onb_language_title">النصوص بلغتك</string>
+    <string name="onb_language_body">يمكنك اختيار الإنجليزية أو العبرية أو الألمانية أو الروسية أو العربية أو الهندية أو الإندونيسية أو اليابانية أو التركية أو 25 لغة أوروبية. يتم تنزيل نموذج الكلام مرة واحدة ويعمل بدون إنترنت.</string>
+
+    <string name="onb_demo_name">كريم حداد</string>
+    <string name="onb_demo_contact">دينا</string>
+    <string name="onb_demo_now">الآن</string>
+    <string name="onb_demo_line1">مرحبًا، معك سارة. أتصل بخصوص التسريب تحت حوض المطبخ.</string>
+    <string name="onb_demo_line2">أهلًا سارة، معك كريم. ما مدى سوء التسريب؟</string>
+    <string name="onb_demo_line3">الماء يقطر منذ ثلاثة أيام.</string>
+    <string name="onb_demo_line4">يمكنني الحضور يوم الخميس الساعة العاشرة صباحًا.</string>
+    <string name="onb_demo_sum_1">سيحضر كريم السبّاك لإصلاح التسريب تحت حوض المطبخ.</string>
+    <string name="onb_demo_sum_2">الزيارة: الخميس 10:00، 450 ريالًا مع أنبوب جديد</string>
+    <string name="onb_demo_sum_3">العنوان: شارع الزيتون 12، شقة 5</string>
+</resources>

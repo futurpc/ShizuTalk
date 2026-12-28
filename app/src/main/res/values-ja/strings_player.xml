@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">再生</string>
+    <string name="player_speed">速度</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">無音部分をスキップ</string>
+    <string name="player_split_sides">双方を左右の耳に分ける</string>
+    <string name="player_split_sides_hint">オフ: 両方の耳で 2 人の声が聞こえます。保存されたファイルでは双方が分かれたままなので、他のプレーヤーでは左右に分かれて聞こえます。</string>
+    <string name="player_even_sides">双方の音量をそろえる</string>
+    <string name="player_earpiece">耳に当てたら受話口で再生</string>
+    <string name="player_back">10 秒戻る</string>
+    <string name="player_forward">10 秒進む</string>
+    <string name="playback_channel">再生</string>
+</resources>

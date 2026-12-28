@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">कॉल सूची</string>
+    <string name="swipe_right">दाईं ओर स्वाइप करें</string>
+    <string name="swipe_left">बाईं ओर स्वाइप करें</string>
+    <string name="swipe_pin">पिन करें या पिन हटाएं</string>
+    <string name="swipe_backup">Drive में बैकअप लें</string>
+    <string name="swipe_backup_off">Google Drive बैकअप चालू होने पर उपलब्ध</string>
+    <string name="swipe_off">बंद</string>
+    <string name="swipe_deleted">कॉल रीसायकल बिन में चली गई</string>
+    <string name="undo">पहले जैसा करें</string>
+</resources>

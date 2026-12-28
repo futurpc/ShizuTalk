@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive">
+        <item quantity="one">%d kayıt yalnızca Google Drive\'da. Dönüştürmek için önce telefona indirin.</item>
+        <item quantity="other">%d kayıt yalnızca Google Drive\'da. Dönüştürmek için önce telefona indirin.</item>
+    </plurals>
+    <plurals name="convert_skip_gone">
+        <item quantity="one">%d kaydın sesi artık bu telefonda yok, bu yüzden dönüştürülemez.</item>
+        <item quantity="other">%d kaydın sesi artık bu telefonda yok, bu yüzden dönüştürülemez.</item>
+    </plurals>
+</resources>

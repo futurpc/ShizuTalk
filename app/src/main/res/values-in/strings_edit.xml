@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_clip">Bagikan klip</string>
+    <string name="share_m4a">Bagikan sebagai M4A</string>
+    <string name="trim">Pangkas</string>
+    <string name="clip_title">Bagikan klip</string>
+    <string name="trim_title">Pangkas rekaman</string>
+    <string name="range_hint">Tarik kedua ujungnya, atau ketuk baris untuk memilihnya.</string>
+    <string name="range_length">%1$s dipilih</string>
+    <string name="range_lines">Baris</string>
+    <string name="range_preview">Putar bagian ini</string>
+    <string name="range_stop">Berhenti</string>
+    <string name="clip_with_text">Tambahkan baris ini sebagai teks</string>
+    <string name="clip_as_m4a">Bagikan sebagai M4A</string>
+    <string name="clip_share">Bagikan klip</string>
+    <string name="clip_working">Membuat klip</string>
+    <string name="trim_keep">Simpan bagian ini saja</string>
+    <string name="trim_remove">Hapus bagian ini</string>
+    <string name="trim_keep_title">Simpan bagian ini saja?</string>
+    <string name="trim_remove_title">Hapus bagian ini?</string>
+    <string name="trim_keep_text">Semua bagian sebelum %1$s dan setelah %2$s akan dihapus dari rekaman, dan transkrip dipotong agar sesuai. Tindakan ini tidak dapat diurungkan.</string>
+    <string name="trim_remove_text">Bagian %1$s sampai %2$s akan dihapus dari rekaman, transkrip dipotong agar sesuai, dan ringkasan dihapus. Tindakan ini tidak dapat diurungkan.</string>
+    <string name="trim_copy_note">Salinan di folder Anda tidak diubah.</string>
+    <string name="trim_keep_confirm">Simpan saja</string>
+    <string name="trim_remove_confirm">Hapus</string>
+    <string name="trim_working">Memangkas</string>
+    <string name="edit_failed">Gagal, jadi tidak ada yang diubah.</string>
+    <string name="m4a_text">M4A dapat diputar di hampir semua ponsel atau komputer.</string>
+    <string name="m4a_together">Kedua sisi digabung</string>
+    <string name="m4a_separate">Tiap sisi di telinga terpisah</string>
+    <string name="m4a_working">Membuat M4A</string>
+    <string name="m4a_share">Bagikan</string>
+    <string name="clip_text_header">%1$s, %2$s sampai %3$s</string>
+</resources>

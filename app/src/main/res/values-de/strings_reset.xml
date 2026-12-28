@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset_settings">Einstellungen zurücksetzen</string>
+    <string name="reset_settings_hint">Zurück zu den Standardwerten. Deine Anrufe und welche Anrufe aufgenommen werden, bleiben.</string>
+    <string name="reset_settings_title">Einstellungen zurücksetzen?</string>
+    <string name="reset_settings_text">Aufnahmequalität und Mono, Wiedergabe, Benachrichtigungen, Design, Wischaktionen und weitere Einstellungen werden auf die Standardwerte zurückgesetzt. Deine Anrufe, welche Anrufe aufgenommen werden, automatisches Löschen, Speicher, Drive-Sicherung, App-Sperre und Sprache bleiben, wie sie sind.</string>
+    <string name="reset_settings_confirm">Zurücksetzen</string>
+    <string name="reset_settings_done">Einstellungen zurückgesetzt</string>
+</resources>

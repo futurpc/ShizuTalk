@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">कैटगरी</string>
+    <string name="selection_backup">बैकअप लें</string>
+    <string name="selection_download">डाउनलोड</string>
+    <string name="selection_more">और</string>
+    <string name="search_open">खोजें</string>
+    <string name="search_hint">कॉल और ट्रांसक्रिप्ट खोजें</string>
+    <string name="search_clear">साफ़ करें</string>
+    <string name="search_close">खोज बंद करें</string>
+    <string name="search_start_title">सब कुछ खोजें</string>
+    <string name="search_start_text">नाम, नंबर, विवरण, सारांश और आपकी कॉल में बोला गया हर शब्द।</string>
+    <string name="search_none">कोई कॉल मेल नहीं खाती</string>
+    <string name="search_none_text">कम शब्दों से खोजें या कोई फ़िल्टर हटाएं।</string>
+    <plurals name="search_count">
+        <item quantity="one">%d कॉल</item>
+        <item quantity="other">%d कॉल</item>
+    </plurals>
+    <string name="filter_contact">संपर्क</string>
+    <string name="filter_length">अवधि</string>
+    <string name="filter_date">तारीख</string>
+    <string name="filter_category">कैटगरी</string>
+    <string name="filter_direction">कॉल प्रकार</string>
+    <string name="filter_clear_all">फ़िल्टर हटाएं</string>
+    <string name="filter_incoming">इनकमिंग</string>
+    <string name="filter_outgoing">आउटगोइंग</string>
+    <string name="filter_any">कोई भी</string>
+    <string name="filter_apply">लागू करें</string>
+    <string name="filter_length_title">कॉल की अवधि</string>
+    <string name="filter_length_range">%1$s से %2$s</string>
+    <string name="filter_length_over">%1$s से ज़्यादा</string>
+    <string name="filter_length_under">%1$s से कम</string>
+    <plurals name="filter_minutes">
+        <item quantity="one">%d मिनट</item>
+        <item quantity="other">%d मिनट</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ मिनट</string>
+    <string name="filter_date_range">%1$s से %2$s</string>
+    <string name="match_transcript">%1$s, %2$s पर</string>
+    <string name="match_transcript_at">ट्रांसक्रिप्ट में %1$s पर</string>
+    <string name="match_summary">सारांश में</string>
+    <string name="match_description">विवरण में</string>
+    <string name="match_category">कैटगरी</string>
+    <string name="match_name">नाम</string>
+    <string name="match_number">नंबर</string>
+    <string name="row_own_note">आपका अपना नोट है</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="one">पिन की गई %d कॉल भी मिटाएं?</item>
+        <item quantity="other">पिन की गई %d कॉल भी मिटाएं?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="one">आपने %d कॉल चुनी है।</item>
+        <item quantity="other">आपने %d कॉल चुनी हैं।</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="one">इनमें से %d पिन की गई है।</item>
+        <item quantity="other">इनमें से %d पिन की गई हैं।</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="one">यह %d कॉल पिन की गई है।</item>
+        <item quantity="other">सभी %d कॉल पिन की गई हैं।</item>
+    </plurals>
+    <string name="delete_pinned_keep">पिन की गई रखें</string>
+    <string name="delete_pinned_all">सभी मिटाएं</string>
+</resources>

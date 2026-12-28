@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_storage">Penyimpanan</string>
+    <string name="section_privacy_security">Privasi dan keamanan</string>
+    <string name="section_setup">Shizuku dan penyiapan</string>
+    <string name="settings_audio">Audio dan getaran</string>
+    <string name="settings_recordings">Rekaman</string>
+    <string name="settings_more">Lainnya</string>
+    <string name="settings_good_to_know">Perlu diketahui</string>
+    <string name="settings_after_each_call">Setelah setiap panggilan</string>
+    <string name="settings_when_you_ask">Saat Anda minta</string>
+
+    <string name="storage_used">Ruang terpakai</string>
+    <string name="bin_open">Buka Sampah</string>
+    <string name="storage_summary_used">%1$s terpakai</string>
+    <string name="storage_summary_delete">Dihapus %1$s</string>
+    <string name="storage_summary_keep">Disimpan sampai dihapus</string>
+
+    <string name="language_packs_note">Panggilan dibuatkan transkrip dengan model yang dipilih. Hapus model yang tidak Anda gunakan untuk mengosongkan ruang.</string>
+    <string name="pack_multilingual_short">Multibahasa</string>
+    <string name="transcripts_summary_missing">%1$s, belum didownload</string>
+
+    <string name="summaries_summary_needs_model">Perlu model ringkasan</string>
+
+    <string name="notify_about">Beri tahu saya tentang</string>
+    <string name="notify_summary_one">Satu per panggilan</string>
+    <string name="notify_summary_each">Satu per langkah</string>
+    <string name="notify_summary_all">Semua aktif</string>
+    <string name="notify_summary_none">Semua nonaktif</string>
+    <string name="notify_summary_some">%1$d dari %2$d aktif</string>
+
+    <string name="privacy_summary_lock_off">Kunci aplikasi nonaktif</string>
+    <string name="privacy_summary_lock_now">Langsung terkunci</string>
+    <string name="privacy_summary_lock_1m">Terkunci setelah 1 menit</string>
+    <string name="privacy_summary_lock_5m">Terkunci setelah 5 menit</string>
+    <string name="privacy_summary_hidden">Tersembunyi di terbaru</string>
+
+    <string name="setup_open">Langkah penyiapan</string>
+    <plurals name="setup_open_hint">
+        <item quantity="other">%1$d dari %2$d selesai. Izin, baterai, dan model ucapan.</item>
+    </plurals>
+    <string name="setup_summary_running">Shizuku berjalan</string>
+    <string name="setup_summary_no_permission">Shizuku perlu izin</string>
+    <string name="setup_summary_not_running">Shizuku tidak berjalan</string>
+    <string name="setup_summary_not_installed">Shizuku belum terinstal</string>
+    <string name="setup_summary_too_old">Shizuku perlu diupdate</string>
+    <string name="setup_summary_done">Penyiapan selesai</string>
+    <plurals name="setup_summary_steps">
+        <item quantity="other">%1$d dari %2$d langkah selesai</item>
+    </plurals>
+
+    <string name="about_summary_version">Versi %1$s</string>
+    <string name="about_summary_update">Update tersedia</string>
+</resources>

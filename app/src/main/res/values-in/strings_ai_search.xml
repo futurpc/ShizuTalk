@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">Penelusuran AI</string>
+    <string name="ai_search_hint">Menemukan panggilan berdasarkan topiknya, meski Anda tidak ingat kata-katanya. Semuanya tetap berada di ponsel Anda.</string>
+    <string name="ai_search_offer">Temukan panggilan berdasarkan topiknya, meski Anda tidak ingat kata-katanya. Cukup satu kali download sebesar %1$s, dan semuanya tetap berada di ponsel Anda.</string>
+    <string name="ai_search_closest">Panggilan paling mirip</string>
+    <string name="ai_search_failed">Penelusuran AI tidak bisa berjalan sekarang</string>
+    <string name="ai_search_failed_text">Coba lagi sebentar lagi.</string>
+    <string name="ai_search_busy_text">ShizuTalk sedang sibuk dengan panggilan, transkrip, atau ringkasan. Penelusuran mulai sendiri setelah itu selesai.</string>
+    <string name="ai_search_memory_text">Memori ponsel Anda hampir habis. Tutup beberapa aplikasi, lalu penelusuran mulai sendiri.</string>
+    <string name="ai_search_model_text">Model penelusuran AI tidak dapat dimuat. Hapus di Setelan pada Penelusuran AI, lalu unduh lagi.</string>
+    <string name="notif_downloading_search_model">Mendownload model penelusuran AI</string>
+    <string name="problem_download_search_model">Model penelusuran AI tidak berhasil didownload</string>
+    <string name="ai_search_model">Model penelusuran AI</string>
+    <string name="ai_search_model_note">Jika penelusuran AI dinonaktifkan, model tetap ada di ponsel Anda. Menghapus model akan mengosongkan ruang, dan Anda dapat mendownloadnya lagi kapan saja.</string>
+    <string name="ai_search_on">Aktif</string>
+    <string name="ai_search_off">Nonaktif</string>
+    <string name="ai_search_none">Belum didownload</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="other">Menyiapkan %1$d dari %2$d panggilan</item>
+    </plurals>
+    <string name="ai_search_all_dates">Cari di semua tanggal</string>
+</resources>

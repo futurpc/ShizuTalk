@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">Список звонков</string>
+    <string name="swipe_right">Смахивание вправо</string>
+    <string name="swipe_left">Смахивание влево</string>
+    <string name="swipe_pin">Закрепить или открепить</string>
+    <string name="swipe_backup">Создать копию на Диске</string>
+    <string name="swipe_backup_off">Доступно, когда включено копирование на Google Диск</string>
+    <string name="swipe_off">Выключено</string>
+    <string name="swipe_deleted">Звонок перемещён в корзину</string>
+    <string name="undo">Отменить</string>
+</resources>

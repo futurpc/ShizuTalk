@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">Einstellungen durchsuchen</string>
+    <string name="settings_search_recent">Letzte Suchanfragen</string>
+    <string name="settings_search_start">Einstellung finden</string>
+    <string name="settings_search_start_text">Suche nach dem Namen einer Einstellung oder danach, was sie bewirkt.</string>
+    <string name="settings_search_none">Keine passenden Einstellungen</string>
+    <string name="settings_search_none_text">Versuche es mit einem anderen Wort.</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">Búsqueda con IA</string>
+    <string name="ai_search_hint">Encuentra una llamada por el tema del que se habló, aunque no recuerdes las palabras. Todo se queda en tu teléfono.</string>
+    <string name="ai_search_offer">Encuentra una llamada por el tema del que se habló, aunque no recuerdes las palabras. Es una sola descarga de %1$s y todo se queda en tu teléfono.</string>
+    <string name="ai_search_closest">Llamadas más cercanas</string>
+    <string name="ai_search_failed">La búsqueda con IA no puede funcionar ahora</string>
+    <string name="ai_search_failed_text">Inténtalo de nuevo en un minuto.</string>
+    <string name="ai_search_busy_text">ShizuTalk está ocupado con una llamada, una transcripción o un resumen. La búsqueda empieza sola cuando termine.</string>
+    <string name="ai_search_memory_text">Tu teléfono tiene poca memoria. Cierra algunas apps y la búsqueda empezará sola.</string>
+    <string name="ai_search_model_text">El modelo de búsqueda con IA no se cargó. Elimínalo en Configuración, en Búsqueda con IA, y descárgalo de nuevo.</string>
+    <string name="notif_downloading_search_model">Descargando el modelo de búsqueda con IA</string>
+    <string name="problem_download_search_model">No se pudo descargar el modelo de búsqueda con IA</string>
+    <string name="ai_search_model">Modelo de búsqueda con IA</string>
+    <string name="ai_search_model_note">Si desactivas la búsqueda con IA, el modelo se queda en tu teléfono. Si borras el modelo, liberas el espacio y puedes volver a descargarlo cuando quieras.</string>
+    <string name="ai_search_on">Activada</string>
+    <string name="ai_search_off">Desactivada</string>
+    <string name="ai_search_none">Sin descargar</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">Preparando %1$d de %2$d llamada</item>
+        <item quantity="many">Preparando %1$d de %2$d llamadas</item>
+        <item quantity="other">Preparando %1$d de %2$d llamadas</item>
+    </plurals>
+    <string name="ai_search_all_dates">Buscar en todas las fechas</string>
+</resources>

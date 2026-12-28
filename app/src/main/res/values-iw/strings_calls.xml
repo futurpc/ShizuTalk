@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">צריך לסיים את ההגדרה כדי להקליט שיחות</string>
+    <string name="warning_shizuku_missing">Shizuku לא מותקן, ולכן שיחות לא מוקלטות</string>
+    <string name="warning_shizuku_stopped">Shizuku לא פועל, ולכן שיחות לא מוקלטות</string>
+    <string name="warning_shizuku">יש בעיה ב-Shizuku, ולכן שיחות לא מוקלטות</string>
+    <string name="warning_permission">חסרה הרשאה, ולכן שיחות לא מוקלטות</string>
+    <string name="warning_speech">שיחות לא מתומללות עד שמורידים את מודל הדיבור (%1$s)</string>
+    <string name="warning_action_setup">הגדרה</string>
+    <string name="warning_action_fix">תיקון</string>
+    <string name="warning_action_download">הורדה</string>
+    <string name="category_all">הכול</string>
+    <string name="category_empty_title">עדיין אין שיחות בקטגוריה %1$s</string>
+</resources>

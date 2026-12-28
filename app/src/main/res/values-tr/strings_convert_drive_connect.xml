@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive_connect">
+        <item quantity="one">%d kayıt yalnızca Google Drive\'da. İndirip dönüştürmek için Ayarlar\'dan Google Drive\'ı bağlayın.</item>
+        <item quantity="other">%d kayıt yalnızca Google Drive\'da. İndirip dönüştürmek için Ayarlar\'dan Google Drive\'ı bağlayın.</item>
+    </plurals>
+</resources>

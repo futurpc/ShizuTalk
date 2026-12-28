@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">Ayarlarda ara</string>
+    <string name="settings_search_recent">Son aramalar</string>
+    <string name="settings_search_start">Bir ayar bulun</string>
+    <string name="settings_search_start_text">Bir ayarı adına veya ne yaptığına göre arayın.</string>
+    <string name="settings_search_none">Eşleşen ayar yok</string>
+    <string name="settings_search_none_text">Başka bir kelime deneyin.</string>
+</resources>

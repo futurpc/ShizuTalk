@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="summarize_update">تحديث الملخّص</string>
+    <string name="summary_outdated">تم تعديل النص بعد إنشاء هذا الملخّص.</string>
+    <string name="add_description">إضافة وصف</string>
+    <string name="section_appearance">المظهر</string>
+    <string name="appearance_theme">السمة</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_system_hint">يتّبع إعداد المظهر الداكن في هاتفك.</string>
+    <string name="theme_fixed_hint">يحافظ ShizuTalk على هذا المظهر مهما كان إعداد هاتفك.</string>
+    <string name="appearance_dynamic">ألوان من الخلفية</string>
+    <string name="appearance_dynamic_hint">استخدام ألوان هاتفك بدلًا من اللون الأزرق المخضرّ في ShizuTalk.</string>
+    <string name="appearance_summary_dynamic">%1$s · ألوان الخلفية</string>
+    <string name="app_language">اللغة</string>
+    <string name="language_system">لغة النظام</string>
+    <string name="transcript_edit">تعديل</string>
+    <string name="transcript_edit_done">تم</string>
+    <string name="transcript_edit_hint">يمكنك النقر على سطر لتصحيحه، أو على + لإضافة سطر.</string>
+    <string name="transcript_edit_tip">هل هناك كلمة خاطئة؟ يمكنك النقر على \"تعديل\" لتصحيح أي سطر. ويمكن للملخّص بعد ذلك استخدام تصحيحك.</string>
+    <string name="transcript_edit_tip_dismiss">إغلاق النصيحة</string>
+</resources>

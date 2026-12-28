@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">Качество записи</string>
+    <string name="quality_format">Формат</string>
+    <string name="format_opus_hint">Рекомендуется: файлы до двух раз меньше, чем в MP3, при той же разборчивости речи. Выберите MP3, чтобы открывать записи в любом приложении.</string>
+    <string name="format_aac_hint">Воспроизводится в любом плеере и редакторе. Файлы примерно вдвое больше.</string>
+    <string name="quality_level">Качество</string>
+    <string name="quality_small">Низкое</string>
+    <string name="quality_standard">Обычное</string>
+    <string name="quality_high">Высокое</string>
+    <string name="quality_size">Около %1$s на час звонков.</string>
+    <string name="quality_channels">Стороны звонка</string>
+    <string name="channels_stereo">Стерео</string>
+    <string name="channels_mono">Моно</string>
+    <string name="channels_stereo_hint">Вы и собеседник на разных каналах, поэтому в расшифровке видно, кто что сказал.</string>
+    <string name="channels_mono_hint">Обе стороны смешаны в один канал, чтобы файлы были меньше. В расшифровке не будет видно, кто говорил.</string>
+    <string name="quality_next_call">Изменения вступят в силу со следующего звонка.</string>
+    <string name="rules_always">Всегда записывать</string>
+    <string name="rules_never">Никогда не записывать</string>
+    <string name="rules_number">Номер телефона</string>
+    <string name="rules_add">Добавить</string>
+    <string name="rules_remove">Удалить</string>
+    <string name="vibrate_title">Вибрация при начале и окончании записи</string>
+    <string name="vibrate_hint">Одна короткая вибрация в начале, две в конце.</string>
+</resources>

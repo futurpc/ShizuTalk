@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pack_update_available">Pembaruan tersedia · %1$s</string>
+    <string name="pack_update">Perbarui</string>
+    <string name="transcripts_summary_update">%1$s, ada pembaruan</string>
+    <string name="pack_delete_shared_title">Hapus model ucapan?</string>
+    <string name="pack_delete_shared_text">%1$s memakai model ucapan yang sama, jadi menghapusnya akan menghapus semua bahasa ini.</string>
+</resources>

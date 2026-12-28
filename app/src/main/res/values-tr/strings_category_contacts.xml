@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_rules">Kurallar</string>
+    <string name="category_rules_text">Bu kurallardan birine uyan yeni aramalar otomatik olarak bu kategoriye eklenir.</string>
+    <string name="category_rule_contacts">Bu kişilerden biri yeterlidir.</string>
+    <string name="category_rule_only_contacts">Bu kişilerden biri yeterlidir. Yalnızca kişilerden oluşan bir kuralda her kişi yalnızca bir kategoride olabilir.</string>
+    <string name="category_rule_remove_title">Bu kural kaldırılsın mı?</string>
+    <string name="category_add_rule">Kural ekle</string>
+    <string name="category_rule_new">Yeni kural</string>
+    <string name="category_rule_edit">Kuralı düzenle</string>
+    <string name="category_rule_text">Arama, burada belirlediğiniz her şeye uymalıdır.</string>
+    <string name="category_rule_words">Aramada söylenen kelimeler</string>
+    <string name="category_rule_words_hint">Kelimeleri virgülle ayırın. Birinin geçmesi yeterlidir. Transkript hazır olduğunda kontrol edilir.</string>
+    <plurals name="category_add_earlier">
+        <item quantity="one">Önceki %d aramayı ekle</item>
+        <item quantity="other">Önceki %d aramayı ekle</item>
+    </plurals>
+    <string name="category_rule_apps">Telefon veya uygulama</string>
+    <string name="category_rule_phone">Telefon aramaları</string>
+</resources>

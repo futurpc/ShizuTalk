@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">सेटिंग में खोजें</string>
+    <string name="settings_search_recent">हाल की खोजें</string>
+    <string name="settings_search_start">कोई सेटिंग ढूंढें</string>
+    <string name="settings_search_start_text">सेटिंग के नाम से या वह क्या करती है, उससे खोजें।</string>
+    <string name="settings_search_none">कोई सेटिंग मेल नहीं खाती</string>
+    <string name="settings_search_none_text">कोई दूसरा शब्द आज़माएं।</string>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">سنوات</string>
+    <string name="auto_delete_unit">الوحدة</string>
+    <string name="storage_place_section">الموقع</string>
+    <string name="storage_place_title">مكان حفظ التسجيلات</string>
+    <string name="storage_place_app">داخل ShizuTalk</string>
+    <string name="storage_place_app_hint">خاص. لا يمكن فتحها إلا من ShizuTalk.</string>
+    <string name="storage_place_app_summary">داخل ShizuTalk. خاص. لا يمكن فتحها إلا من ShizuTalk.</string>
+    <string name="storage_place_folder">في مجلد من اختيارك</string>
+    <string name="storage_place_folder_hint">يمكن للتطبيقات الأخرى التي تستطيع فتح المجلد رؤيتها وتشغيلها.</string>
+    <string name="storage_place_in_folder">في المجلد %1$s. يمكن للتطبيقات الأخرى التي تستطيع فتح هذا المجلد رؤيتها وتشغيلها.</string>
+    <string name="storage_folder_unknown">الذي اخترته</string>
+    <string name="storage_change_folder">اختيار مجلد آخر</string>
+    <string name="storage_change_folder_hint">سيتم حفظ المكالمات الجديدة هناك. أما التسجيلات الموجودة في المجلد %1$s فستبقى هناك.</string>
+    <string name="storage_move_title">نقل تسجيلاتك أيضًا؟</string>
+    <plurals name="storage_move_text">
+        <item quantity="zero">سيتم حفظ المكالمات الجديدة في المجلد %1$s. لديك %2$d تسجيل في ShizuTalk. نقلها إلى هناك أيضًا؟</item>
+        <item quantity="one">سيتم حفظ المكالمات الجديدة في المجلد %1$s. لديك %2$d تسجيل في ShizuTalk. نقله إلى هناك أيضًا؟</item>
+        <item quantity="two">سيتم حفظ المكالمات الجديدة في المجلد %1$s. لديك %2$d تسجيل في ShizuTalk. نقلهما إلى هناك أيضًا؟</item>
+        <item quantity="few">سيتم حفظ المكالمات الجديدة في المجلد %1$s. لديك %2$d تسجيلات في ShizuTalk. نقلها إلى هناك أيضًا؟</item>
+        <item quantity="many">سيتم حفظ المكالمات الجديدة في المجلد %1$s. لديك %2$d تسجيلًا في ShizuTalk. نقلها إلى هناك أيضًا؟</item>
+        <item quantity="other">سيتم حفظ المكالمات الجديدة في المجلد %1$s. لديك %2$d تسجيل في ShizuTalk. نقلها إلى هناك أيضًا؟</item>
+    </plurals>
+    <string name="storage_move_confirm">نقلها</string>
+    <string name="storage_move_only_new">المكالمات الجديدة فقط</string>
+    <string name="storage_back_title">إعادة التسجيلات؟</string>
+    <plurals name="storage_back_text">
+        <item quantity="zero">يوجد %2$d تسجيل في المجلد %1$s. إعادتها إلى ShizuTalk أم تركها هناك؟ يمكن لـ ShizuTalk مواصلة تشغيلها من المجلد.</item>
+        <item quantity="one">يوجد %2$d تسجيل في المجلد %1$s. إعادته إلى ShizuTalk أم تركه هناك؟ يمكن لـ ShizuTalk مواصلة تشغيله من المجلد.</item>
+        <item quantity="two">يوجد %2$d تسجيل في المجلد %1$s. إعادتهما إلى ShizuTalk أم تركهما هناك؟ يمكن لـ ShizuTalk مواصلة تشغيلهما من المجلد.</item>
+        <item quantity="few">توجد %2$d تسجيلات في المجلد %1$s. إعادتها إلى ShizuTalk أم تركها هناك؟ يمكن لـ ShizuTalk مواصلة تشغيلها من المجلد.</item>
+        <item quantity="many">يوجد %2$d تسجيلًا في المجلد %1$s. إعادتها إلى ShizuTalk أم تركها هناك؟ يمكن لـ ShizuTalk مواصلة تشغيلها من المجلد.</item>
+        <item quantity="other">يوجد %2$d تسجيل في المجلد %1$s. إعادتها إلى ShizuTalk أم تركها هناك؟ يمكن لـ ShizuTalk مواصلة تشغيلها من المجلد.</item>
+    </plurals>
+    <string name="storage_back_confirm">إعادتها</string>
+    <string name="storage_back_leave">تركها هناك</string>
+    <string name="storage_moving_to_folder">جارٍ نقل التسجيلات إلى مجلدك، %1$d من %2$d</string>
+    <string name="storage_moving_to_app">جارٍ إعادة التسجيلات، %1$d من %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="zero">تم نقل %d تسجيل.</item>
+        <item quantity="one">تم نقل %d تسجيل.</item>
+        <item quantity="two">تم نقل %d تسجيل.</item>
+        <item quantity="few">تم نقل %d تسجيلات.</item>
+        <item quantity="many">تم نقل %d تسجيلًا.</item>
+        <item quantity="other">تم نقل %d تسجيل.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="zero">تعذّر نقل %d تسجيل، وبقيت في مكانها.</item>
+        <item quantity="one">تعذّر نقل %d تسجيل، وبقي في مكانه.</item>
+        <item quantity="two">تعذّر نقل %d تسجيل، وبقيا في مكانهما.</item>
+        <item quantity="few">تعذّر نقل %d تسجيلات، وبقيت في مكانها.</item>
+        <item quantity="many">تعذّر نقل %d تسجيلًا، وبقيت في مكانها.</item>
+        <item quantity="other">تعذّر نقل %d تسجيل، وبقيت في مكانها.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="zero">نقل التسجيلات الأخرى (%d) إلى هنا</item>
+        <item quantity="one">نقل التسجيل الآخر (%d) إلى هنا</item>
+        <item quantity="two">نقل التسجيلين الآخرين (%d) إلى هنا</item>
+        <item quantity="few">نقل التسجيلات الأخرى (%d) إلى هنا</item>
+        <item quantity="many">نقل التسجيلات الأخرى (%d) إلى هنا</item>
+        <item quantity="other">نقل التسجيلات الأخرى (%d) إلى هنا</item>
+    </plurals>
+    <string name="storage_move_rest_hint">تم تسجيلها قبل اختيار المجلد، لذا لا تزال في ShizuTalk.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="zero">إعادة %d تسجيل إلى ShizuTalk</item>
+        <item quantity="one">إعادة %d تسجيل إلى ShizuTalk</item>
+        <item quantity="two">إعادة %d تسجيل إلى ShizuTalk</item>
+        <item quantity="few">إعادة %d تسجيلات إلى ShizuTalk</item>
+        <item quantity="many">إعادة %d تسجيلًا إلى ShizuTalk</item>
+        <item quantity="other">إعادة %d تسجيل إلى ShizuTalk</item>
+    </plurals>
+    <string name="storage_back_rest_hint">لا تزال في مجلدك. يشغّلها ShizuTalk من هناك.</string>
+    <string name="storage_audio_missing">لم يعد التسجيل موجودًا في مجلده. ربما تم نقله أو حذفه من تطبيق آخر. تم الاحتفاظ بالنص والملخّص.</string>
+    <string name="storage_audio_unreadable">يتعذّر فتح التسجيل. ربما تم نقله أو حذفه من تطبيق آخر.</string>
+</resources>

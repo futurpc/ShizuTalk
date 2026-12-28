@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">ऐप लॉक</string>
+    <string name="lock_hint">ShizuTalk खोलने के लिए फ़िंगरप्रिंट, चेहरा या स्क्रीन लॉक मांगें। सूचनाओं में यह दिखना बंद हो जाता है कि किसने कॉल किया और क्या कहा गया।</string>
+    <string name="lock_unavailable">पहले अपने फ़ोन पर स्क्रीन लॉक सेट करें।</string>
+    <string name="lock_after">कब लॉक हो</string>
+    <string name="lock_after_now">तुरंत</string>
+    <string name="lock_after_1m">बैकग्राउंड में 1 मिनट के बाद</string>
+    <string name="lock_after_5m">बैकग्राउंड में 5 मिनट के बाद</string>
+    <string name="hide_recents">हाल ही के ऐप में छिपाएं</string>
+    <string name="hide_recents_hint">हाल ही के ऐप में झलक खाली दिखाएं। इससे ShizuTalk के स्क्रीनशॉट भी नहीं लिए जा सकेंगे।</string>
+    <string name="lock_prompt_title">ShizuTalk अनलॉक करें</string>
+    <string name="lock_screen_title">ShizuTalk लॉक है</string>
+    <string name="lock_screen_text">ऐप लॉक होने पर भी कॉल रिकॉर्ड होती रहती हैं।</string>
+    <string name="lock_unlock">अनलॉक करें</string>
+    <string name="lock_notification_text">एक कॉल तैयार है। उसे देखने के लिए ShizuTalk अनलॉक करें।</string>
+</resources>

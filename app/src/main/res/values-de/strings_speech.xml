@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pack_update_available">Update verfügbar · %1$s</string>
+    <string name="pack_update">Aktualisieren</string>
+    <string name="transcripts_summary_update">%1$s, Update verfügbar</string>
+    <string name="pack_delete_shared_title">Sprachmodell löschen?</string>
+    <string name="pack_delete_shared_text">%1$s nutzen dasselbe Sprachmodell. Wenn du es löschst, werden alle diese Sprachen entfernt.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nano_hint">Google का बनाया हुआ और इस फ़ोन में पहले से मौजूद। Android इसे तभी चलने देता है जब ShizuTalk खुला हो।</string>
+    <string name="local_model_choice_hint">जब तक आप कोई दूसरा मॉडल नहीं चुनते, ShizuTalk Gemini Nano का इस्तेमाल करता है। दूसरे मॉडल एक बार डाउनलोड होते हैं और फिर आपके फ़ोन पर ऑफ़लाइन चलते हैं। वे ShizuTalk बंद होने पर भी काम करते हैं, हर कॉल में करीब आधा मिनट लेते हैं और 6 GB या उससे ज़्यादा मेमोरी वाले फ़ोन पर सबसे अच्छे चलते हैं।</string>
+    <string name="auto_summarize_local_hint">आपके फ़ोन पर, ट्रांसक्रिप्ट तैयार होते ही।</string>
+</resources>

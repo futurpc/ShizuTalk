@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">קטגוריה</string>
+    <string name="selection_backup">גיבוי</string>
+    <string name="selection_download">הורדה</string>
+    <string name="selection_more">עוד</string>
+    <string name="search_open">חיפוש</string>
+    <string name="search_hint">חיפוש בשיחות ובתמלילים</string>
+    <string name="search_clear">ניקוי</string>
+    <string name="search_close">סגירת החיפוש</string>
+    <string name="search_start_title">חיפוש בכול</string>
+    <string name="search_start_text">שמות, מספרים, תיאורים, סיכומים וכל מילה שנאמרה בשיחות.</string>
+    <string name="search_none">אין שיחות תואמות</string>
+    <string name="search_none_text">כדאי לנסות פחות מילים או לנקות מסנן.</string>
+    <plurals name="search_count">
+        <item quantity="one">%d שיחה</item>
+        <item quantity="two">%d שיחות</item>
+        <item quantity="other">%d שיחות</item>
+    </plurals>
+    <string name="filter_contact">איש קשר</string>
+    <string name="filter_length">משך</string>
+    <string name="filter_date">תאריך</string>
+    <string name="filter_category">קטגוריה</string>
+    <string name="filter_direction">כיוון</string>
+    <string name="filter_clear_all">ניקוי המסננים</string>
+    <string name="filter_incoming">נכנסות</string>
+    <string name="filter_outgoing">יוצאות</string>
+    <string name="filter_any">הכול</string>
+    <string name="filter_apply">החלה</string>
+    <string name="filter_length_title">משך השיחה</string>
+    <string name="filter_length_range">%1$s עד %2$s</string>
+    <string name="filter_length_over">מעל %1$s</string>
+    <string name="filter_length_under">פחות מ-%1$s</string>
+    <plurals name="filter_minutes">
+        <item quantity="one">%d דק׳</item>
+        <item quantity="two">%d דק׳</item>
+        <item quantity="other">%d דק׳</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ דק׳</string>
+    <string name="filter_date_range">%1$s עד %2$s</string>
+    <string name="match_transcript">%1$s ב-%2$s</string>
+    <string name="match_transcript_at">בתמליל, ב-%1$s</string>
+    <string name="match_summary">בסיכום</string>
+    <string name="match_description">בתיאור</string>
+    <string name="match_category">קטגוריה</string>
+    <string name="match_name">שם</string>
+    <string name="match_number">מספר</string>
+    <string name="row_own_note">כולל הערה אישית</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="one">למחוק גם את השיחה המוצמדת?</item>
+        <item quantity="two">למחוק גם %d שיחות מוצמדות?</item>
+        <item quantity="other">למחוק גם %d שיחות מוצמדות?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="one">בחרת %d שיחה.</item>
+        <item quantity="two">בחרת %d שיחות.</item>
+        <item quantity="other">בחרת %d שיחות.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="one">%d מהן מוצמדת.</item>
+        <item quantity="two">%d מהן מוצמדות.</item>
+        <item quantity="other">%d מהן מוצמדות.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="one">השיחה הזו מוצמדת.</item>
+        <item quantity="two">כל %d השיחות מוצמדות.</item>
+        <item quantity="other">כל %d השיחות מוצמדות.</item>
+    </plurals>
+    <string name="delete_pinned_keep">שמירת המוצמדות</string>
+    <string name="delete_pinned_all">מחיקת הכול</string>
+</resources>

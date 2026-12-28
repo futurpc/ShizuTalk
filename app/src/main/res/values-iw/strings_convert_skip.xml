@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive">
+        <item quantity="one">%d הקלטה נמצאת רק ב-Google Drive. כדי להמיר אותה צריך קודם להוריד אותה לטלפון.</item>
+        <item quantity="two">%d הקלטות נמצאות רק ב-Google Drive. כדי להמיר אותן צריך קודם להוריד אותן לטלפון.</item>
+        <item quantity="other">%d הקלטות נמצאות רק ב-Google Drive. כדי להמיר אותן צריך קודם להוריד אותן לטלפון.</item>
+    </plurals>
+    <plurals name="convert_skip_gone">
+        <item quantity="one">האודיו של %d הקלטה כבר לא נמצא בטלפון הזה, ולכן אי אפשר להמיר אותה.</item>
+        <item quantity="two">האודיו של %d הקלטות כבר לא נמצא בטלפון הזה, ולכן אי אפשר להמיר אותן.</item>
+        <item quantity="other">האודיו של %d הקלטות כבר לא נמצא בטלפון הזה, ולכן אי אפשר להמיר אותן.</item>
+    </plurals>
+</resources>

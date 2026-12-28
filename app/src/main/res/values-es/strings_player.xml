@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_playback">Reproducción</string>
+    <string name="player_speed">Velocidad</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_skip_silence">Omitir silencios</string>
+    <string name="player_split_sides">Cada voz en un oído</string>
+    <string name="player_split_sides_hint">Desactivado: oyes a ambas personas en los dos oídos. Los archivos guardados mantienen las voces separadas, así que otros reproductores las reproducen por separado.</string>
+    <string name="player_even_sides">Igualar el volumen de ambas voces</string>
+    <string name="player_earpiece">Usar el auricular al acercarlo al oído</string>
+    <string name="player_back">Retroceder 10 segundos</string>
+    <string name="player_forward">Avanzar 10 segundos</string>
+    <string name="playback_channel">Reproducción</string>
+</resources>

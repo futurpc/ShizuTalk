@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_search_open">البحث في الإعدادات</string>
+    <string name="settings_search_recent">عمليات البحث الأخيرة</string>
+    <string name="settings_search_start">العثور على إعداد</string>
+    <string name="settings_search_start_text">ابحث باسم الإعداد أو بما يفعله.</string>
+    <string name="settings_search_none">لا توجد إعدادات مطابقة</string>
+    <string name="settings_search_none_text">يمكنك تجربة كلمة أخرى.</string>
+</resources>

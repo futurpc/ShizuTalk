@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">Llamada de %1$s</string>
+    <string name="call_apps_section">Apps</string>
+    <string name="call_apps_title">Llamadas en apps</string>
+    <string name="call_apps_all">Todas las apps siguen tus opciones</string>
+    <string name="call_apps_off">Nunca se graban: %1$s</string>
+    <string name="call_apps_list">Grabar llamadas en</string>
+    <string name="call_apps_hint">Las llamadas en estas apps no tienen número de teléfono, así que se graban como las demás llamadas sin número. Si desactivas una app, sus llamadas nunca se graban y no se ofrece el botón Grabar.</string>
+    <string name="call_apps_unsure">Cuando empieza una llamada, ShizuTalk comprueba en qué app está. Si no puede saberlo, la llamada sigue tus opciones como siempre.</string>
+    <string name="call_apps_empty">No se encontraron apps de llamadas</string>
+    <string name="call_apps_empty_hint">Las apps que hacen llamadas, como WhatsApp o Google Meet, aparecen aquí cuando están instaladas</string>
+    <string name="call_apps_personal">Personal</string>
+    <string name="call_apps_work">Trabajo</string>
+</resources>

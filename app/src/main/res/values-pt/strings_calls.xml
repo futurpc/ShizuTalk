@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warning_setup">Termine a configuração para gravar ligações</string>
+    <string name="warning_shizuku_missing">O Shizuku não está instalado, então as ligações não são gravadas</string>
+    <string name="warning_shizuku_stopped">O Shizuku não está em execução, então as ligações não são gravadas</string>
+    <string name="warning_shizuku">O Shizuku precisa de atenção, então as ligações não são gravadas</string>
+    <string name="warning_permission">Falta uma permissão, então as ligações não são gravadas</string>
+    <string name="warning_speech">As ligações não são transcritas até você baixar o modelo de voz (%1$s)</string>
+    <string name="warning_action_setup">Configurar</string>
+    <string name="warning_action_fix">Corrigir</string>
+    <string name="warning_action_download">Baixar</string>
+    <string name="category_all">Todas</string>
+    <string name="category_empty_title">Nenhuma ligação em %1$s ainda</string>
+</resources>

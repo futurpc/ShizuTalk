@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_call_title">Ligação pelo %1$s</string>
+    <string name="call_apps_section">Apps</string>
+    <string name="call_apps_title">Ligações em apps</string>
+    <string name="call_apps_all">Todos os apps seguem suas escolhas</string>
+    <string name="call_apps_off">Nunca gravadas: %1$s</string>
+    <string name="call_apps_list">Gravar ligações em</string>
+    <string name="call_apps_hint">As ligações nesses apps não têm número de telefone, então são gravadas como as outras ligações sem número. Se você desativar um app, as ligações dele nunca são gravadas, e o botão Gravar não é oferecido.</string>
+    <string name="call_apps_unsure">Quando uma ligação começa, o ShizuTalk verifica em qual app ela está. Se não conseguir saber, a ligação segue suas escolhas normalmente.</string>
+    <string name="call_apps_empty">Nenhum app de ligação encontrado</string>
+    <string name="call_apps_empty_hint">Apps que fazem ligações, como WhatsApp ou Google Meet, aparecem aqui depois de instalados</string>
+    <string name="call_apps_personal">Pessoal</string>
+    <string name="call_apps_work">Trabalho</string>
+</resources>

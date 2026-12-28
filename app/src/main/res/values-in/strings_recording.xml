@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">Kualitas rekaman</string>
+    <string name="quality_format">Format</string>
+    <string name="format_opus_hint">Direkomendasikan: ukuran hingga setengah dari MP3 dengan suara yang sama jernihnya. Pilih MP3 untuk membuka rekaman di aplikasi apa pun.</string>
+    <string name="format_aac_hint">Dapat diputar di semua pemutar dan editor. Ukuran file sekitar dua kali lipat.</string>
+    <string name="quality_level">Kualitas</string>
+    <string name="quality_small">Kecil</string>
+    <string name="quality_standard">Standar</string>
+    <string name="quality_high">Tinggi</string>
+    <string name="quality_size">Sekitar %1$s per jam panggilan.</string>
+    <string name="quality_channels">Sisi panggilan</string>
+    <string name="channels_stereo">Stereo</string>
+    <string name="channels_mono">Mono</string>
+    <string name="channels_stereo_hint">Anda dan lawan bicara di saluran terpisah, sehingga transkrip tahu siapa mengatakan apa.</string>
+    <string name="channels_mono_hint">Kedua sisi digabung dalam satu saluran agar file lebih kecil. Transkrip tidak dapat membedakan siapa yang berbicara.</string>
+    <string name="quality_next_call">Perubahan berlaku mulai panggilan berikutnya.</string>
+    <string name="rules_always">Selalu rekam</string>
+    <string name="rules_never">Jangan pernah rekam</string>
+    <string name="rules_number">Nomor telepon</string>
+    <string name="rules_add">Tambahkan</string>
+    <string name="rules_remove">Hapus</string>
+    <string name="vibrate_title">Getar saat perekaman dimulai dan berhenti</string>
+    <string name="vibrate_hint">Satu getaran singkat saat dimulai, dua saat berhenti.</string>
+</resources>

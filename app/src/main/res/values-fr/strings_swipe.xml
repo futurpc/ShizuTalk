@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_section">Liste des appels</string>
+    <string name="swipe_right">Balayer vers la droite</string>
+    <string name="swipe_left">Balayer vers la gauche</string>
+    <string name="swipe_pin">Épingler ou désépingler</string>
+    <string name="swipe_backup">Sauvegarder dans Drive</string>
+    <string name="swipe_backup_off">Disponible quand la sauvegarde Google Drive est activée</string>
+    <string name="swipe_off">Désactivé</string>
+    <string name="swipe_deleted">Appel placé dans la corbeille</string>
+    <string name="undo">Annuler</string>
+</resources>

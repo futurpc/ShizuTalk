@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nano_hint">Buatan Google dan sudah terpasang di ponsel ini. Android hanya mengizinkannya bekerja saat ShizuTalk terbuka.</string>
+    <string name="local_model_choice_hint">ShizuTalk memakai Gemini Nano sampai kamu memilih model lain. Model lainnya diunduh sekali, lalu berjalan di ponselmu secara offline. Model itu juga bekerja saat ShizuTalk ditutup, butuh sekitar setengah menit per panggilan, dan paling baik di ponsel dengan memori 6 GB atau lebih.</string>
+    <string name="auto_summarize_local_hint">Di ponselmu, begitu transkrip siap.</string>
+</resources>

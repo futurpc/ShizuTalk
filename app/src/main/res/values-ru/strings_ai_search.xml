@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">Поиск с ИИ</string>
+    <string name="ai_search_hint">Находит звонок по теме разговора, даже если вы не помните слов. Всё остаётся на вашем телефоне.</string>
+    <string name="ai_search_offer">Находите звонок по теме разговора, даже если не помните слов. Нужно один раз скачать %1$s, и всё остаётся на вашем телефоне.</string>
+    <string name="ai_search_closest">Самые близкие звонки</string>
+    <string name="ai_search_failed">Поиск с ИИ сейчас не может работать</string>
+    <string name="ai_search_failed_text">Попробуйте ещё раз через минуту.</string>
+    <string name="ai_search_busy_text">ShizuTalk занят звонком, расшифровкой или сводкой. Поиск начнётся сам, когда всё закончится.</string>
+    <string name="ai_search_memory_text">На телефоне мало памяти. Закройте несколько приложений, и поиск начнётся сам.</string>
+    <string name="ai_search_model_text">Модель поиска с ИИ не загрузилась. Удалите её в настройках в разделе «Поиск с ИИ» и скачайте снова.</string>
+    <string name="notif_downloading_search_model">Скачивание модели для поиска с ИИ</string>
+    <string name="problem_download_search_model">Не удалось скачать модель для поиска с ИИ</string>
+    <string name="ai_search_model">Модель поиска с ИИ</string>
+    <string name="ai_search_model_note">Если выключить поиск с ИИ, модель останется на телефоне. Если удалить модель, место освободится, и её можно будет скачать снова в любое время.</string>
+    <string name="ai_search_on">Включён</string>
+    <string name="ai_search_off">Выключен</string>
+    <string name="ai_search_none">Модель не скачана</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">Подготовка: %1$d из %2$d звонка</item>
+        <item quantity="few">Подготовка: %1$d из %2$d звонков</item>
+        <item quantity="many">Подготовка: %1$d из %2$d звонков</item>
+        <item quantity="other">Подготовка: %1$d из %2$d звонков</item>
+    </plurals>
+    <string name="ai_search_all_dates">Искать за все даты</string>
+</resources>

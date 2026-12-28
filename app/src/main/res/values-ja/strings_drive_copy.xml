@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_remove_copy">スマートフォンから削除</string>
+    <string name="drive_remove_copy_title">このスマートフォンから削除しますか？</string>
+    <string name="drive_remove_copy_text">録音は Google ドライブに残り、そこから再生されます。文字起こしと要約はスマートフォンに残ります。</string>
+    <plurals name="drive_copy_removed">
+        <item quantity="other">%d 件の録音をスマートフォンから削除しました。</item>
+    </plurals>
+    <plurals name="drive_copy_kept">
+        <item quantity="other">Google ドライブのコピーを確認できなかったため、%d 件の録音はスマートフォンに残っています。</item>
+    </plurals>
+</resources>

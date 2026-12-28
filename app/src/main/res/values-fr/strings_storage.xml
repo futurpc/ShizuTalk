@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">Années</string>
+    <string name="auto_delete_unit">Unité</string>
+    <string name="storage_place_section">Emplacement</string>
+    <string name="storage_place_title">Où sont conservés les enregistrements</string>
+    <string name="storage_place_app">Dans ShizuTalk</string>
+    <string name="storage_place_app_hint">Privé. Seul ShizuTalk peut les ouvrir.</string>
+    <string name="storage_place_app_summary">Dans ShizuTalk. Privé. Seul ShizuTalk peut les ouvrir.</string>
+    <string name="storage_place_folder">Dans un dossier de votre choix</string>
+    <string name="storage_place_folder_hint">Les autres applications ayant accès au dossier peuvent les voir et les lire.</string>
+    <string name="storage_place_in_folder">Dans %1$s. Les autres applications ayant accès à ce dossier peuvent les voir et les lire.</string>
+    <string name="storage_folder_unknown">votre dossier</string>
+    <string name="storage_change_folder">Choisir un autre dossier</string>
+    <string name="storage_change_folder_hint">Les nouveaux appels y seront enregistrés. Les enregistrements déjà dans %1$s y restent.</string>
+    <string name="storage_move_title">Déplacer aussi vos enregistrements ?</string>
+    <plurals name="storage_move_text">
+        <item quantity="one">Les nouveaux appels seront enregistrés dans %1$s. Vous avez %2$d enregistrement dans ShizuTalk. Le déplacer aussi ?</item>
+        <item quantity="many">Les nouveaux appels seront enregistrés dans %1$s. Vous avez %2$d enregistrements dans ShizuTalk. Les déplacer aussi ?</item>
+        <item quantity="other">Les nouveaux appels seront enregistrés dans %1$s. Vous avez %2$d enregistrements dans ShizuTalk. Les déplacer aussi ?</item>
+    </plurals>
+    <string name="storage_move_confirm">Les déplacer</string>
+    <string name="storage_move_only_new">Seulement les nouveaux</string>
+    <string name="storage_back_title">Rapatrier les enregistrements ?</string>
+    <plurals name="storage_back_text">
+        <item quantity="one">%2$d enregistrement se trouve dans %1$s. Le rapatrier dans ShizuTalk ou le laisser là-bas ? ShizuTalk peut toujours le lire depuis le dossier.</item>
+        <item quantity="many">%2$d enregistrements se trouvent dans %1$s. Les rapatrier dans ShizuTalk ou les laisser là-bas ? ShizuTalk peut toujours les lire depuis le dossier.</item>
+        <item quantity="other">%2$d enregistrements se trouvent dans %1$s. Les rapatrier dans ShizuTalk ou les laisser là-bas ? ShizuTalk peut toujours les lire depuis le dossier.</item>
+    </plurals>
+    <string name="storage_back_confirm">Les rapatrier</string>
+    <string name="storage_back_leave">Les laisser là</string>
+    <string name="storage_moving_to_folder">Déplacement vers votre dossier : %1$d sur %2$d</string>
+    <string name="storage_moving_to_app">Rapatriement des enregistrements : %1$d sur %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="one">%d enregistrement déplacé.</item>
+        <item quantity="many">%d enregistrements déplacés.</item>
+        <item quantity="other">%d enregistrements déplacés.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="one">%d n\'a pas pu être déplacé et est resté à sa place.</item>
+        <item quantity="many">%d n\'ont pas pu être déplacés et sont restés à leur place.</item>
+        <item quantity="other">%d n\'ont pas pu être déplacés et sont restés à leur place.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="one">Déplacer ici %d autre enregistrement</item>
+        <item quantity="many">Déplacer ici les %d autres enregistrements</item>
+        <item quantity="other">Déplacer ici les %d autres enregistrements</item>
+    </plurals>
+    <string name="storage_move_rest_hint">Enregistrés avant que vous choisissiez le dossier, donc toujours dans ShizuTalk.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="one">Rapatrier %d enregistrement dans ShizuTalk</item>
+        <item quantity="many">Rapatrier %d enregistrements dans ShizuTalk</item>
+        <item quantity="other">Rapatrier %d enregistrements dans ShizuTalk</item>
+    </plurals>
+    <string name="storage_back_rest_hint">Toujours dans votre dossier. ShizuTalk les lit depuis cet emplacement.</string>
+    <string name="storage_audio_missing">L\'enregistrement ne se trouve plus dans son dossier. Il a peut-être été déplacé ou supprimé dans une autre application. La transcription et le résumé sont conservés.</string>
+    <string name="storage_audio_unreadable">Impossible d\'ouvrir l\'enregistrement. Il a peut-être été déplacé ou supprimé dans une autre application.</string>
+</resources>

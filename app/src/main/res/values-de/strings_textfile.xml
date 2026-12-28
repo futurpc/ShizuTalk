@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_text_file">Als Textdatei speichern</string>
+    <string name="text_file_saved">Textdatei gespeichert</string>
+    <string name="text_file_failed">Die Textdatei konnte nicht gespeichert werden</string>
+</resources>

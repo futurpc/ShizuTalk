@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_add_below">Zeile darunter hinzufügen</string>
+    <string name="line_add_title">Zeile hinzufügen</string>
+    <string name="line_add">Hinzufügen</string>
+    <string name="line_deleted">Zeile gelöscht</string>
+    <string name="line_added">Zeile hinzugefügt</string>
+    <string name="line_copy">Kopieren</string>
+    <plurals name="lines_deleted">
+        <item quantity="one">%d Zeile gelöscht</item>
+        <item quantity="other">%d Zeilen gelöscht</item>
+    </plurals>
+</resources>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unit_years">Jahre</string>
+    <string name="auto_delete_unit">Einheit</string>
+    <string name="storage_place_section">Speicherort</string>
+    <string name="storage_place_title">Wo Aufnahmen gespeichert werden</string>
+    <string name="storage_place_app">In ShizuTalk</string>
+    <string name="storage_place_app_hint">Privat. Nur ShizuTalk kann sie öffnen.</string>
+    <string name="storage_place_app_summary">In ShizuTalk. Privat. Nur ShizuTalk kann sie öffnen.</string>
+    <string name="storage_place_folder">In einem Ordner deiner Wahl</string>
+    <string name="storage_place_folder_hint">Andere Apps, die auf den Ordner zugreifen können, können sie sehen und abspielen.</string>
+    <string name="storage_place_in_folder">In %1$s. Andere Apps, die auf diesen Ordner zugreifen können, können sie sehen und abspielen.</string>
+    <string name="storage_folder_unknown">deinem Ordner</string>
+    <string name="storage_change_folder">Anderen Ordner wählen</string>
+    <string name="storage_change_folder_hint">Neue Anrufe werden dort gespeichert. Aufnahmen, die schon in %1$s sind, bleiben dort.</string>
+    <string name="storage_move_title">Auch deine Aufnahmen verschieben?</string>
+    <plurals name="storage_move_text">
+        <item quantity="one">Neue Anrufe werden in %1$s gespeichert. Du hast %2$d Aufnahme in ShizuTalk. Soll sie auch dorthin verschoben werden?</item>
+        <item quantity="other">Neue Anrufe werden in %1$s gespeichert. Du hast %2$d Aufnahmen in ShizuTalk. Sollen sie auch dorthin verschoben werden?</item>
+    </plurals>
+    <string name="storage_move_confirm">Verschieben</string>
+    <string name="storage_move_only_new">Nur neue Anrufe</string>
+    <string name="storage_back_title">Aufnahmen zurückholen?</string>
+    <plurals name="storage_back_text">
+        <item quantity="one">%2$d Aufnahme befindet sich in %1$s. Soll sie zurück in ShizuTalk geholt werden oder dort bleiben? ShizuTalk kann sie weiterhin aus dem Ordner abspielen.</item>
+        <item quantity="other">%2$d Aufnahmen befinden sich in %1$s. Sollen sie zurück in ShizuTalk geholt werden oder dort bleiben? ShizuTalk kann sie weiterhin aus dem Ordner abspielen.</item>
+    </plurals>
+    <string name="storage_back_confirm">Zurückholen</string>
+    <string name="storage_back_leave">Dort lassen</string>
+    <string name="storage_moving_to_folder">Aufnahmen werden in deinen Ordner verschoben, %1$d von %2$d</string>
+    <string name="storage_moving_to_app">Aufnahmen werden zurückgeholt, %1$d von %2$d</string>
+    <plurals name="storage_moved">
+        <item quantity="one">%d Aufnahme verschoben.</item>
+        <item quantity="other">%d Aufnahmen verschoben.</item>
+    </plurals>
+    <plurals name="storage_move_failed">
+        <item quantity="one">%d konnte nicht verschoben werden und ist geblieben, wo sie war.</item>
+        <item quantity="other">%d konnten nicht verschoben werden und sind geblieben, wo sie waren.</item>
+    </plurals>
+    <plurals name="storage_move_rest">
+        <item quantity="one">Die übrige %d Aufnahme hierher verschieben</item>
+        <item quantity="other">Die übrigen %d Aufnahmen hierher verschieben</item>
+    </plurals>
+    <string name="storage_move_rest_hint">Vor der Wahl des Ordners aufgenommen, daher noch in ShizuTalk.</string>
+    <plurals name="storage_back_rest">
+        <item quantity="one">%d Aufnahme zurück in ShizuTalk holen</item>
+        <item quantity="other">%d Aufnahmen zurück in ShizuTalk holen</item>
+    </plurals>
+    <string name="storage_back_rest_hint">Noch in deinem Ordner. ShizuTalk spielt sie von dort ab.</string>
+    <string name="storage_audio_missing">Die Aufnahme ist nicht mehr in ihrem Ordner. Sie wurde vielleicht in einer anderen App verschoben oder gelöscht. Transkript und Zusammenfassung bleiben erhalten.</string>
+    <string name="storage_audio_unreadable">Die Aufnahme lässt sich nicht öffnen. Sie wurde vielleicht in einer anderen App verschoben oder gelöscht.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">Both sides were silent, so the call audio may not have been captured.</string>
+    <string name="summary_no_speech">No speech, so nothing to summarize.</string>
+    <string name="row_no_speech">No speech</string>
+    <string name="summary_too_little">Too little was said in this call to summarize it.</string>
+</resources>

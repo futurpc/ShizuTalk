@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selection_category">Kategori</string>
+    <string name="selection_backup">Cadangkan</string>
+    <string name="selection_download">Download</string>
+    <string name="selection_more">Lainnya</string>
+    <string name="search_open">Telusuri</string>
+    <string name="search_hint">Telusuri panggilan dan transkrip</string>
+    <string name="search_clear">Hapus</string>
+    <string name="search_close">Tutup penelusuran</string>
+    <string name="search_start_title">Telusuri semuanya</string>
+    <string name="search_start_text">Nama, nomor, deskripsi, ringkasan, dan setiap kata yang diucapkan dalam panggilan Anda.</string>
+    <string name="search_none">Tidak ada panggilan yang cocok</string>
+    <string name="search_none_text">Coba gunakan lebih sedikit kata atau hapus filter.</string>
+    <plurals name="search_count">
+        <item quantity="other">%d panggilan</item>
+    </plurals>
+    <string name="filter_contact">Kontak</string>
+    <string name="filter_length">Durasi</string>
+    <string name="filter_date">Tanggal</string>
+    <string name="filter_category">Kategori</string>
+    <string name="filter_direction">Arah</string>
+    <string name="filter_clear_all">Hapus filter</string>
+    <string name="filter_incoming">Masuk</string>
+    <string name="filter_outgoing">Keluar</string>
+    <string name="filter_any">Semua</string>
+    <string name="filter_apply">Terapkan</string>
+    <string name="filter_length_title">Durasi panggilan</string>
+    <string name="filter_length_range">%1$s sampai %2$s</string>
+    <string name="filter_length_over">Lebih dari %1$s</string>
+    <string name="filter_length_under">Kurang dari %1$s</string>
+    <plurals name="filter_minutes">
+        <item quantity="other">%d menit</item>
+    </plurals>
+    <string name="filter_minutes_open">60+ menit</string>
+    <string name="filter_date_range">%1$s sampai %2$s</string>
+    <string name="match_transcript">%1$s pada %2$s</string>
+    <string name="match_transcript_at">Di transkrip pada %1$s</string>
+    <string name="match_summary">Di ringkasan</string>
+    <string name="match_description">Di deskripsi</string>
+    <string name="match_category">Kategori</string>
+    <string name="match_name">Nama</string>
+    <string name="match_number">Nomor</string>
+    <string name="row_own_note">Ada catatan Anda</string>
+    <plurals name="delete_pinned_title">
+        <item quantity="other">Hapus juga %d panggilan yang disematkan?</item>
+    </plurals>
+    <plurals name="delete_pinned_selected">
+        <item quantity="other">Anda memilih %d panggilan.</item>
+    </plurals>
+    <plurals name="delete_pinned_count">
+        <item quantity="other">%d di antaranya disematkan.</item>
+    </plurals>
+    <plurals name="delete_all_pinned">
+        <item quantity="other">Panggilan yang dipilih (%d) sudah disematkan.</item>
+    </plurals>
+    <string name="delete_pinned_keep">Kecuali disematkan</string>
+    <string name="delete_pinned_all">Hapus semua</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_skip">Pular</string>
+    <string name="onb_next">Próximo</string>
+    <string name="onb_get_started">Começar</string>
+    <string name="onb_progress">%1$d de %2$d</string>
+
+    <string name="onb_record_title">As duas vozes de cada ligação</string>
+    <string name="onb_record_body">A gravação começa quando a ligação se conecta e para quando ela termina. Sua voz e a da outra pessoa são salvas separadamente.</string>
+    <string name="onb_transcript_title">Quem disse o quê, por escrito</string>
+    <string name="onb_transcript_body">Depois da ligação, cada voz é transcrita no seu celular, off-line. Toque em qualquer linha para ouvir aquele momento.</string>
+    <string name="onb_summary_title">O essencial, sem ouvir de novo</string>
+    <string name="onb_summary_body">No Pixel 9 e em modelos mais recentes, o Gemini Nano resume cada ligação em uma linha com os principais detalhes, no próprio celular.</string>
+    <string name="onb_drive_title">Guarde suas ligações no seu Drive</string>
+    <string name="onb_drive_body">Se quiser, toque em Conectar o Google Drive em Configurações, Armazenamento. Suas ligações ficam salvas no seu próprio Drive, continuam tocando mesmo depois que você libera espaço e voltam em um celular novo.</string>
+    <string name="onb_modes_title">Você escolhe quais ligações</string>
+    <string name="onb_modes_body">Escolha quais ligações são gravadas automaticamente: contatos, números fora dos seus contatos ou números ocultos, recebidas ou realizadas. Grave qualquer outra ligação com o botão Gravar.</string>
+    <string name="onb_language_title">Transcrições no seu idioma</string>
+    <string name="onb_language_body">Escolha inglês, hebraico, alemão, russo, árabe, hindi, indonésio, japonês, turco ou 25 idiomas europeus. O modelo de voz é baixado uma vez e funciona off-line.</string>
+
+    <string name="onb_demo_name">Marcos Silva</string>
+    <string name="onb_demo_contact">Júlia</string>
+    <string name="onb_demo_now">agora</string>
+    <string name="onb_demo_line1">Oi, aqui é a Ana. Estou ligando por causa do vazamento embaixo da pia da cozinha.</string>
+    <string name="onb_demo_line2">Oi, Ana, aqui é o Marcos. Está muito ruim?</string>
+    <string name="onb_demo_line3">Está pingando há três dias.</string>
+    <string name="onb_demo_line4">Posso ir na quinta às dez da manhã.</string>
+    <string name="onb_demo_sum_1">O encanador Marcos vai consertar o vazamento embaixo da pia da cozinha.</string>
+    <string name="onb_demo_sum_2">Visita: quinta, 10:00, R$ 250 com cano novo</string>
+    <string name="onb_demo_sum_3">Endereço: Rua das Palmeiras, 12, apartamento 5</string>
+</resources>

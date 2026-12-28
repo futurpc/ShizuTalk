@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quality_title">Qualité d\'enregistrement</string>
+    <string name="quality_format">Format</string>
+    <string name="format_opus_hint">Recommandé : jusqu\'à deux fois plus léger que le MP3, avec une voix tout aussi claire. Choisissez MP3 pour ouvrir les enregistrements dans n\'importe quelle application.</string>
+    <string name="format_aac_hint">Se lit dans tous les lecteurs et éditeurs. Les fichiers sont environ deux fois plus volumineux.</string>
+    <string name="quality_level">Qualité</string>
+    <string name="quality_small">Compacte</string>
+    <string name="quality_standard">Standard</string>
+    <string name="quality_high">Élevée</string>
+    <string name="quality_size">Environ %1$s par heure d\'appel.</string>
+    <string name="quality_channels">Voix de l\'appel</string>
+    <string name="channels_stereo">Stéréo</string>
+    <string name="channels_mono">Mono</string>
+    <string name="channels_stereo_hint">Vous et votre interlocuteur sur des canaux séparés, pour que la transcription sache qui a dit quoi.</string>
+    <string name="channels_mono_hint">Les deux voix mélangées sur un seul canal pour des fichiers plus petits. La transcription ne peut pas distinguer qui a parlé.</string>
+    <string name="quality_next_call">Les modifications s\'appliquent à partir du prochain appel.</string>
+    <string name="rules_always">Toujours enregistrer</string>
+    <string name="rules_never">Ne jamais enregistrer</string>
+    <string name="rules_number">Numéro de téléphone</string>
+    <string name="rules_add">Ajouter</string>
+    <string name="rules_remove">Retirer</string>
+    <string name="vibrate_title">Vibrer au début et à la fin de l\'enregistrement</string>
+    <string name="vibrate_hint">Une courte vibration au début, deux à la fin.</string>
+</resources>

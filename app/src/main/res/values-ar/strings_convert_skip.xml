@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="convert_skip_drive">
+        <item quantity="zero">%d تسجيل في Google Drive فقط. نزّله على الهاتف أولًا لتحويله.</item>
+        <item quantity="one">%d تسجيل في Google Drive فقط. نزّله على الهاتف أولًا لتحويله.</item>
+        <item quantity="two">%d تسجيل في Google Drive فقط. نزّلهما على الهاتف أولًا لتحويلهما.</item>
+        <item quantity="few">%d تسجيلات في Google Drive فقط. نزّلها على الهاتف أولًا لتحويلها.</item>
+        <item quantity="many">%d تسجيلًا في Google Drive فقط. نزّلها على الهاتف أولًا لتحويلها.</item>
+        <item quantity="other">%d تسجيل في Google Drive فقط. نزّلها على الهاتف أولًا لتحويلها.</item>
+    </plurals>
+    <plurals name="convert_skip_gone">
+        <item quantity="zero">لا يمكن تحويل %d تسجيل لأن الصوت لم يعد على هذا الهاتف.</item>
+        <item quantity="one">لا يمكن تحويل %d تسجيل لأن الصوت لم يعد على هذا الهاتف.</item>
+        <item quantity="two">لا يمكن تحويل %d تسجيل لأن الصوت لم يعد على هذا الهاتف.</item>
+        <item quantity="few">لا يمكن تحويل %d تسجيلات لأن الصوت لم يعد على هذا الهاتف.</item>
+        <item quantity="many">لا يمكن تحويل %d تسجيلًا لأن الصوت لم يعد على هذا الهاتف.</item>
+        <item quantity="other">لا يمكن تحويل %d تسجيل لأن الصوت لم يعد على هذا الهاتف.</item>
+    </plurals>
+</resources>

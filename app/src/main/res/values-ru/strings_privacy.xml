@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_title">Блокировка приложения</string>
+    <string name="lock_hint">Запрашивать отпечаток пальца, распознавание лица или блокировку экрана при открытии ShizuTalk. В уведомлениях перестанет показываться, кто звонил и что было сказано.</string>
+    <string name="lock_unavailable">Сначала настройте блокировку экрана на телефоне.</string>
+    <string name="lock_after">Блокировать через</string>
+    <string name="lock_after_now">Сразу</string>
+    <string name="lock_after_1m">1 минуту в фоне</string>
+    <string name="lock_after_5m">5 минут в фоне</string>
+    <string name="hide_recents">Скрывать в недавних приложениях</string>
+    <string name="hide_recents_hint">Скрывает превью в списке недавних приложений. Также блокирует скриншоты ShizuTalk.</string>
+    <string name="lock_prompt_title">Разблокировать ShizuTalk</string>
+    <string name="lock_screen_title">ShizuTalk заблокирован</string>
+    <string name="lock_screen_text">Звонки записываются, даже пока приложение заблокировано.</string>
+    <string name="lock_unlock">Разблокировать</string>
+    <string name="lock_notification_text">Звонок готов. Разблокируйте ShizuTalk, чтобы посмотреть его.</string>
+</resources>

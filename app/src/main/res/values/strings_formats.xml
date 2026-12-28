@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="format_mp3_hint">Plays on any phone, computer or car. Files are bigger, and each call takes a few more seconds to save.</string>
+    <string name="share_mixing">Putting both sides together for sharing…</string>
+    <string name="convert_menu">Convert to…</string>
+    <string name="convert_short">Convert</string>
+    <string name="convert_title_one">Convert recording</string>
+    <plurals name="convert_title_many">
+        <item quantity="one">Convert %d recording</item>
+        <item quantity="other">Convert %d recordings</item>
+    </plurals>
+    <string name="convert_text">The recording is replaced by a copy in the new format. The transcript, summary and description stay.</string>
+    <string name="convert_same">Already in this format.</string>
+    <string name="convert_default">New calls are saved as %1$s. You can change that in %2$s.</string>
+    <string name="convert_action">Convert</string>
+    <string name="convert_working">Converting %1$d of %2$d</string>
+    <string name="convert_background">You can close this. It keeps going in the background.</string>
+    <plurals name="convert_done">
+        <item quantity="one">Converted %1$d recording to %2$s.</item>
+        <item quantity="other">Converted %1$d recordings to %2$s.</item>
+    </plurals>
+    <plurals name="convert_failed_count">
+        <item quantity="one">%d recording could not be converted.</item>
+        <item quantity="other">%d recordings could not be converted.</item>
+    </plurals>
+    <string name="convert_hide">Hide</string>
+    <string name="import_section">Import</string>
+    <string name="import_title">Import recordings</string>
+    <string name="import_hint">Audio files from this phone, such as MP3, M4A, OGG, WAV or AMR. They are copied into ShizuTalk, and transcribed when transcripts are on.</string>
+    <string name="import_working">Importing %1$d of %2$d</string>
+    <plurals name="import_done">
+        <item quantity="one">Imported %d recording</item>
+        <item quantity="other">Imported %d recordings</item>
+    </plurals>
+    <plurals name="import_duplicates">
+        <item quantity="one">%d was already imported</item>
+        <item quantity="other">%d were already imported</item>
+    </plurals>
+    <plurals name="import_too_large">
+        <item quantity="one">%d was over 2 GB</item>
+        <item quantity="other">%d were over 2 GB</item>
+    </plurals>
+    <plurals name="import_unsupported">
+        <item quantity="one">%d could not be read</item>
+        <item quantity="other">%d could not be read</item>
+    </plurals>
+    <string name="import_ok">OK</string>
+    <string name="import_label">Imported recording</string>
+    <string name="share_too_many">Too many calls to share at once. Select fewer and try again.</string>
+</resources>

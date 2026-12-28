@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcript_silent">שני הצדדים היו שקטים, כך שייתכן שהאודיו של השיחה לא נקלט.</string>
+    <string name="summary_no_speech">אין דיבור, אז אין מה לסכם.</string>
+    <string name="row_no_speech">אין דיבור</string>
+    <string name="summary_too_little">נאמר מעט מדי בשיחה הזו כדי לסכם אותה.</string>
+</resources>

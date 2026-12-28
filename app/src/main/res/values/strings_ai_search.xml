@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_search_title">AI search</string>
+    <string name="ai_search_hint">Finds a call by what it was about, even when you don\'t remember the words. Everything stays on your phone. Write it as you would say it, with who, when or how long: \"long call with Mom last month about the car\".</string>
+    <string name="ai_search_offer">Find a call by what it was about, even when you don\'t remember the words. It is one download of %1$s, and everything stays on your phone.</string>
+    <string name="ai_search_closest">Closest calls</string>
+    <string name="ai_search_failed">AI search can\'t run right now</string>
+    <string name="ai_search_failed_text">Try again in a minute.</string>
+    <string name="ai_search_busy_text">ShizuTalk is busy with a call, a transcript or a summary. The search starts by itself when that is done.</string>
+    <string name="ai_search_memory_text">Your phone is low on memory. Close some apps, and the search starts by itself.</string>
+    <string name="ai_search_model_text">The AI search model did not load. Delete it in Settings under AI search, then download it again.</string>
+    <string name="notif_downloading_search_model">Downloading the AI search model</string>
+    <string name="problem_download_search_model">The AI search model did not download</string>
+    <string name="ai_search_model">AI search model</string>
+    <string name="ai_search_model_note">Turning AI search off keeps the model on your phone. Deleting the model frees the space, and you can download it again anytime.</string>
+    <string name="ai_search_on">On</string>
+    <string name="ai_search_off">Off</string>
+    <string name="ai_search_none">Not downloaded</string>
+    <plurals name="ai_search_preparing">
+        <item quantity="one">Preparing %1$d of %2$d call</item>
+        <item quantity="other">Preparing %1$d of %2$d calls</item>
+    </plurals>
+    <string name="ai_search_all_dates">Search all dates</string>
+</resources>
