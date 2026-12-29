@@ -149,7 +149,7 @@ In some places everyone on a call must agree to be recorded. Follow the law wher
 
 ## Status
 
-Version 2.17 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Three parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, Wi-Fi calls on Samsung phones, and calls in apps that do not report them to Android, such as Telegram. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
+Version 2.18 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Three parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, Wi-Fi calls on Samsung phones, and calls in apps that do not report them to Android, such as Telegram. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
 
 ## Building
 

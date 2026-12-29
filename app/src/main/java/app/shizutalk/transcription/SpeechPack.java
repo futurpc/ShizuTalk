@@ -135,6 +135,10 @@ public enum SpeechPack {
         return new ArrayList<>(out);
     }
 
+    public boolean writesLatin() {
+        return "Latn".equals(ULocale.addLikelySubtags(ULocale.forLanguageTag(id)).getScript());
+    }
+
     public String title(Locale ui) {
         return LocaleDisplayNames.getInstance(ULocale.forLocale(ui), DisplayContext.DIALECT_NAMES, DisplayContext.CAPITALIZATION_FOR_UI_LIST_OR_MENU)
                 .localeDisplayName(ULocale.forLanguageTag(id));

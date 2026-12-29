@@ -97,6 +97,102 @@ public class MissedSpeechTest {
     }
 
     @Test
+    public void bothCopiesFollowEachOtherTooCloselyToEndASentence() {
+        float[] clip = new float[3200];
+        Arrays.fill(clip, 0.5f);
+        float[] sound = MissedSpeech.twice(clip);
+        int quarter = MissedSpeech.RATE / 4;
+        int first = -1, last = -1, longestGap = 0;
+        for (int i = 0; i < sound.length; i++) {
+            if (sound[i] != 0) {
+                if (first < 0) first = i;
+                if (last >= 0) longestGap = Math.max(longestGap, i - last - 1);
+                last = i;
+            }
+        }
+        assertEquals(2 * clip.length, countNonZero(sound));
+        assertTrue(longestGap > 0 && longestGap < quarter);
+        assertTrue(sound.length - last - 1 < quarter);
+        assertTrue(first > 0);
+    }
+
+    @Test
+    public void theCallBeforeTheClipComesFirstAndItsWordsAreLeftOut() {
+        float[] before = new float[MissedSpeech.CONTEXT];
+        Arrays.fill(before, 0.25f);
+        float[] clip = new float[3200];
+        Arrays.fill(clip, 0.5f);
+        float[] sound = MissedSpeech.twice(before, clip);
+        assertEquals(0.25f, sound[0], 0);
+        assertEquals(0.5f, sound[before.length], 0);
+        double lead = (double) before.length / MissedSpeech.RATE;
+        List<TimedWords.Word> heard = Arrays.asList(word("tomorrow", lead - 0.6, lead - 0.3), word("fine,", lead + 0.05, lead + 0.1),
+                word("fine.", lead + 0.4, lead + 0.45));
+        List<TimedWords.Word> out = MissedSpeech.agreed(heard, clip.length, 7, before.length);
+        assertEquals(1, out.size());
+        assertEquals("fine,", out.get(0).text);
+        assertTrue(out.get(0).start >= 7 && out.get(0).start < 7.2);
+        assertTrue(MissedSpeech.agreed(Arrays.asList(word("tomorrow", lead - 0.6, lead - 0.3), word("fine.", lead + 0.4, lead + 0.45)),
+                clip.length, 7, before.length).isEmpty());
+    }
+
+    @Test
+    public void aLatinLineStandingAloneInAnotherScriptIsHeardAgain() {
+        List<TimedWords.Word> words = Arrays.asList(word("שלום", 1, 1.3), word("לכולם", 1.4, 1.8), word("He", 4, 4.1), word("just", 4.2, 4.4),
+                word("אני", 7, 7.2), word("בדדליין", 7.3, 7.6), word("deadline", 7.7, 7.9), word("עכשיו", 8, 8.3), word("12", 12, 12.2));
+        List<TimedWords.Word> out = MissedSpeech.trusted(words);
+        assertEquals(7, out.size());
+        for (TimedWords.Word w : out) assertTrue(!w.text.equals("He") && !w.text.equals("just"));
+        assertEquals("deadline", out.get(4).text);
+        assertEquals("12", out.get(6).text);
+    }
+
+    @Test
+    public void latinIsDoubtedOnlyWhenTheLanguageAndTheCallAreInAnotherScript() {
+        List<TimedWords.Word> hebrew = Arrays.asList(word("שלום", 1, 1.3), word("לכולם", 1.4, 1.8), word("He", 4, 4.1));
+        List<TimedWords.Word> english = new ArrayList<>();
+        for (int i = 0; i < 12; i++) english.add(word("morning", i, i + 0.5));
+        assertTrue(MissedSpeech.doubtsLatin(false, hebrew));
+        assertTrue(MissedSpeech.doubtsLatin(false, Collections.singletonList(word("He", 4, 4.1))));
+        assertTrue(MissedSpeech.doubtsLatin(false, Collections.emptyList()));
+        assertTrue(!MissedSpeech.doubtsLatin(false, english));
+        assertTrue(!MissedSpeech.doubtsLatin(true, hebrew));
+    }
+
+    @Test
+    public void onlyWordsInTheCallsOwnScriptOrNumbersAreAdded() {
+        List<TimedWords.Word> out = MissedSpeech.notLatin(Arrays.asList(word("Yes,", 1, 1.2), word("כן", 2, 2.2), word("7", 3, 3.1)));
+        assertEquals(2, out.size());
+        assertEquals("כן", out.get(0).text);
+    }
+
+    @Test
+    public void theOtherSideTalkingDuringASpanIsSeen() {
+        boolean[] voice = MissedSpeech.voice(speech(1000, new int[]{100, 300}), 1000, null);
+        assertTrue(MissedSpeech.talking(voice, new MissedSpeech.Span(150, 250)));
+        assertTrue(MissedSpeech.talking(voice, new MissedSpeech.Span(260, 360)));
+        assertTrue(!MissedSpeech.talking(voice, new MissedSpeech.Span(295, 395)));
+        assertTrue(!MissedSpeech.talking(voice, new MissedSpeech.Span(320, 400)));
+        assertTrue(!MissedSpeech.talking(null, new MissedSpeech.Span(150, 250)));
+    }
+
+    @Test
+    public void ourOwnWordsLeakingIntoTheOtherSideAreNotTheirVoice() {
+        float[] other = speech(1000, new int[]{100, 300}, new int[]{500, 560});
+        boolean[] leaked = new boolean[1000];
+        Arrays.fill(leaked, 495, 565, true);
+        boolean[] voice = MissedSpeech.voice(other, 1000, leaked);
+        assertTrue(MissedSpeech.talking(voice, new MissedSpeech.Span(150, 250)));
+        assertTrue(!MissedSpeech.talking(voice, new MissedSpeech.Span(500, 560)));
+    }
+
+    private static int countNonZero(float[] x) {
+        int n = 0;
+        for (float v : x) if (v != 0) n++;
+        return n;
+    }
+
+    @Test
     public void foundWordsJoinTheOthersInOrder() {
         List<TimedWords.Word> all = MissedSpeech.join(Arrays.asList(word("a", 1, 2), word("c", 6, 7)), Collections.singletonList(word("b", 4, 5)));
         assertEquals("b", all.get(1).text);

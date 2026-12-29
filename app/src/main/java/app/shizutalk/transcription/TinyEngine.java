@@ -26,8 +26,9 @@ final class TinyEngine {
     private TinyEngine() {
     }
 
-    static synchronized List<SpeechEngine.Piece> transcribe(SpeechModel model, File root, String language, String names, File audio, int channel,
-                                                            SpeechEngine.Analysis a, boolean[] leaked, float gain, SpeechEngine.Job job)
+    static synchronized List<SpeechEngine.Piece> transcribe(SpeechModel model, File root, String language, boolean latin, String names,
+                                                            File audio, int channel, SpeechEngine.Analysis a, boolean[] leaked,
+                                                            boolean[] otherVoice, float gain, SpeechEngine.Job job)
             throws IOException {
         int big = TinyAsr.pin();
         long file = 0;
@@ -36,15 +37,19 @@ final class TinyEngine {
             job.onProgress(0.05f);
             file = TinyAsr.fileNew(models, language, BEAM, names.getBytes(StandardCharsets.UTF_8));
             List<TimedWords.Word> words = decode(file, audio, channel, a, leaked, gain, job);
+            List<TimedWords.Word> kept = words;
             List<TimedWords.Word> missed = new ArrayList<>();
             try {
-                missed = missed(language, audio, channel, a, leaked, words, job);
+                boolean doubt = MissedSpeech.doubtsLatin(latin, words);
+                List<TimedWords.Word> trusted = doubt ? MissedSpeech.trusted(words) : words;
+                missed = missed(language, audio, channel, a, leaked, otherVoice, trusted, doubt, job);
+                kept = trusted;
             } catch (CancellationException e) {
                 throw e;
             } catch (IOException | RuntimeException e) {
                 Log.w(TAG, "second pass failed", e);
             }
-            return TimedWords.pieces(MissedSpeech.join(words, missed), a.samples);
+            return TimedWords.pieces(MissedSpeech.join(kept, missed), a.samples);
         } finally {
             if (file != 0) TinyAsr.fileFree(file);
             TinyAsr.unpin();
@@ -93,8 +98,9 @@ final class TinyEngine {
         return words;
     }
 
-    private static List<TimedWords.Word> missed(String language, File audio, int channel, SpeechEngine.Analysis a,
-                                                boolean[] leaked, List<TimedWords.Word> words, SpeechEngine.Job job) throws IOException {
+    private static List<TimedWords.Word> missed(String language, File audio, int channel, SpeechEngine.Analysis a, boolean[] leaked,
+                                                boolean[] otherVoice, List<TimedWords.Word> words, boolean doubt, SpeechEngine.Job job)
+            throws IOException {
         List<TimedWords.Word> found = new ArrayList<>();
         List<MissedSpeech.Span> spans = MissedSpeech.find(a.energy, a.frames, leaked, words);
         if (spans.isEmpty()) return found;
@@ -116,24 +122,73 @@ final class TinyEngine {
             }
             pos[0] += n;
         });
+        List<Integer> retry = new ArrayList<>();
         for (int i = 0; i < clips.length; i++) {
             if (job.isCancelled()) throw new CancellationException();
-            if (clips[i] != null) found.addAll(again(language, clips[i], spans.get(i).from / 100.0, job));
-            job.onProgress(0.9f + 0.1f * (i + 1) / clips.length);
+            MissedSpeech.Span span = spans.get(i);
+            if (clips[i] != null) {
+                List<TimedWords.Word> heard = again(language, null, MissedSpeech.level(clips[i]), span.from / 100.0, doubt, job);
+                found.addAll(heard);
+                if (heard.isEmpty() && !MissedSpeech.talking(otherVoice, span) && retry.size() < MissedSpeech.MOST_RETRIES
+                        && span.to - span.from <= MissedSpeech.RETRY_FRAMES && (long) span.from * FRAME >= RATE / 2) {
+                    retry.add(i);
+                }
+            }
+            job.onProgress(0.9f + 0.07f * (i + 1) / clips.length);
         }
-        Log.i(TAG, "second pass: " + spans.size() + " spans without words, " + found.size() + " words found");
+        int first = found.size();
+        if (!retry.isEmpty()) {
+            try {
+                float[][] before = before(audio, spans, retry, job);
+                for (int k = 0; k < before.length; k++) {
+                    if (job.isCancelled()) throw new CancellationException();
+                    int i = retry.get(k);
+                    if (before[k] != null) {
+                        found.addAll(again(language, MissedSpeech.level(before[k]), clips[i], spans.get(i).from / 100.0, doubt, job));
+                    }
+                    job.onProgress(0.97f + 0.03f * (k + 1) / before.length);
+                }
+            } catch (CancellationException e) {
+                throw e;
+            } catch (IOException | RuntimeException e) {
+                Log.w(TAG, "listening again with the call before failed", e);
+            }
+        }
+        Log.i(TAG, "second pass: " + spans.size() + " spans without words, " + first + " words found, "
+                + (found.size() - first) + " more with the call before them in " + retry.size() + " retries");
         return found;
     }
 
-    private static List<TimedWords.Word> again(String language, float[] clip, double at, SpeechEngine.Job job) throws IOException {
-        float[] sound = MissedSpeech.twice(MissedSpeech.level(clip));
+    private static float[][] before(File audio, List<MissedSpeech.Span> spans, List<Integer> retry, SpeechEngine.Job job) throws IOException {
+        final float[][] out = new float[retry.size()][];
+        final long[] pos = {0};
+        AudioStream.decode(audio, -1, (y, n) -> {
+            if (job.isCancelled()) throw new CancellationException();
+            for (int k = 0; k < out.length; k++) {
+                long to = (long) spans.get(retry.get(k)).from * FRAME;
+                long from = Math.max(0, to - MissedSpeech.CONTEXT);
+                if (pos[0] + n <= from || pos[0] >= to) continue;
+                if (out[k] == null) out[k] = new float[(int) (to - from)];
+                for (int i = (int) Math.max(0, from - pos[0]); i < n && pos[0] + i < to; i++) out[k][(int) (pos[0] + i - from)] = y[i];
+            }
+            pos[0] += n;
+        });
+        return out;
+    }
+
+    private static List<TimedWords.Word> again(String language, float[] before, float[] clip, double at, boolean doubt, SpeechEngine.Job job)
+            throws IOException {
+        float[] sound = before == null ? MissedSpeech.twice(clip) : MissedSpeech.twice(before, clip);
         long file = TinyAsr.fileNew(models, language, BEAM, new byte[0]);
         try {
             TinyAsr.filePush(file, sound, sound.length);
             TinyAsr.fileFinish(file);
             List<TimedWords.Word> heard = new ArrayList<>();
             drain(file, heard, job);
-            return MissedSpeech.agreed(heard, clip.length, at);
+            List<TimedWords.Word> agreed = before == null
+                    ? MissedSpeech.agreed(heard, clip.length, at)
+                    : MissedSpeech.agreed(heard, clip.length, at, before.length);
+            return doubt ? MissedSpeech.notLatin(agreed) : agreed;
         } finally {
             TinyAsr.fileFree(file);
         }

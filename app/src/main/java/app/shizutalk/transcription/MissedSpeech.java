@@ -20,6 +20,10 @@ final class MissedSpeech {
     static final int RATE = SpeechEngine.RATE;
     static final int MOST_SPANS = 400;
     static final int MOST_FRAMES = 18_000;
+    static final int MOST_RETRIES = 40;
+    static final int RETRY_FRAMES = 150;
+    static final int CONTEXT = RATE * 2;
+    static final int LATIN_CALL = 20;
     private static final float PEAK = 0.7f;
     private static final float MOST_GAIN = 100f;
     private static final double FLOOR_PERCENTILE = 0.1;
@@ -33,8 +37,10 @@ final class MissedSpeech {
     private static final int EDGE = 8;
     private static final int AROUND = 25;
     private static final double SAME_WORD = 0.5;
+    private static final double FIRST_HEARD = 0.1;
     private static final int LEAD = RATE * 2 / 5;
-    private static final int TAIL = RATE * 3 / 5;
+    private static final int GAP = RATE / 10;
+    private static final int TAIL = RATE / 10;
 
     private MissedSpeech() {
     }
@@ -77,6 +83,21 @@ final class MissedSpeech {
         return energy[f] >= threshold && (leaked == null || f >= leaked.length || !leaked[f]);
     }
 
+    static boolean[] voice(float[] energy, int frames, boolean[] leaked) {
+        boolean[] out = new boolean[frames];
+        double threshold = threshold(energy, frames, leaked);
+        if (threshold <= 0) return out;
+        for (int f = 0; f < frames; f++) out[f] = voiced(energy, leaked, f, threshold);
+        return out;
+    }
+
+    static boolean talking(boolean[] voice, Span span) {
+        if (voice == null) return false;
+        int voiced = 0;
+        for (int f = span.from; f < span.to && f < voice.length; f++) if (voice[f]) voiced++;
+        return voiced * 10 > span.to - span.from;
+    }
+
     private static double threshold(float[] energy, int frames, boolean[] leaked) {
         double[] heard = new double[frames];
         int n = 0;
@@ -99,13 +120,27 @@ final class MissedSpeech {
     }
 
     static float[] twice(float[] clip) {
-        float[] out = new float[LEAD + clip.length + LEAD + clip.length + TAIL];
-        System.arraycopy(clip, 0, out, LEAD, clip.length);
-        System.arraycopy(clip, 0, out, LEAD + clip.length + LEAD, clip.length);
+        return twice(new float[LEAD], clip);
+    }
+
+    static float[] twice(float[] before, float[] clip) {
+        float[] out = new float[before.length + clip.length + GAP + clip.length + TAIL];
+        System.arraycopy(before, 0, out, 0, before.length);
+        System.arraycopy(clip, 0, out, before.length, clip.length);
+        System.arraycopy(clip, 0, out, before.length + clip.length + GAP, clip.length);
         return out;
     }
 
     static List<TimedWords.Word> agreed(List<TimedWords.Word> heard, int length, double at) {
+        return agreed(heard, length, at, LEAD);
+    }
+
+    static List<TimedWords.Word> agreed(List<TimedWords.Word> heard, int length, double at, int lead) {
+        if (lead > LEAD) {
+            List<TimedWords.Word> after = new ArrayList<>();
+            for (TimedWords.Word w : heard) if (w.start >= (double) lead / RATE - FIRST_HEARD) after.add(w);
+            heard = after;
+        }
         String all = plain(heard);
         String said = all.substring(0, all.length() / 2);
         if (said.isEmpty() || !all.equals(said + said)) return new ArrayList<>();
@@ -116,8 +151,8 @@ final class MissedSpeech {
         List<TimedWords.Word> out = new ArrayList<>();
         double end = at + (double) length / RATE;
         for (TimedWords.Word w : first) {
-            double start = clamp(at + w.start - (double) LEAD / RATE, at, end);
-            out.add(new TimedWords.Word(w.text, start, clamp(at + w.end - (double) LEAD / RATE, start, end), w.join));
+            double start = clamp(at + w.start - (double) lead / RATE, at, end);
+            out.add(new TimedWords.Word(w.text, start, clamp(at + w.end - (double) lead / RATE, start, end), w.join));
         }
         return out;
     }
@@ -141,6 +176,54 @@ final class MissedSpeech {
             if (apart < -0.05 || apart < SAME_WORD && said.equals(plain(Collections.singletonList(w)))) return true;
         }
         return false;
+    }
+
+    static boolean doubtsLatin(boolean languageIsLatin, List<TimedWords.Word> words) {
+        if (languageIsLatin) return false;
+        int latin = 0, other = 0;
+        for (TimedWords.Word w : words) {
+            latin += letters(w.text, true);
+            other += letters(w.text, false);
+        }
+        return latin <= other || latin < LATIN_CALL;
+    }
+
+    static List<TimedWords.Word> notLatin(List<TimedWords.Word> found) {
+        List<TimedWords.Word> out = new ArrayList<>();
+        for (TimedWords.Word w : found) if (letters(w.text, false) > 0 || letters(w.text, true) == 0) out.add(w);
+        return out;
+    }
+
+    static List<TimedWords.Word> trusted(List<TimedWords.Word> words) {
+        List<TimedWords.Word> out = new ArrayList<>();
+        double lastOwn = Double.NEGATIVE_INFINITY;
+        int i = 0;
+        while (i < words.size()) {
+            TimedWords.Word w = words.get(i);
+            if (letters(w.text, false) > 0 || letters(w.text, true) == 0) {
+                if (letters(w.text, false) > 0) lastOwn = w.end;
+                out.add(w);
+                i++;
+                continue;
+            }
+            int j = i;
+            while (j < words.size() && letters(words.get(j).text, false) == 0) j++;
+            double nextOwn = j < words.size() ? words.get(j).start : Double.POSITIVE_INFINITY;
+            boolean alone = w.start - lastOwn >= TimedWords.PAUSE && nextOwn - words.get(j - 1).end >= TimedWords.PAUSE;
+            for (int k = i; k < j; k++) if (!alone || letters(words.get(k).text, true) == 0) out.add(words.get(k));
+            i = j;
+        }
+        return out;
+    }
+
+    private static int letters(String text, boolean latin) {
+        int n = 0;
+        for (int i = 0; i < text.length(); ) {
+            int c = text.codePointAt(i);
+            if (Character.isLetter(c) && (Character.UnicodeScript.of(c) == Character.UnicodeScript.LATIN) == latin) n++;
+            i += Character.charCount(c);
+        }
+        return n;
     }
 
     static List<TimedWords.Word> join(List<TimedWords.Word> words, List<TimedWords.Word> found) {
