@@ -3,4 +3,18 @@
     <string name="transcribe_again">Расшифровать заново</string>
     <string name="transcribe_again_title">Расшифровать заново?</string>
     <string name="transcribe_again_text">Ваши изменения в этой расшифровке будут заменены новой расшифровкой.</string>
+    <string name="transcribe_again_skip_edited">Кроме изменённых</string>
+    <string name="transcribe_again_include_edited">Расшифровать все</string>
+    <plurals name="transcribe_again_edited_some">
+        <item quantity="one">У %d из этих звонков есть расшифровка с вашими изменениями. Новая расшифровка заменит их.</item>
+        <item quantity="few">У %d из этих звонков есть расшифровки с вашими изменениями. Новые расшифровки заменят их.</item>
+        <item quantity="many">У %d из этих звонков есть расшифровки с вашими изменениями. Новые расшифровки заменят их.</item>
+        <item quantity="other">У %d из этих звонков есть расшифровки с вашими изменениями. Новые расшифровки заменят их.</item>
+    </plurals>
+    <plurals name="transcribe_again_edited_all">
+        <item quantity="one">В %d расшифровке есть ваши изменения. Новая расшифровка заменит их.</item>
+        <item quantity="few">В %d расшифровках есть ваши изменения. Новые расшифровки заменят их.</item>
+        <item quantity="many">В %d расшифровках есть ваши изменения. Новые расшифровки заменят их.</item>
+        <item quantity="other">В %d расшифровках есть ваши изменения. Новые расшифровки заменят их.</item>
+    </plurals>
 </resources>

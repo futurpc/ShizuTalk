@@ -30,4 +30,31 @@ class TranscriptMergeTest {
     @Test fun dropsBlankPieces() {
         assertEquals(0, TranscriptMerge.merge(listOf(Segment(0, 10, Speaker.THEM, "  "))).size)
     }
+
+    private fun line(from: Double, words: Int, name: String) = (0 until words).map { TimedWords.Word("$name$it", from + it * 0.4, from + it * 0.4 + 0.3, false) }
+
+    private fun segments(words: List<TimedWords.Word>, other: List<TimedWords.Word>, speaker: Speaker) =
+        TimedWords.pieces(words, 20L * SpeechEngine.RATE, TimedWords.starts(other)).map { Segment(it.from * 1000 / SpeechEngine.RATE, it.to * 1000 / SpeechEngine.RATE, speaker, it.text) }
+
+    @Test fun aLineSplitWhereTheOtherSideStartsIsJoinedAgainWhenTheGateDropsThatLine() {
+        val mine = line(1.0, 15, "w")
+        val theirs = line(3.5, 1, "hm")
+        val raw = TranscriptMerge.merge(segments(mine, theirs, Speaker.ME), segments(theirs, mine, Speaker.THEM))
+        assertEquals(listOf(Speaker.ME, Speaker.THEM, Speaker.ME), raw.map { it.speaker })
+        val kept = SpeechGate.clean(raw) { if (it.speaker == Speaker.THEM) 0f else 30f }
+        assertEquals(listOf(Speaker.ME, Speaker.ME), kept.map { it.speaker })
+        val shown = TranscriptMerge.shown(raw, kept)
+        assertEquals(listOf(Speaker.ME), shown.segments.map { it.speaker })
+        assertEquals((0 until 15).joinToString(" ") { "w$it" }, shown.segments[0].text)
+        assertEquals(listOf(Speaker.THEM), shown.dropped.map { it.speaker })
+    }
+
+    @Test fun aLineSplitWhereTheOtherSideStartsStaysSplitWhenThatLineIsShown() {
+        val mine = line(1.0, 15, "w")
+        val theirs = line(3.5, 2, "yes")
+        val raw = TranscriptMerge.merge(segments(mine, theirs, Speaker.ME), segments(theirs, mine, Speaker.THEM))
+        val shown = TranscriptMerge.shown(raw, SpeechGate.clean(raw) { 30f })
+        assertEquals(listOf(Speaker.ME, Speaker.THEM, Speaker.ME), shown.segments.map { it.speaker })
+        assertEquals(emptyList<Segment>(), shown.dropped)
+    }
 }

@@ -14,6 +14,11 @@ final class Crosstalk {
     static final double ACTIVE_LEVEL = 0.1;
     static final double COUPLING_PERCENTILE = 0.5;
     static final int MIN_COUPLING_FRAMES = 50;
+    static final double QUIET_COUPLING_PERCENTILE = 0.1;
+    static final double OWN_VOICE = 0.05;
+    static final int OWN_RUN_FRAMES = 8;
+    static final int KEEP_FRAMES = 10;
+    static final int HOLE_FRAMES = 20;
 
     static final int MAX_ECHO_LAG = 100;
     static final int MIN_ENVELOPE_FRAMES = 100;
@@ -71,6 +76,8 @@ final class Crosstalk {
         dropShortRuns(mineOut);
         closeGaps(theirsOut);
         dropShortRuns(theirsOut);
+        keepOwnWords(mineOut, mine, mineFrames);
+        keepOwnWords(theirsOut, theirs, theirsFrames);
         return new boolean[][]{mineOut, theirsOut};
     }
 
@@ -263,12 +270,44 @@ final class Crosstalk {
 
     static double coupling(float[] own, double[] mine, double[] loudest, int frames) {
         double[] ratios = new double[frames];
-        int n = 0;
+        int n = 0, active = 0;
         for (int f = 0; f < frames; f++) {
+            if (loudest[f] >= ACTIVE_LEVEL) active++;
             if (own[f] >= FLOOR && loudest[f] >= ACTIVE_LEVEL) ratios[n++] = mine[f] / loudest[f];
         }
         if (n < MIN_COUPLING_FRAMES) return Double.MAX_VALUE;
-        return percentile(ratios, n, COUPLING_PERCENTILE);
+        return percentile(ratios, n, n * 2 < active ? QUIET_COUPLING_PERCENTILE : COUPLING_PERCENTILE);
+    }
+
+    static void keepOwnWords(boolean[] mask, float[] energy, int frames) {
+        double voice = level(energy, frames) * OWN_VOICE;
+        if (voice <= 0) return;
+        int n = Math.min(mask.length, frames);
+        boolean[] own = new boolean[n];
+        int f = 0;
+        while (f < n) {
+            if (mask[f] || energy[f] < voice) {
+                f++;
+                continue;
+            }
+            int end = f;
+            while (end < n && !mask[end] && energy[end] >= voice) end++;
+            if (end - f >= OWN_RUN_FRAMES) Arrays.fill(own, f, end, true);
+            f = end;
+        }
+        int last = -1;
+        for (f = 0; f < n; f++) {
+            if (!own[f]) continue;
+            if (last >= 0 && f - last - 1 <= HOLE_FRAMES) Arrays.fill(mask, last + 1, f, false);
+            last = f;
+        }
+        boolean[] keep = own.clone();
+        for (f = 0; f < n; f++) {
+            if (!own[f]) continue;
+            if (f > 0 && !own[f - 1]) Arrays.fill(keep, Math.max(0, f - KEEP_FRAMES), f, true);
+            if (f + 1 < n && !own[f + 1]) Arrays.fill(keep, f + 1, Math.min(n, f + 1 + KEEP_FRAMES), true);
+        }
+        for (f = 0; f < n; f++) if (keep[f]) mask[f] = false;
     }
 
     static double level(float[] energy, int frames) {

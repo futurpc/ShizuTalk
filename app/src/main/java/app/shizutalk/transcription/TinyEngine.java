@@ -26,7 +26,7 @@ final class TinyEngine {
     private TinyEngine() {
     }
 
-    static synchronized List<SpeechEngine.Piece> transcribe(SpeechModel model, File root, String language, boolean latin, String names,
+    static synchronized List<TimedWords.Word> transcribe(SpeechModel model, File root, String language, boolean latin, String names,
                                                             File audio, int channel, SpeechEngine.Analysis a, boolean[] leaked,
                                                             boolean[] otherVoice, float gain, SpeechEngine.Job job)
             throws IOException {
@@ -49,7 +49,7 @@ final class TinyEngine {
             } catch (IOException | RuntimeException e) {
                 Log.w(TAG, "second pass failed", e);
             }
-            return TimedWords.pieces(MissedSpeech.join(kept, missed), a.samples);
+            return MissedSpeech.join(kept, missed);
         } finally {
             if (file != 0) TinyAsr.fileFree(file);
             TinyAsr.unpin();

@@ -232,4 +232,22 @@ class CallsViewTest {
         )
         assertEquals(listOf("local"), CallsView.shareable(calls).map { it.id })
     }
+
+    @Test
+    fun transcribingSeveralCallsSitsInTheMoreMenu() {
+        val few = CallsView.selectionBar(backUp = false, download = false, convert = false, transcribe = true)
+        assertEquals(listOf(BarAction.PIN, BarAction.SHARE, BarAction.DELETE), few.shown)
+        assertEquals(listOf(BarAction.CATEGORY, BarAction.TRANSCRIBE), few.more)
+
+        val noShare = CallsView.selectionBar(backUp = false, download = false, convert = false, share = false, transcribe = true)
+        assertEquals(listOf(BarAction.PIN, BarAction.CATEGORY, BarAction.DELETE), noShare.shown)
+        assertEquals(listOf(BarAction.TRANSCRIBE), noShare.more)
+
+        val drive = CallsView.selectionBar(backUp = true, download = true, removeCopy = true, transcribe = true)
+        assertEquals(listOf(BarAction.PIN, BarAction.SHARE, BarAction.DELETE), drive.shown)
+        assertEquals(
+            listOf(BarAction.DOWNLOAD, BarAction.BACK_UP, BarAction.CATEGORY, BarAction.CONVERT, BarAction.REMOVE_COPY, BarAction.TRANSCRIBE),
+            drive.more,
+        )
+    }
 }

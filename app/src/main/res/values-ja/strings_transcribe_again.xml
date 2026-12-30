@@ -3,4 +3,12 @@
     <string name="transcribe_again">もう一度文字起こし</string>
     <string name="transcribe_again_title">もう一度文字起こししますか？</string>
     <string name="transcribe_again_text">この文字起こしへの編集内容は、新しい文字起こしに置き換えられます。</string>
+    <string name="transcribe_again_skip_edited">編集済みは除く</string>
+    <string name="transcribe_again_include_edited">すべて文字起こし</string>
+    <plurals name="transcribe_again_edited_some">
+        <item quantity="other">このうち %d 件の通話の文字起こしは編集されています。もう一度文字起こしすると、編集内容は置き換えられます。</item>
+    </plurals>
+    <plurals name="transcribe_again_edited_all">
+        <item quantity="other">%d 件の文字起こしに編集内容があります。新しい文字起こしに置き換えられます。</item>
+    </plurals>
 </resources>

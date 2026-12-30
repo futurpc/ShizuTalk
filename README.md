@@ -24,12 +24,12 @@ No root, no account. Your calls stay on the phone unless you turn on Google Driv
 
 Android does not let regular apps hear calls, and built-in recorders announce themselves, work in few countries or keep transcripts for the newest phones. ShizuTalk takes another route:
 
-- **Both sides, on their own channels**, so the transcript knows who said what.
+- **Both sides, on their own channels**, so the transcript knows who said what, and a reply shows where it was said, even when you talk at the same time.
 - **Offline transcripts** in 75 languages, from English, Spanish and Hebrew to Hindi, Chinese and Japanese.
 - **Summaries on the phone:** one sentence with the key details, plus a few words in the call list.
 - **You choose which calls:** contacts, other numbers and hidden numbers, incoming and outgoing, with always and never exceptions, and which apps' calls (WhatsApp, Telegram, Signal, Meet and others) are recorded, separately for a work profile.
 - **Any other call** can be recorded from the notification or from an optional floating button, both on the lock screen too. The button is allowed in one tap.
-- **Easy to find:** contact photos, the app's name on WhatsApp, Telegram and other app calls, with who called when the app shows it, Incoming, Outgoing and Pinned filters, categories with your own icons and colors, in your own order, that can fill themselves by rules (contacts, words said in the call, phone or app, direction, length), and search across every transcript and every setting. Swipe a call to pin, delete, back up or share it, or long press and drag to select several.
+- **Easy to find:** contact photos, the app's name on WhatsApp, Telegram and other app calls, with who called when the app shows it, Incoming, Outgoing and Pinned filters, categories with your own icons and colors, in your own order, that can fill themselves by rules (contacts, words said in the call, phone or app, direction, length), and search across every transcript and every setting. Swipe a call to pin, delete, back up or share it, or long press and drag to select several, for example to transcribe them again.
 - **Home screen widget:** your recent calls. Tap one to open its transcript, or press play. With the app lock on, it shows no names or numbers.
 - **AI search (optional):** find a call by what it was about, even when you don't remember the words. Write it as you would say it, in English or Hebrew, with who, when or how long: "long call with Mom last month about the car". It runs on the phone after a 417 MB download.
 - **Your files:** Opus, AAC or MP3; share a whole call in an instant, several calls at once, or just a part, save its summary and transcript as a text file, or import audio from the phone.
@@ -149,7 +149,7 @@ In some places everyone on a call must agree to be recorded. Follow the law wher
 
 ## Status
 
-Version 2.18 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Three parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, Wi-Fi calls on Samsung phones, and calls in apps that do not report them to Android, such as Telegram. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
+Version 2.19 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Three parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, Wi-Fi calls on Samsung phones, and calls in apps that do not report them to Android, such as Telegram. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
 
 ## Building
 

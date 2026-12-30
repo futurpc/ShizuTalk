@@ -63,4 +63,43 @@ public class TimedWordsTest {
         assertEquals("今日は", out.get(0).text);
         assertTrue(TimedWords.pieces(Collections.emptyList(), RATE).isEmpty());
     }
+
+    private static List<TimedWords.Word> line(double from, int words) {
+        TimedWords.Word[] out = new TimedWords.Word[words];
+        for (int i = 0; i < words; i++) out[i] = word("w" + i, from + i * 0.4, from + i * 0.4 + 0.3);
+        return Arrays.asList(out);
+    }
+
+    @Test
+    public void aLineIsSplitWhereTheOtherSideStartsTalkingInsideIt() {
+        List<SpeechEngine.Piece> out = TimedWords.pieces(line(1.0, 15), 10 * RATE, Collections.singletonList(3.5));
+        assertEquals(2, out.size());
+        assertTrue(out.get(0).text.endsWith("w6"));
+        assertTrue(out.get(1).text.startsWith("w7"));
+        assertTrue(out.get(1).from >= Math.round((3.5 - 0.3) * RATE));
+    }
+
+    @Test
+    public void aShortOverlapAtEitherEndKeepsTheLineWhole() {
+        assertEquals(1, TimedWords.pieces(line(1.0, 15), 10 * RATE, Collections.singletonList(6.1)).size());
+        assertEquals(1, TimedWords.pieces(line(1.0, 15), 10 * RATE, Collections.singletonList(1.5)).size());
+        assertEquals(1, TimedWords.pieces(line(1.0, 15), 10 * RATE, Collections.singletonList(0.5)).size());
+    }
+
+    @Test
+    public void theOtherSidesLinesStartAfterEachPause() {
+        List<TimedWords.Word> words = Arrays.asList(
+                word("Hi", 1.0, 1.2), word("Dana.", 1.3, 1.6), word("Yes,", 4.0, 4.3), word("sure.", 4.4, 4.9));
+        assertEquals(Arrays.asList(1.0, 4.0), TimedWords.starts(words));
+    }
+
+    @Test
+    public void aWordJoinedToTheOneBeforeIsNeverSplitOff() {
+        List<TimedWords.Word> words = new java.util.ArrayList<>(line(1.0, 15));
+        words.set(7, new TimedWords.Word("x", 3.8, 4.1, true));
+        List<SpeechEngine.Piece> out = TimedWords.pieces(words, 10 * RATE, Collections.singletonList(3.5));
+        assertEquals(2, out.size());
+        assertTrue(out.get(0).text.endsWith("w6x"));
+        assertTrue(out.get(1).text.startsWith("w8"));
+    }
 }

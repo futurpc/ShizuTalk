@@ -10,7 +10,7 @@ import java.util.Locale
 
 enum class HomeWarning { SETUP, SHIZUKU_MISSING, SHIZUKU_STOPPED, SHIZUKU, BUILT_IN_UNPAIRED, BUILT_IN_STOPPED, PERMISSION, SPEECH }
 
-enum class BarAction { PIN, SHARE, BACK_UP, DOWNLOAD, CATEGORY, CONVERT, REMOVE_COPY, DELETE }
+enum class BarAction { PIN, SHARE, BACK_UP, DOWNLOAD, CATEGORY, CONVERT, REMOVE_COPY, TRANSCRIBE, DELETE }
 
 enum class BuiltInFilter(val key: String, private val search: SearchFilters?) {
     INCOMING(":incoming", SearchFilters(direction = Direction.INCOMING)),
@@ -53,7 +53,14 @@ object CallsView {
 
     data class SelectionBar(val shown: List<BarAction>, val more: List<BarAction>)
 
-    fun selectionBar(backUp: Boolean, download: Boolean, convert: Boolean = true, share: Boolean = true, removeCopy: Boolean = false): SelectionBar {
+    fun selectionBar(
+        backUp: Boolean,
+        download: Boolean,
+        convert: Boolean = true,
+        share: Boolean = true,
+        removeCopy: Boolean = false,
+        transcribe: Boolean = false,
+    ): SelectionBar {
         val all = listOfNotNull(
             BarAction.PIN,
             BarAction.SHARE.takeIf { share },
@@ -62,9 +69,10 @@ object CallsView {
             BarAction.CATEGORY,
             BarAction.CONVERT.takeIf { convert },
             BarAction.REMOVE_COPY.takeIf { removeCopy },
+            BarAction.TRANSCRIBE.takeIf { transcribe },
             BarAction.DELETE,
         )
-        if (all.size <= MAX_SHOWN) return SelectionBar(all, emptyList())
+        if (all.size <= MAX_SHOWN && !transcribe) return SelectionBar(all, emptyList())
         val shown = listOf(BarAction.PIN, all[1], BarAction.DELETE)
         return SelectionBar(shown, all - shown.toSet())
     }

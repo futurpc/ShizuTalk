@@ -23,6 +23,16 @@ fun canTranscribeAgain(call: CallRecord, transcript: Transcript?, packInstalled:
 
 fun transcribeAgainAsks(transcript: Transcript): Boolean = transcript.edited
 
+fun canTranscribeMany(call: CallRecord, packInstalled: Boolean, driveConnected: Boolean): Boolean =
+    packInstalled && audioReachable(call, driveConnected) && !call.inProgress && !transcribing(call)
+
+data class TranscribePlan(val plain: List<String>, val edited: List<String>)
+
+fun transcribePlan(ids: List<String>, edited: (String) -> Boolean): TranscribePlan {
+    val (mine, plain) = ids.partition(edited)
+    return TranscribePlan(plain, mine)
+}
+
 fun segmentKeys(segments: List<Segment>): List<String> {
     val seen = HashMap<Long, Int>()
     return segments.map { s ->

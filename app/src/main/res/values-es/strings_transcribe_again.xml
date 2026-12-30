@@ -3,4 +3,16 @@
     <string name="transcribe_again">Volver a transcribir</string>
     <string name="transcribe_again_title">¿Volver a transcribir?</string>
     <string name="transcribe_again_text">Los cambios que hiciste en esta transcripción se reemplazarán por la nueva transcripción.</string>
+    <string name="transcribe_again_skip_edited">Omitir editadas</string>
+    <string name="transcribe_again_include_edited">Transcribir todas</string>
+    <plurals name="transcribe_again_edited_some">
+        <item quantity="one">%d de estas llamadas tiene una transcripción que editaste. Si la vuelves a transcribir, se reemplazarán tus cambios.</item>
+        <item quantity="many">%d de estas llamadas tienen transcripciones que editaste. Si las vuelves a transcribir, se reemplazarán tus cambios.</item>
+        <item quantity="other">%d de estas llamadas tienen transcripciones que editaste. Si las vuelves a transcribir, se reemplazarán tus cambios.</item>
+    </plurals>
+    <plurals name="transcribe_again_edited_all">
+        <item quantity="one">%d transcripción tiene tus cambios. Se reemplazarán por la nueva transcripción.</item>
+        <item quantity="many">%d transcripciones tienen tus cambios. Se reemplazarán por las nuevas transcripciones.</item>
+        <item quantity="other">%d transcripciones tienen tus cambios. Se reemplazarán por las nuevas transcripciones.</item>
+    </plurals>
 </resources>

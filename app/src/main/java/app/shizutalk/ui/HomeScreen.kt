@@ -72,6 +72,7 @@ import androidx.compose.material.icons.rounded.DriveFileRenameOutline
 import androidx.compose.material.icons.rounded.ErrorOutline
 import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.PhonelinkErase
+import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material3.AlertDialog
@@ -128,8 +129,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import app.shizutalk.R
 import app.shizutalk.calls.Converts
 import app.shizutalk.data.CallRecord
@@ -145,6 +148,7 @@ import app.shizutalk.drive.DrivePrefs
 import app.shizutalk.drive.DriveSync
 import app.shizutalk.transcription.SpeechPack
 import app.shizutalk.update.Updates
+import app.shizutalk.work.CallService
 import app.shizutalk.work.Jobs
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -269,6 +273,23 @@ fun HomeScreen(
             }
         }, onDismiss = { removingCopies = false })
     }
+    var askTranscribe by remember { mutableStateOf<TranscribePlan?>(null) }
+    fun startTranscribing(ids: List<String>) {
+        askTranscribe = null
+        selected = emptyList()
+        val summarize = Settings.get(context).autoSummarize
+        ids.forEach { CallService.process(context, it, transcribe = true, summarize = summarize) }
+    }
+    fun transcribeChosen() {
+        val ids = chosen.filter { canTranscribeMany(it, readiness.packInstalled, drive.connected) }.map { it.id }
+        scope.launch {
+            val plan = withContext(Dispatchers.IO) { transcribePlan(ids) { CallStore.transcript(it)?.edited == true } }
+            if (plan.edited.isEmpty()) startTranscribing(plan.plain) else askTranscribe = plan
+        }
+    }
+    askTranscribe?.let { plan ->
+        TranscribeManyDialog(plan, onStart = ::startTranscribing, onDismiss = { askTranscribe = null })
+    }
     fun act(action: BarAction) {
         when (action) {
             BarAction.PIN -> { pinCalls(context, selected, !allPinned); selected = emptyList() }
@@ -278,6 +299,7 @@ fun HomeScreen(
             BarAction.CATEGORY -> moving = true
             BarAction.CONVERT -> converting = true
             BarAction.REMOVE_COPY -> removingCopies = true
+            BarAction.TRANSCRIBE -> transcribeChosen()
             BarAction.DELETE -> confirmDelete = true
         }
     }
@@ -494,7 +516,12 @@ fun HomeScreen(
         if (picked == null) return@AnimatedContent
         val pinnedAll = picked.all { it.pinned }
         val canDownload = drive.connected && picked.any { it.onlyInDrive }
-        val bar = CallsView.selectionBar(backUp = drive.active, download = canDownload, convert = Converts.offered(picked, canDownload), share = CallsView.shareable(picked).isNotEmpty(), removeCopy = drive.connected && picked.any { it.copyInDrive })
+        val transcribable = picked.filter { canTranscribeMany(it, readiness.packInstalled, drive.connected) }
+        val again = transcribable.any { it.transcript == JobState.DONE }
+        val bar = CallsView.selectionBar(
+            backUp = drive.active, download = canDownload, convert = Converts.offered(picked, canDownload), share = CallsView.shareable(picked).isNotEmpty(),
+            removeCopy = drive.connected && picked.any { it.copyInDrive }, transcribe = transcribable.isNotEmpty(),
+        )
         val toolbarShape = FloatingToolbarDefaults.ContainerShape
         HorizontalFloatingToolbar(
             expanded = true,
@@ -503,7 +530,7 @@ fun HomeScreen(
             shape = toolbarShape,
         ) {
             bar.shown.forEach { action ->
-                SelectionAction(action.icon(pinnedAll), action.label(pinnedAll, short = true), danger = action == BarAction.DELETE, onClick = { act(action) })
+                SelectionAction(action.icon(pinnedAll), action.label(pinnedAll, short = true, again), danger = action == BarAction.DELETE, onClick = { act(action) })
             }
             if (bar.more.isNotEmpty()) {
                 Box {
@@ -512,7 +539,7 @@ fun HomeScreen(
                     DropdownMenu(expanded = open, onDismissRequest = { open = false }) {
                         bar.more.forEach { action ->
                             DropdownMenuItem(
-                                text = { Text(action.label(pinnedAll, short = false)) },
+                                text = { Text(action.label(pinnedAll, short = false, again)) },
                                 leadingIcon = { Icon(action.icon(pinnedAll), contentDescription = null) },
                                 onClick = { open = false; act(action) },
                             )
@@ -523,6 +550,32 @@ fun HomeScreen(
         }
     }
     }
+}
+
+@Composable
+private fun TranscribeManyDialog(plan: TranscribePlan, onStart: (List<String>) -> Unit, onDismiss: () -> Unit) {
+    val edited = plan.edited.size
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.transcribe_again_title)) },
+        text = {
+            Text(
+                if (plan.plain.isEmpty()) pluralStringResource(R.plurals.transcribe_again_edited_all, edited, edited)
+                else pluralStringResource(R.plurals.transcribe_again_edited_some, edited, edited),
+            )
+        },
+        confirmButton = {
+            if (plan.plain.isEmpty()) {
+                DialogConfirm(stringResource(R.string.transcribe_again), onClick = { onStart(plan.edited) })
+            } else {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    DangerTextButton(stringResource(R.string.transcribe_again_include_edited), onClick = { onStart(plan.plain + plan.edited) })
+                    DialogConfirm(stringResource(R.string.transcribe_again_skip_edited), onClick = { onStart(plan.plain) })
+                }
+            }
+        },
+        dismissButton = { DialogCancel(onClick = onDismiss) },
+    )
 }
 
 private sealed interface HomeEntry {
@@ -543,11 +596,12 @@ private fun BarAction.icon(allPinned: Boolean): ImageVector = when (this) {
     BarAction.CATEGORY -> Symbols.Label
     BarAction.CONVERT -> Symbols.Convert
     BarAction.REMOVE_COPY -> Icons.Rounded.PhonelinkErase
+    BarAction.TRANSCRIBE -> Icons.Rounded.Refresh
     BarAction.DELETE -> Symbols.Delete
 }
 
 @Composable
-private fun BarAction.label(allPinned: Boolean, short: Boolean): String = stringResource(
+private fun BarAction.label(allPinned: Boolean, short: Boolean, again: Boolean): String = stringResource(
     when (this) {
         BarAction.PIN -> if (allPinned) R.string.unpin else R.string.pin
         BarAction.SHARE -> R.string.share
@@ -556,6 +610,7 @@ private fun BarAction.label(allPinned: Boolean, short: Boolean): String = string
         BarAction.CATEGORY -> R.string.selection_category
         BarAction.CONVERT -> R.string.convert_short
         BarAction.REMOVE_COPY -> R.string.drive_remove_copy
+        BarAction.TRANSCRIBE -> if (again) R.string.transcribe_again else R.string.transcribe
         BarAction.DELETE -> R.string.delete
     },
 )

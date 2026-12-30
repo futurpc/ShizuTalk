@@ -3,4 +3,14 @@
     <string name="transcribe_again">Transcribe again</string>
     <string name="transcribe_again_title">Transcribe again?</string>
     <string name="transcribe_again_text">Your edits to this transcript will be replaced by the new transcript.</string>
+    <string name="transcribe_again_skip_edited">Skip edited</string>
+    <string name="transcribe_again_include_edited">Transcribe all</string>
+    <plurals name="transcribe_again_edited_some">
+        <item quantity="one">%d of these calls has a transcript you edited. Transcribing it again replaces your edits.</item>
+        <item quantity="other">%d of these calls have transcripts you edited. Transcribing them again replaces your edits.</item>
+    </plurals>
+    <plurals name="transcribe_again_edited_all">
+        <item quantity="one">%d transcript has your edits. They will be replaced by the new transcript.</item>
+        <item quantity="other">%d transcripts have your edits. They will be replaced by the new transcripts.</item>
+    </plurals>
 </resources>

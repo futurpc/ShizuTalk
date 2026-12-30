@@ -180,4 +180,45 @@ public class CrosstalkTest {
         assertTrue(count(m[1], 220, 420) < 20);
         assertTrue(count(m[1], 660, 780) < 12);
     }
+
+    private static void syllables(float[] e, int from, int to, float level, long seed) {
+        java.util.Random r = new java.util.Random(seed);
+        int f = from;
+        while (f < to) {
+            int on = 8 + r.nextInt(25);
+            float l = level * (0.3f + 0.7f * r.nextFloat());
+            for (int k = f; k < Math.min(to, f + on); k++) e[k] += l;
+            f += on + 2 + r.nextInt(6);
+        }
+    }
+
+    private static void reply(float[] e, int from, int to, float level) {
+        glide(e, from, from + 8, level * 0.01f, level);
+        speak(e, from + 8, to - 8, level);
+        glide(e, to - 8, to, level, level * 0.01f);
+    }
+
+    @Test
+    public void keepsAShortReplySaidOverTheOtherSideOnALeakyPhone() {
+        float[] me = floor(800), them = floor(800);
+        syllables(them, 100, 700, 0.1f, 3);
+        for (int f = 103; f < 703; f++) me[f] += them[f - 3] * 0.004f;
+        speak(me, 0, 80, 0.1f);
+        reply(me, 400, 440, 0.1f);
+        boolean[][] m = Crosstalk.split(me, 800, them, 800);
+        assertEquals(0, count(m[0], 400, 440));
+        assertTrue(count(m[0], 120, 380) > 200);
+        assertEquals(0, count(m[1], 100, 700));
+    }
+
+    @Test
+    public void keepsAQuietReplySaidOverTheOtherSideWhenMyLineIsSilentBetweenWords() {
+        float[] me = silence(1600), them = floor(1600);
+        syllables(me, 0, 300, 0.1f, 9);
+        syllables(them, 350, 1550, 0.1f, 10);
+        for (int t = 0; t < 4; t++) reply(me, 450 + t * 280, 500 + t * 280, 0.03f);
+        boolean[][] m = Crosstalk.split(me, 1600, them, 1600);
+        for (int t = 0; t < 4; t++) assertEquals(0, count(m[0], 450 + t * 280, 500 + t * 280));
+        assertEquals(0, count(m[1], 350, 1550));
+    }
 }

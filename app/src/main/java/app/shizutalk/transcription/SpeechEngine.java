@@ -33,11 +33,15 @@ final class SpeechEngine {
     private SpeechEngine() {
     }
 
-    static List<Piece> transcribe(File root, File audio, int channel, SpeechPack pack, String names, Job job, Analysis a, boolean[] leaked,
-                                  boolean[] otherVoice) throws IOException {
+    static List<TimedWords.Word> transcribe(File root, File audio, int channel, SpeechPack pack, String names, Job job, Analysis a,
+                                            boolean[] leaked, boolean[] otherVoice) throws IOException {
         if (isSilent(a)) return Collections.emptyList();
         return TinyEngine.transcribe(pack.model, root, pack.code, pack.writesLatin(), names, audio, channel, a, leaked, otherVoice,
                 levelGain(a.peak), job);
+    }
+
+    static List<Piece> lines(List<TimedWords.Word> words, Analysis a, List<TimedWords.Word> otherSide) {
+        return TimedWords.pieces(words, a.samples, TimedWords.starts(otherSide));
     }
 
     static boolean isSilent(Analysis a) {

@@ -5,6 +5,13 @@ import app.shizutalk.data.Segment
 object TranscriptMerge {
     const val JOIN_GAP_MS = 2_500L
 
+    data class Shown(val segments: List<Segment>, val dropped: List<Segment>)
+
+    fun shown(raw: List<Segment>, kept: List<Segment>): Shown {
+        val keep = kept.toSet()
+        return Shown(merge(kept), raw.filter { it !in keep })
+    }
+
     fun merge(vararg sides: List<Segment>): List<Segment> {
         val ordered = sides.flatMap { it }.filter { it.text.isNotBlank() }.sortedWith(compareBy({ it.startMs }, { it.endMs }))
         val out = ArrayList<Segment>(ordered.size)

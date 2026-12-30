@@ -3,4 +3,22 @@
     <string name="transcribe_again">إعادة التحويل إلى نص</string>
     <string name="transcribe_again_title">إعادة التحويل إلى نص؟</string>
     <string name="transcribe_again_text">سيتم استبدال تعديلاتك على هذا النص بالنص الجديد.</string>
+    <string name="transcribe_again_skip_edited">تخطي المعدّلة</string>
+    <string name="transcribe_again_include_edited">تحويل الكل إلى نص</string>
+    <plurals name="transcribe_again_edited_some">
+        <item quantity="zero">%d من هذه المكالمات لها نص عدّلته. إعادة التحويل إلى نص تستبدل تعديلاتك.</item>
+        <item quantity="one">%d من هذه المكالمات لها نص عدّلته. إعادة التحويل إلى نص تستبدل تعديلاتك.</item>
+        <item quantity="two">%d من هذه المكالمات لها نص عدّلته. إعادة التحويل إلى نص تستبدل تعديلاتك.</item>
+        <item quantity="few">%d من هذه المكالمات لها نصوص عدّلتها. إعادة التحويل إلى نص تستبدل تعديلاتك.</item>
+        <item quantity="many">%d من هذه المكالمات لها نص عدّلته. إعادة التحويل إلى نص تستبدل تعديلاتك.</item>
+        <item quantity="other">%d من هذه المكالمات لها نص عدّلته. إعادة التحويل إلى نص تستبدل تعديلاتك.</item>
+    </plurals>
+    <plurals name="transcribe_again_edited_all">
+        <item quantity="zero">يحتوي %d نص على تعديلاتك. سيتم استبدالها بالنص الجديد.</item>
+        <item quantity="one">يحتوي %d نص على تعديلاتك. سيتم استبدالها بالنص الجديد.</item>
+        <item quantity="two">يحتوي %d نص على تعديلاتك. سيتم استبدالها بالنص الجديد.</item>
+        <item quantity="few">تحتوي %d نصوص على تعديلاتك. سيتم استبدالها بالنصوص الجديدة.</item>
+        <item quantity="many">يحتوي %d نص على تعديلاتك. سيتم استبدالها بالنص الجديد.</item>
+        <item quantity="other">يحتوي %d نص على تعديلاتك. سيتم استبدالها بالنص الجديد.</item>
+    </plurals>
 </resources>

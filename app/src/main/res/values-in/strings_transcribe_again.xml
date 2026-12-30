@@ -3,4 +3,12 @@
     <string name="transcribe_again">Buat transkrip lagi</string>
     <string name="transcribe_again_title">Buat transkrip lagi?</string>
     <string name="transcribe_again_text">Hasil edit Anda pada transkrip ini akan diganti dengan transkrip baru.</string>
+    <string name="transcribe_again_skip_edited">Lewati yang diedit</string>
+    <string name="transcribe_again_include_edited">Buat semua transkrip</string>
+    <plurals name="transcribe_again_edited_some">
+        <item quantity="other">%d dari panggilan ini memiliki transkrip yang Anda edit. Membuat transkrip lagi akan mengganti hasil edit Anda.</item>
+    </plurals>
+    <plurals name="transcribe_again_edited_all">
+        <item quantity="other">%d transkrip berisi hasil edit Anda. Hasil edit itu akan diganti dengan transkrip baru.</item>
+    </plurals>
 </resources>

@@ -116,4 +116,25 @@ class TranscriptEditingTest {
         val keys = segmentKeys(listOf(line(5, "a"), line(5, "b"), line(5, "c")))
         assertEquals(3, keys.toSet().size)
     }
+
+    @Test fun severalCallsCanBeTranscribedWhenTheAudioAndAModelAreThere() {
+        assertTrue(canTranscribeMany(call(), packInstalled = true, driveConnected = false))
+        assertTrue(canTranscribeMany(call(JobState.NONE), packInstalled = true, driveConnected = false))
+        assertTrue(canTranscribeMany(call(JobState.FAILED), packInstalled = true, driveConnected = false))
+        assertFalse(canTranscribeMany(call(), packInstalled = false, driveConnected = true))
+        assertFalse(canTranscribeMany(call(audioDeleted = true), packInstalled = true, driveConnected = true))
+        assertFalse(canTranscribeMany(call(endedAt = 0L), packInstalled = true, driveConnected = true))
+        assertFalse(canTranscribeMany(call(JobState.QUEUED), packInstalled = true, driveConnected = true))
+        assertFalse(canTranscribeMany(call(JobState.RUNNING), packInstalled = true, driveConnected = true))
+        assertTrue(canTranscribeMany(call(audioDeleted = true, drive = inDrive), packInstalled = true, driveConnected = true))
+        assertFalse(canTranscribeMany(call(audioDeleted = true, drive = inDrive), packInstalled = true, driveConnected = false))
+        assertTrue(canTranscribeMany(call().copy(durationMs = 0L), packInstalled = true, driveConnected = false))
+    }
+
+    @Test fun editedTranscriptsAreKeptApartSoTheyAreNeverReplacedWithoutAsking() {
+        val plan = transcribePlan(listOf("a", "b", "c", "d")) { it == "b" || it == "d" }
+        assertEquals(listOf("a", "c"), plan.plain)
+        assertEquals(listOf("b", "d"), plan.edited)
+        assertEquals(TranscribePlan(listOf("a"), emptyList()), transcribePlan(listOf("a")) { false })
+    }
 }

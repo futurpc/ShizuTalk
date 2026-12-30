@@ -66,7 +66,7 @@ object Speech {
         }
         val names = record.name.orEmpty().trim()
         val started = System.nanoTime()
-        val segments: List<Segment>
+        val kept: List<Segment>
         val raw: List<Segment>
         val silent: Boolean
         val analysis: SpeechEngine.Analysis
@@ -75,13 +75,13 @@ object Speech {
             val theirs = SpeechEngine.analyse(audio, 1, job(0f, 0f))
             onProgress(0.1f)
             val (mineLeaked, theirsLeaked) = Crosstalk.split(mine.energy, mine.frames, theirs.energy, theirs.frames)
-            val me = SpeechEngine.transcribe(root, audio, 0, pack, names, job(0.1f, 0.45f), mine, mineLeaked, voice(theirs, theirsLeaked))
-                .map { it.toSegment(Speaker.ME) }
-            val them = SpeechEngine.transcribe(root, audio, 1, pack, names, job(0.55f, 0.45f), theirs, theirsLeaked, voice(mine, mineLeaked))
-                .map { it.toSegment(Speaker.THEM) }
+            val meWords = SpeechEngine.transcribe(root, audio, 0, pack, names, job(0.1f, 0.45f), mine, mineLeaked, voice(theirs, theirsLeaked))
+            val themWords = SpeechEngine.transcribe(root, audio, 1, pack, names, job(0.55f, 0.45f), theirs, theirsLeaked, voice(mine, mineLeaked))
+            val me = SpeechEngine.lines(meWords, mine, themWords).map { it.toSegment(Speaker.ME) }
+            val them = SpeechEngine.lines(themWords, theirs, meWords).map { it.toSegment(Speaker.THEM) }
             val levels = mapOf(Speaker.ME to level(mine), Speaker.THEM to level(theirs))
             raw = TranscriptMerge.merge(me, them)
-            segments = SpeechGate.clean(raw, record.durationMs) { levels[it.speaker]?.snrDb(it.startMs, it.endMs) }
+            kept = SpeechGate.clean(raw, record.durationMs) { levels[it.speaker]?.snrDb(it.startMs, it.endMs) }
             silent = SpeechEngine.isSilent(mine) && SpeechEngine.isSilent(theirs)
             analysis = mine
         } else if (CallSides.splitUntilMs(record) > 0) {
@@ -93,23 +93,26 @@ object Speech {
             val (mineLeaked, theirsLeaked) = Crosstalk.split(mine.energy, minOf(cut, mine.frames), theirs.energy, minOf(cut, theirs.frames))
             val mineMuted = SideCut.mutedFrom(mineLeaked, cut, mine.frames)
             val theirsMuted = SideCut.mutedFrom(theirsLeaked, cut, theirs.frames)
-            val me = SpeechEngine.transcribe(root, audio, 0, pack, names, job(0.1f, 0.3f), mine, mineMuted, voice(theirs, theirsMuted))
-                .map { it.toSegment(Speaker.ME) }
-            val them = SpeechEngine.transcribe(root, audio, 1, pack, names, job(0.4f, 0.3f), theirs, theirsMuted, voice(mine, mineMuted))
-                .map { it.toSegment(Speaker.THEM) }
-            val rest = SpeechEngine.transcribe(root, audio, -1, pack, names, job(0.7f, 0.3f), all, SideCut.mutedBefore(cut, all.frames), null)
-                .map { it.toSegment(Speaker.UNKNOWN) }
+            val meWords = SpeechEngine.transcribe(root, audio, 0, pack, names, job(0.1f, 0.3f), mine, mineMuted, voice(theirs, theirsMuted))
+            val themWords = SpeechEngine.transcribe(root, audio, 1, pack, names, job(0.4f, 0.3f), theirs, theirsMuted, voice(mine, mineMuted))
+            val me = SpeechEngine.lines(meWords, mine, themWords).map { it.toSegment(Speaker.ME) }
+            val them = SpeechEngine.lines(themWords, theirs, meWords).map { it.toSegment(Speaker.THEM) }
+            val rest = SpeechEngine.lines(
+                SpeechEngine.transcribe(root, audio, -1, pack, names, job(0.7f, 0.3f), all, SideCut.mutedBefore(cut, all.frames), null),
+                all, emptyList(),
+            ).map { it.toSegment(Speaker.UNKNOWN) }
             val levels = mapOf(Speaker.ME to level(mine), Speaker.THEM to level(theirs), Speaker.UNKNOWN to level(all))
             raw = TranscriptMerge.merge(me, them, rest)
-            segments = SpeechGate.clean(raw, record.durationMs) { levels[it.speaker]?.snrDb(it.startMs, it.endMs) }
+            kept = SpeechGate.clean(raw, record.durationMs) { levels[it.speaker]?.snrDb(it.startMs, it.endMs) }
             silent = SpeechEngine.isSilent(all)
             analysis = all
         } else {
             val all = SpeechEngine.analyse(audio, -1, job(0f, 0f))
-            val pieces = SpeechEngine.transcribe(root, audio, -1, pack, names, job(0f, 1f), all, null, null).map { it.toSegment(Speaker.UNKNOWN) }
+            val pieces = SpeechEngine.lines(SpeechEngine.transcribe(root, audio, -1, pack, names, job(0f, 1f), all, null, null), all, emptyList())
+                .map { it.toSegment(Speaker.UNKNOWN) }
             val level = level(all)
             raw = TranscriptMerge.merge(pieces)
-            segments = SpeechGate.clean(raw, record.durationMs) { level.snrDb(it.startMs, it.endMs) }
+            kept = SpeechGate.clean(raw, record.durationMs) { level.snrDb(it.startMs, it.endMs) }
             silent = SpeechEngine.isSilent(all)
             analysis = all
         }
@@ -123,11 +126,11 @@ object Speech {
                 "rtf=${"%.3f".format(Locale.ROOT, tookMs.toFloat() / audioMs.coerceAtLeast(1))} " +
                 "names=${names.isNotEmpty()}",
         )
-        val kept = segments.toSet()
+        val shown = TranscriptMerge.shown(raw, kept)
         return Transcript(
-            pack.id, pack.id, segments, System.currentTimeMillis(),
-            silent = silent && segments.isEmpty(),
-            dropped = raw.filter { it !in kept },
+            pack.id, pack.id, shown.segments, System.currentTimeMillis(),
+            silent = silent && shown.segments.isEmpty(),
+            dropped = shown.dropped,
         )
     }
 
