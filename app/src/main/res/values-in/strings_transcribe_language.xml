@@ -2,4 +2,7 @@
 <resources>
     <string name="transcribe_in_language">Buat transkrip dalam bahasa lain</string>
     <string name="transcribe_language_title">Bahasa panggilan ini</string>
+    <string name="transcribe_language_remember">Gunakan untuk panggilan berikutnya dengan %s</string>
+    <string name="contact_languages">Bahasa per kontak</string>
+    <string name="contact_languages_note">Panggilan baru dengan kontak ini ditranskripsikan dalam bahasa yang Anda pilih, jika sudah didownload.</string>
 </resources>

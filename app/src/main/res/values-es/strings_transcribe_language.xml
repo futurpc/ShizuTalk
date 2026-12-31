@@ -2,4 +2,7 @@
 <resources>
     <string name="transcribe_in_language">Transcribir en otro idioma</string>
     <string name="transcribe_language_title">Idioma de esta llamada</string>
+    <string name="transcribe_language_remember">Usar en las próximas llamadas con %s</string>
+    <string name="contact_languages">Idiomas por contacto</string>
+    <string name="contact_languages_note">Las llamadas nuevas con estos contactos se transcriben en el idioma que elegiste, si está descargado.</string>
 </resources>

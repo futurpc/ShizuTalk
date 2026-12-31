@@ -3,6 +3,7 @@ package app.shizutalk.ui.settings
 import android.icu.text.ListFormatter
 import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Close
 import app.shizutalk.ui.DangerButton
 import app.shizutalk.ui.ActionButton
 import app.shizutalk.ui.AppProgress
@@ -16,10 +17,15 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
@@ -33,10 +39,13 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import app.shizutalk.R
+import app.shizutalk.data.ContactLanguage
+import app.shizutalk.data.ContactLanguages
 import app.shizutalk.transcription.Speech
 import app.shizutalk.transcription.SpeechPack
 import app.shizutalk.ui.LanguagePickerDialog
 import app.shizutalk.ui.Readiness
+import app.shizutalk.ui.isolate
 import app.shizutalk.ui.packStatus
 import app.shizutalk.ui.packTitle
 import app.shizutalk.ui.packsByTitle
@@ -79,6 +88,43 @@ fun TranscriptsPage(jobs: Map<String, Jobs.Progress>, onChanged: () -> Unit) {
         ClickRow(stringResource(R.string.language_other), pluralStringResource(R.plurals.languages_title, count, count)) { picking = true }
     }
     Note(stringResource(R.string.language_packs_note))
+    ContactLanguagesSection()
+}
+
+@Composable
+private fun ContactLanguagesSection() {
+    val context = LocalContext.current
+    val contacts = ContactLanguages.get(context)
+    val version by contacts.version.collectAsState()
+    val items = remember(version) { contacts.entries.sortedBy { (it.name ?: it.number).lowercase() } }
+    if (items.isEmpty()) return
+    Section(stringResource(R.string.contact_languages))
+    Group {
+        items.forEach { entry -> key(entry.number) { ContactLanguageRow(entry, onRemove = { contacts.remove(entry.number) }) } }
+    }
+    Note(stringResource(R.string.contact_languages_note))
+}
+
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
+@Composable
+private fun ContactLanguageRow(entry: ContactLanguage, onRemove: () -> Unit) {
+    val language = SpeechPack.byId(entry.packId)?.let { packTitle(it) }
+    Row(
+        Modifier.tile().heightIn(min = 64.dp).padding(start = 16.dp, end = 4.dp, top = 8.dp, bottom = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(isolate(entry.name ?: entry.number), style = MaterialTheme.typography.titleMedium)
+            Text(
+                listOfNotNull(language, entry.number.takeIf { entry.name != null }?.let(::isolate)).joinToString(" · "),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        IconButton(shapes = IconButtonDefaults.shapes(), onClick = onRemove) {
+            Icon(Icons.Outlined.Close, contentDescription = stringResource(R.string.rules_remove))
+        }
+    }
 }
 
 @Composable

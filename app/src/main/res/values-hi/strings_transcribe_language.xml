@@ -2,4 +2,7 @@
 <resources>
     <string name="transcribe_in_language">दूसरी भाषा में ट्रांसक्राइब करें</string>
     <string name="transcribe_language_title">इस कॉल की भाषा</string>
+    <string name="transcribe_language_remember">%s के साथ आगे की कॉल के लिए इस्तेमाल करें</string>
+    <string name="contact_languages">संपर्क के हिसाब से भाषाएं</string>
+    <string name="contact_languages_note">इन संपर्कों के साथ नई कॉल आपकी चुनी हुई भाषा में ट्रांसक्राइब होती हैं, अगर वह डाउनलोड की हुई हो।</string>
 </resources>

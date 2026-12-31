@@ -2,4 +2,7 @@
 <resources>
     <string name="transcribe_in_language">Başka bir dilde transkript oluştur</string>
     <string name="transcribe_language_title">Bu aramanın dili</string>
+    <string name="transcribe_language_remember">Bundan sonraki aramalarda da kullan: %s</string>
+    <string name="contact_languages">Kişilere göre diller</string>
+    <string name="contact_languages_note">Bu kişilerle yeni aramalar, indirilmişse seçtiğiniz dilde transkripte dönüştürülür.</string>
 </resources>

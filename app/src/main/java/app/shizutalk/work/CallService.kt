@@ -279,7 +279,7 @@ class CallService : Service() {
                     runCatching { Retention.sweep(this@CallService) }
                     if (record != null) {
                         val settings = Settings.get(this@CallService)
-                        val pack = Speech.pack(this@CallService)
+                        val pack = Speech.pack(this@CallService, record)
                         if (settings.autoTranscribe && Speech.isInstalled(this@CallService, pack)) {
                             enqueue(Work.Process(record.id, transcribe = true, summarize = settings.autoSummarize))
                         } else {

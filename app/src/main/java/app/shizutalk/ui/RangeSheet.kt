@@ -273,7 +273,7 @@ fun RangeSheet(call: CallRecord, transcript: Transcript?, mode: RangeMode, playe
 private fun isM4a(call: CallRecord): Boolean = call.audioFile.endsWith(".m4a")
 
 @Composable
-private fun CheckRow(label: String, checked: Boolean, enabled: Boolean, onChange: (Boolean) -> Unit) {
+internal fun CheckRow(label: String, checked: Boolean, enabled: Boolean, onChange: (Boolean) -> Unit) {
     Row(
         Modifier.fillMaxWidth().toggleable(value = checked, enabled = enabled, role = Role.Checkbox, onValueChange = onChange).padding(vertical = 2.dp),
         verticalAlignment = Alignment.CenterVertically,

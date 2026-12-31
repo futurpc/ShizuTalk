@@ -2,4 +2,7 @@
 <resources>
     <string name="transcribe_in_language">別の言語で文字起こし</string>
     <string name="transcribe_language_title">この通話の言語</string>
+    <string name="transcribe_language_remember">%sとの今後の通話にも使う</string>
+    <string name="contact_languages">連絡先ごとの言語</string>
+    <string name="contact_languages_note">これらの連絡先との新しい通話は、選んだ言語がダウンロード済みの場合、その言語で文字起こしされます。</string>
 </resources>

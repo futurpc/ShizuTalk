@@ -281,7 +281,7 @@ object Imports {
             settings.storageFolder?.let { tree ->
                 runCatching { FolderMoves.exclusive { CallStore.get(id)?.let { Recordings.toFolder(context, it, Uri.parse(tree)) } } }
             }
-            if (settings.autoTranscribe && Speech.isInstalled(context, Speech.pack(context))) {
+            if (settings.autoTranscribe && Speech.isInstalled(context, Speech.pack(context, record))) {
                 runCatching { CallService.process(context, id, transcribe = true, summarize = settings.autoSummarize) }
             }
             return Outcome.IMPORTED

@@ -119,6 +119,7 @@ import app.shizutalk.R
 import app.shizutalk.data.CallRecord
 import app.shizutalk.data.CallSides
 import app.shizutalk.data.CallStore
+import app.shizutalk.data.ContactLanguages
 import app.shizutalk.work.CallService
 import app.shizutalk.data.Direction
 import app.shizutalk.data.JobState
@@ -615,12 +616,22 @@ fun CallScreen(
         )
     }
     if (pickLanguage) {
+        val contacts = ContactLanguages.get(context)
+        val number = call.number?.takeIf { it.isNotBlank() }
         TranscribeLanguageDialog(
             current = Speech.pack(context, call),
             languages = languages,
             edited = transcript?.let(::transcribeAgainAsks) == true,
             enabled = !busyJobs,
-            onPick = { pickLanguage = false; onTranscribe(it) },
+            contact = number?.let { call.name?.takeIf(String::isNotBlank) ?: it },
+            remembered = contacts.of(number) != null,
+            onPick = { pack, remember ->
+                pickLanguage = false
+                if (number != null) {
+                    if (remember) contacts.set(number, call.name?.takeIf(String::isNotBlank), pack.id) else contacts.remove(number)
+                }
+                onTranscribe(pack)
+            },
             onDismiss = { pickLanguage = false },
         )
     }

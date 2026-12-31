@@ -2,4 +2,7 @@
 <resources>
     <string name="transcribe_in_language">تحويل إلى نص بلغة أخرى</string>
     <string name="transcribe_language_title">لغة هذه المكالمة</string>
+    <string name="transcribe_language_remember">استخدامها للمكالمات القادمة مع %s</string>
+    <string name="contact_languages">اللغات حسب جهة الاتصال</string>
+    <string name="contact_languages_note">تُحوَّل المكالمات الجديدة مع جهات الاتصال هذه إلى نص باللغة التي اخترتها، إذا كانت منزَّلة.</string>
 </resources>

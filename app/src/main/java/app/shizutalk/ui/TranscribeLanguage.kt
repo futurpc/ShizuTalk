@@ -26,10 +26,13 @@ fun TranscribeLanguageDialog(
     languages: List<SpeechPack>,
     edited: Boolean,
     enabled: Boolean,
-    onPick: (SpeechPack) -> Unit,
+    contact: String?,
+    remembered: Boolean,
+    onPick: (SpeechPack, Boolean) -> Unit,
     onDismiss: () -> Unit,
 ) {
     var picked by rememberSaveable { mutableStateOf(current.id) }
+    var remember by rememberSaveable { mutableStateOf(remembered) }
     val pack = languages.firstOrNull { it.id == picked }
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -44,9 +47,10 @@ fun TranscribeLanguageDialog(
                         }
                     }
                 }
+                if (contact != null) CheckRow(stringResource(R.string.transcribe_language_remember, isolate(contact)), remember, enabled = true) { remember = it }
             }
         },
-        confirmButton = { DialogConfirm(stringResource(R.string.transcribe_again), onClick = { pack?.let(onPick) }, enabled = enabled && pack != null) },
+        confirmButton = { DialogConfirm(stringResource(R.string.transcribe_again), onClick = { pack?.let { onPick(it, remember) } }, enabled = enabled && pack != null) },
         dismissButton = { DialogCancel(onClick = onDismiss) },
     )
 }

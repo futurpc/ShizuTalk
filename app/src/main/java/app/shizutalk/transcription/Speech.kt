@@ -4,6 +4,7 @@ import android.content.Context
 import android.util.Log
 import app.shizutalk.data.CallRecord
 import app.shizutalk.data.CallSides
+import app.shizutalk.data.ContactLanguages
 import app.shizutalk.data.Segment
 import app.shizutalk.data.Settings
 import app.shizutalk.data.Speaker
@@ -24,7 +25,7 @@ object Speech {
     }
 
     fun pack(context: Context, call: CallRecord): SpeechPack =
-        choose(listOf(call.packId), pack(context)) { isInstalled(context, it) }
+        choose(listOf(call.packId, ContactLanguages.get(context).of(call.number)), pack(context)) { isInstalled(context, it) }
 
     internal fun choose(wanted: List<String?>, main: SpeechPack, installed: (SpeechPack) -> Boolean): SpeechPack =
         wanted.firstNotNullOfOrNull { id -> id?.let { SpeechPack.byId(it) }?.takeIf(installed) } ?: main

@@ -26,6 +26,13 @@ class CallLanguageTest {
     }
 
     @Test
+    fun theLanguageOfAContactIsUsedUnlessTheCallHasItsOwn() {
+        assertEquals(SpeechPack.RUSSIAN, choose(null, "ru"))
+        assertEquals(SpeechPack.HEBREW, choose("he", "ru"))
+        assertEquals(SpeechPack.RUSSIAN, choose("he", "ru") { it != SpeechPack.HEBREW })
+    }
+
+    @Test
     fun aCallWithoutItsOwnLanguageUsesTheMainOne() {
         assertEquals(SpeechPack.ENGLISH, choose(null))
         assertEquals(SpeechPack.ENGLISH, choose("nope"))
