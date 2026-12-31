@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_in_language">Transcribe in another language</string>
+    <string name="transcribe_language_title">Language of this call</string>
+</resources>

@@ -109,10 +109,13 @@ class CallService : Service() {
                 .putExtra(EXTRA_LOOKUP, decision.lookUp).putExtra(EXTRA_DISCARDABLE, decision.discardable).putExtra(EXTRA_TOKEN, decision.token),
         )
 
-        fun process(context: Context, id: String, transcribe: Boolean, summarize: Boolean) = send(
-            context,
-            Intent(ACTION_PROCESS).putExtra(EXTRA_ID, id).putExtra(EXTRA_TRANSCRIBE, transcribe).putExtra(EXTRA_SUMMARIZE, summarize),
-        )
+        fun process(context: Context, id: String, transcribe: Boolean, summarize: Boolean, pack: SpeechPack? = null) {
+            if (pack != null) CallStore.update(id) { it.copy(packId = pack.id) }
+            send(
+                context,
+                Intent(ACTION_PROCESS).putExtra(EXTRA_ID, id).putExtra(EXTRA_TRANSCRIBE, transcribe).putExtra(EXTRA_SUMMARIZE, summarize),
+            )
+        }
 
         fun headlines(context: Context, ids: List<String>) {
             if (ids.isNotEmpty()) send(context, Intent(ACTION_HEADLINES).putExtra(EXTRA_IDS, ids.toTypedArray()))
@@ -378,7 +381,7 @@ class CallService : Service() {
         val readAt = System.currentTimeMillis()
         var transcript = CallStore.transcript(record.id)
         if (work.transcribe) {
-            val pack = Speech.pack(this)
+            val pack = Speech.pack(this, record)
             if (!Speech.isInstalled(this, pack)) {
                 CallStore.update(record.id) { it.copy(transcript = JobState.FAILED, transcriptError = getString(R.string.error_no_pack)) }
             } else {

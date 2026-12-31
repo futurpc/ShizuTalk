@@ -23,6 +23,12 @@ object Speech {
         return Settings.get(context).packId?.let { SpeechPack.bySavedId(it, fallback) } ?: fallback
     }
 
+    fun pack(context: Context, call: CallRecord): SpeechPack =
+        choose(listOf(call.packId), pack(context)) { isInstalled(context, it) }
+
+    internal fun choose(wanted: List<String?>, main: SpeechPack, installed: (SpeechPack) -> Boolean): SpeechPack =
+        wanted.firstNotNullOfOrNull { id -> id?.let { SpeechPack.byId(it) }?.takeIf(installed) } ?: main
+
     fun isInstalled(context: Context, pack: SpeechPack): Boolean = pack.isInstalled(modelsRoot(context))
 
     fun download(context: Context, pack: SpeechPack, onProgress: (Long, Long) -> Unit, cancelled: () -> Boolean) {

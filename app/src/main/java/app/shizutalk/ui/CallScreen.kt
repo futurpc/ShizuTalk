@@ -15,6 +15,7 @@ import androidx.compose.material.icons.rounded.DriveFileMove
 import androidx.compose.material.icons.rounded.DriveFileRenameOutline
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.material.icons.rounded.Check
@@ -146,7 +147,9 @@ import app.shizutalk.summary.LocalModel
 import app.shizutalk.summary.Summarizer
 import app.shizutalk.summary.SummaryEngine
 import app.shizutalk.work.Jobs
+import app.shizutalk.transcription.Speech
 import app.shizutalk.transcription.SpeechGate
+import app.shizutalk.transcription.SpeechPack
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -155,7 +158,7 @@ fun CallScreen(
     job: Jobs.Progress?,
     packInstalled: Boolean,
     onBack: () -> Unit,
-    onTranscribe: () -> Unit,
+    onTranscribe: (SpeechPack?) -> Unit,
     onSummarize: () -> Unit,
     onDelete: () -> Unit,
 ) {
@@ -301,6 +304,10 @@ fun CallScreen(
     var converting by remember { mutableStateOf(false) }
     var removingCopy by remember { mutableStateOf(false) }
     var confirmTranscribe by remember { mutableStateOf(false) }
+    var pickLanguage by rememberSaveable(call.id) { mutableStateOf(false) }
+    val languages = remember(call.id, call.packId, packInstalled) {
+        SpeechPack.installed((listOf(Speech.pack(context, call), Speech.pack(context)) + packsForPhone(context)).distinct(), Speech.modelsRoot(context))
+    }
     val folders by CallStore.folders.collectAsState()
     if (converting) ConvertDialog(listOf(call.id)) { converting = false }
     val saveText = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument(CallText.MIME)) { uri ->
@@ -518,7 +525,9 @@ fun CallScreen(
                     canEdit, editMode,
                     canTranscribeAgain = canTranscribeAgain(call, transcript, packInstalled, driveConnected),
                     transcribeEnabled = !busyJobs,
-                    onTranscribeAgain = { if (transcript != null && transcribeAgainAsks(transcript)) confirmTranscribe = true else onTranscribe() },
+                    onTranscribeAgain = { if (transcript != null && transcribeAgainAsks(transcript)) confirmTranscribe = true else onTranscribe(null) },
+                    canPickLanguage = canTranscribeAgain(call, transcript, languages.size > 1, driveConnected),
+                    onPickLanguage = { pickLanguage = true },
                     onAdd = { addingAt = player.position },
                 ) { markTipSeen(); editMode = !editMode }
             }
@@ -558,7 +567,7 @@ fun CallScreen(
                         if (!audioReachable(call, driveConnected)) {
                             Unit
                         } else if (packInstalled) {
-                            FilledTonalButton(shapes = ButtonDefaults.shapes(), onClick = onTranscribe, enabled = !call.inProgress) { Text(stringResource(R.string.transcribe)) }
+                            FilledTonalButton(shapes = ButtonDefaults.shapes(), onClick = { onTranscribe(null) }, enabled = !call.inProgress) { Text(stringResource(R.string.transcribe)) }
                         } else {
                             Hint(stringResource(R.string.transcribe_needs_pack))
                         }
@@ -601,8 +610,18 @@ fun CallScreen(
             onDismissRequest = { confirmTranscribe = false },
             title = { Text(stringResource(R.string.transcribe_again_title)) },
             text = { Text(stringResource(R.string.transcribe_again_text)) },
-            confirmButton = { DialogConfirm(stringResource(R.string.transcribe_again), onClick = { confirmTranscribe = false; onTranscribe() }) },
+            confirmButton = { DialogConfirm(stringResource(R.string.transcribe_again), onClick = { confirmTranscribe = false; onTranscribe(null) }) },
             dismissButton = { DialogCancel(onClick = { confirmTranscribe = false }) },
+        )
+    }
+    if (pickLanguage) {
+        TranscribeLanguageDialog(
+            current = Speech.pack(context, call),
+            languages = languages,
+            edited = transcript?.let(::transcribeAgainAsks) == true,
+            enabled = !busyJobs,
+            onPick = { pickLanguage = false; onTranscribe(it) },
+            onDismiss = { pickLanguage = false },
         )
     }
 }
@@ -919,12 +938,35 @@ private fun TranscriptHeader(
     canTranscribeAgain: Boolean,
     transcribeEnabled: Boolean,
     onTranscribeAgain: () -> Unit,
+    canPickLanguage: Boolean,
+    onPickLanguage: () -> Unit,
     onAdd: () -> Unit,
     onToggle: () -> Unit,
 ) {
     val motion = MaterialTheme.motionScheme
     Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().padding(start = 4.dp, top = 12.dp)) {
         Text(stringResource(R.string.transcript_title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+        AnimatedVisibility(
+            visible = canPickLanguage && !editMode,
+            enter = fadeIn(motion.defaultEffectsSpec()) + expandHorizontally(motion.defaultSpatialSpec()),
+            exit = fadeOut(motion.fastEffectsSpec()) + shrinkHorizontally(motion.defaultSpatialSpec()),
+        ) {
+            val label = stringResource(R.string.transcribe_in_language)
+            TooltipBox(
+                positionProvider = TooltipDefaults.rememberTooltipPositionProvider(TooltipAnchorPosition.Above),
+                tooltip = { PlainTooltip { Text(label) } },
+                state = rememberTooltipState(),
+            ) {
+                IconButton(
+                    shapes = IconButtonDefaults.shapes(),
+                    onClick = onPickLanguage,
+                    enabled = transcribeEnabled,
+                    colors = IconButtonDefaults.iconButtonColors(contentColor = MaterialTheme.colorScheme.primary),
+                ) {
+                    Icon(Icons.Rounded.Translate, contentDescription = label)
+                }
+            }
+        }
         AnimatedVisibility(
             visible = canTranscribeAgain && !editMode,
             enter = fadeIn(motion.defaultEffectsSpec()) + expandHorizontally(motion.defaultSpatialSpec()),

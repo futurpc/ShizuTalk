@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_in_language">別の言語で文字起こし</string>
+    <string name="transcribe_language_title">この通話の言語</string>
+</resources>

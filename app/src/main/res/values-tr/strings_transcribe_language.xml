@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_in_language">Başka bir dilde transkript oluştur</string>
+    <string name="transcribe_language_title">Bu aramanın dili</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_in_language">Buat transkrip dalam bahasa lain</string>
+    <string name="transcribe_language_title">Bahasa panggilan ini</string>
+</resources>

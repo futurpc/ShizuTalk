@@ -52,6 +52,7 @@ data class CallRecord(
     val appPackage: String? = null,
     val monoSetting: Boolean? = null,
     val wifiAtMs: Long = -1,
+    val packId: String? = null,
 ) {
     val inProgress: Boolean get() = endedAt == 0L && error == null
     val inDrive: Boolean get() = drive?.audioId != null

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transcribe_in_language">दूसरी भाषा में ट्रांसक्राइब करें</string>
+    <string name="transcribe_language_title">इस कॉल की भाषा</string>
+</resources>

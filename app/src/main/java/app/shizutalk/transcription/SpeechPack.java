@@ -135,6 +135,15 @@ public enum SpeechPack {
         return new ArrayList<>(out);
     }
 
+    public static List<SpeechPack> installed(List<SpeechPack> first, File root) {
+        Set<SpeechModel> models = EnumSet.noneOf(SpeechModel.class);
+        for (SpeechModel m : SpeechModel.values()) if (m.isInstalled(root)) models.add(m);
+        Set<SpeechPack> out = new LinkedHashSet<>();
+        for (SpeechPack p : first) if (models.contains(p.model)) out.add(p);
+        for (SpeechPack p : values()) if (models.contains(p.model)) out.add(p);
+        return new ArrayList<>(out);
+    }
+
     public boolean writesLatin() {
         return "Latn".equals(ULocale.addLikelySubtags(ULocale.forLanguageTag(id)).getScript());
     }
