@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">ShizuTalk</string>
+    <string name="app_name" translatable="false">My ShizuTalk</string>
     <string name="section_shizuku" translatable="false">Shizuku</string>
     <string name="step_shizuku_title" translatable="false">Shizuku</string>
     <string name="summary_model_gemma" translatable="false">Gemma 4 E2B</string>

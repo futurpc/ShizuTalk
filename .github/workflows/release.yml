@@ -1,0 +1,73 @@
+name: Release my version
+on:
+  push:
+    branches: [personal]
+permissions:
+  contents: read
+concurrency: release
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Android and Rust parts
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;27.0.12077973" "cmake;3.22.1" > /dev/null
+          rustup target add aarch64-linux-android
+      - name: Unit tests
+        run: ./gradlew --no-daemon --console=plain testDebugUnitTest
+      - name: Build the app, unsigned
+        run: ./gradlew --no-daemon --console=plain assembleRelease -PforkBuild=${{ github.run_number }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unsigned
+          path: app/build/outputs/apk/release/*.apk
+          retention-days: 3
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      HAS_KEY: ${{ secrets.SHIZUTALK_KEYSTORE != '' && secrets.SHIZUTALK_KEY_PASSWORD != '' }}
+    steps:
+      - if: env.HAS_KEY != 'true'
+        run: echo "::notice::Add the secrets SHIZUTALK_KEYSTORE and SHIZUTALK_KEY_PASSWORD, then run this again to publish a release."
+      - if: env.HAS_KEY == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: unsigned
+          path: in
+      - if: env.HAS_KEY == 'true'
+        name: Sign
+        env:
+          KEYSTORE: ${{ secrets.SHIZUTALK_KEYSTORE }}
+          KEY_PASSWORD: ${{ secrets.SHIZUTALK_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          umask 077
+          echo "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/key.jks"
+          "$tools/zipalign" -P 16 -f 4 in/*.apk aligned.apk
+          "$tools/apksigner" sign --ks "$RUNNER_TEMP/key.jks" --ks-pass env:KEY_PASSWORD --out MyShizuTalk.apk aligned.apk
+          rm -f "$RUNNER_TEMP/key.jks"
+          "$tools/apksigner" verify --print-certs MyShizuTalk.apk
+          echo "VERSION=$("$tools/aapt2" dump badging MyShizuTalk.apk | sed -n "s/.*versionName='\([^']*\)'.*/\1/p" | head -1)" >> "$GITHUB_ENV"
+      - if: env.HAS_KEY == 'true'
+        name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          set -euo pipefail
+          printf '### What is new\n- %s\n' "$(printf '%s' "$MESSAGE" | head -1)" > notes.md
+          gh release create "v$VERSION" MyShizuTalk.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "My ShizuTalk $VERSION" --notes-file notes.md --latest

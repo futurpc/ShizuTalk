@@ -1,7 +1,9 @@
 package app.shizutalk.update
 
+import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageInstaller
 import android.content.pm.PackageManager
 import android.content.pm.Signature
 import android.net.Uri
@@ -27,7 +29,7 @@ import java.net.URL
 import java.security.MessageDigest
 
 object Updates {
-    private const val LATEST = "https://api.github.com/repos/yogevx/ShizuTalk/releases/latest"
+    private const val LATEST = "https://api.github.com/repos/futurpc/ShizuTalk/releases/latest"
     private const val DAY = 24 * 3600_000L
 
     data class Section(val title: String, val items: List<String>)
@@ -171,6 +173,45 @@ object Updates {
             .setDataAndType(uri, "application/vnd.android.package-archive")
             .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
         context.startActivity(intent)
+    }
+
+    fun installQuietly(context: Context, release: Release): Boolean {
+        if (!context.packageManager.canRequestPackageInstalls()) return false
+        val dir = File(context.cacheDir, "updates").apply { mkdirs() }
+        val file = File(dir, "quiet-${release.version}.apk")
+        try {
+            download(release, file) {}
+            verify(context, file)?.let { error(it) }
+            val installer = context.packageManager.packageInstaller
+            val params = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL).apply {
+                setAppPackageName(context.packageName)
+                setSize(file.length())
+                setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED)
+            }
+            val id = installer.createSession(params)
+            try {
+                installer.openSession(id).use { session ->
+                    session.openWrite("update.apk", 0, file.length()).use { out ->
+                        file.inputStream().use { it.copyTo(out) }
+                        session.fsync(out)
+                    }
+                    if (!UpdateJob.idle(context)) {
+                        session.abandon()
+                        return false
+                    }
+                    val result = Intent(context, UpdateResultReceiver::class.java)
+                    session.commit(
+                        PendingIntent.getBroadcast(context, id, result, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_MUTABLE).intentSender,
+                    )
+                }
+            } catch (t: Throwable) {
+                runCatching { installer.abandonSession(id) }
+                throw t
+            }
+            return true
+        } finally {
+            file.delete()
+        }
     }
 
     private fun fetch(): Release? {

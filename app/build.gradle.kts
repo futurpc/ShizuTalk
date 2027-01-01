@@ -21,12 +21,13 @@ android {
     ndkVersion = "27.0.12077973"
 
     defaultConfig {
-        applicationId = "app.shizutalk"
+        applicationId = "app.shizutalk.futurpc"
 
         minSdk = 34
         targetSdk = 37
-        versionCode = 35
-        versionName = "2.19"
+        val build = providers.gradleProperty("forkBuild").orNull?.toInt() ?: 0
+        versionCode = 35 * 100_000 + build
+        versionName = "2.19.$build"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += "arm64-v8a" }
         externalNativeBuild {

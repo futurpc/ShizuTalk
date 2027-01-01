@@ -27,7 +27,7 @@ import app.shizutalk.update.UpdateNotice
 import app.shizutalk.update.Updates
 import kotlinx.coroutines.launch
 
-const val PROJECT_URL = "https://github.com/yogevx/ShizuTalk"
+const val PROJECT_URL = "https://github.com/futurpc/ShizuTalk"
 
 @Composable
 fun AboutPage(onReplayIntro: () -> Unit) {
