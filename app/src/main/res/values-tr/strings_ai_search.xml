@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">Yapay zekayla arama</string>
+    <string name="ai_search_short">Aramaları konusuna göre bulur</string>
     <string name="ai_search_hint">Kelimeleri hatırlamasanız bile bir aramayı konusuna göre bulur. Her şey telefonunuzda kalır.</string>
     <string name="ai_search_offer">Kelimeleri hatırlamasanız bile bir aramayı konusuna göre bulun. %1$s boyutunda tek bir indirme yeterlidir ve her şey telefonunuzda kalır.</string>
     <string name="ai_search_closest">En yakın aramalar</string>

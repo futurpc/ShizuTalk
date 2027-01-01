@@ -368,6 +368,16 @@ class DebugReceiver : BroadcastReceiver() {
                 val rms = sums.take(channels.coerceIn(1, 2)).map { Math.round(Math.sqrt(it / frames.coerceAtLeast(1))) }
                 "ok=$ok took=${(System.nanoTime() - started) / 1_000_000}ms rate=$rate channels=$channels ms=${if (rate > 0) frames * 1000 / rate else 0} rms=$rms"
             }
+            "PLAYHEAD" -> kotlinx.coroutines.withContext(Dispatchers.Main) {
+                val until = System.currentTimeMillis() + intent.getIntExtra("ms", 5_000)
+                val out = StringBuilder()
+                while (System.currentTimeMillis() < until) {
+                    val p = app.shizutalk.player.Playback.current
+                    out.append("${System.currentTimeMillis()} ${p?.currentPosition} ${p?.isPlaying} ${p?.playbackParameters?.speed}\n")
+                    kotlinx.coroutines.delay(intent.getIntExtra("every", 50).toLong())
+                }
+                out.toString()
+            }
             "SHARE_NAME" -> {
                 val title = intent.getStringExtra("title")
                 val number = intent.getStringExtra("number")

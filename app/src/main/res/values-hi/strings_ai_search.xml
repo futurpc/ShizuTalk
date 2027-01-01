@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">AI खोज</string>
+    <string name="ai_search_short">विषय से कॉल खोजता है</string>
     <string name="ai_search_hint">कॉल को उसके विषय से खोजता है, भले ही आपको शब्द याद न हों। सब कुछ आपके फ़ोन पर ही रहता है।</string>
     <string name="ai_search_offer">कॉल को उसके विषय से खोजें, भले ही आपको शब्द याद न हों। यह %1$s का एक ही डाउनलोड है और सब कुछ आपके फ़ोन पर ही रहता है।</string>
     <string name="ai_search_closest">सबसे मिलती-जुलती कॉल</string>

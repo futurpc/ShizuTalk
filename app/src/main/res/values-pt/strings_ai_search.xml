@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">Pesquisa com IA</string>
+    <string name="ai_search_short">Encontra ligações por assunto</string>
     <string name="ai_search_hint">Encontra uma ligação pelo assunto, mesmo que você não se lembre das palavras. Tudo fica no seu celular.</string>
     <string name="ai_search_offer">Encontre uma ligação pelo assunto, mesmo que você não se lembre das palavras. É um único download de %1$s, e tudo fica no seu celular.</string>
     <string name="ai_search_closest">Ligações mais próximas</string>

@@ -218,10 +218,12 @@ class Settings internal constructor(private val prefs: SharedPreferences) {
     var packId: String?
         get() = prefs.getString("packId", null)
         set(v) {
-            val used = usedPacks + listOfNotNull(packId, v)
-            prefs.edit().putString("packId", v).putString("usedPacks", used.distinct().joinToString(",")).apply()
+            usePacks(listOfNotNull(packId, v))
+            prefs.edit().putString("packId", v).apply()
             changed()
         }
+
+    fun usePacks(ids: List<String>) = prefs.edit().putString("usedPacks", (usedPacks + ids).distinct().joinToString(",")).apply()
 
     val usedPacks: List<String>
         get() = prefs.getString("usedPacks", null)?.split(',').orEmpty().filter { it.isNotEmpty() }

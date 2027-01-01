@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">Perbarui ringkasan</string>
     <string name="summary_outdated">Anda mengedit transkrip setelah ringkasan ini dibuat.</string>
+    <string name="summary_earlier_transcript">Ringkasan ini dibuat dari transkrip sebelumnya.</string>
     <string name="add_description">Tambahkan deskripsi</string>
     <string name="section_appearance">Tampilan</string>
     <string name="appearance_theme">Tema</string>

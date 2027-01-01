@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">Bu transkriptte yaptığınız düzenlemeler yeni transkriptle değiştirilecek.</string>
     <string name="transcribe_again_skip_edited">Düzenlenenleri atla</string>
     <string name="transcribe_again_include_edited">Tümünü yeniden oluştur</string>
+    <string name="transcribe_language_each">Her aramanın kendi dili</string>
+    <string name="transcribe_language_once">Yalnızca bu sefer. Ayarlar\'daki dil değişmez (%1$s).</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="one">Bu aramalardan %d tanesinde düzenlediğiniz bir transkript var. Yeniden oluşturmak düzenlemelerinizin yerini alır.</item>
         <item quantity="other">Bu aramalardan %d tanesinde düzenlediğiniz transkriptler var. Yeniden oluşturmak düzenlemelerinizin yerini alır.</item>

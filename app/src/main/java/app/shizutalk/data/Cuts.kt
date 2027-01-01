@@ -1,20 +1,24 @@
 package app.shizutalk.data
 
 object Cuts {
-    fun keepSegments(segments: List<Segment>, startMs: Long, endMs: Long): List<Segment> = segments.mapNotNull { s ->
-        val a = maxOf(s.startMs, startMs)
-        val b = minOf(s.endMs, endMs)
-        if (b <= a) null else s.copy(startMs = a - startMs, endMs = b - startMs)
+    fun keepSegments(segments: List<Segment>, startMs: Long, endMs: Long): List<Segment> = moved(segments) { from, to ->
+        val a = maxOf(from, startMs)
+        val b = minOf(to, endMs)
+        if (b <= a) null else a - startMs to b - startMs
     }
 
     fun removeSegments(segments: List<Segment>, startMs: Long, endMs: Long): List<Segment> {
         val cut = endMs - startMs
-        return segments.mapNotNull { s ->
-            val a = if (s.startMs < startMs) s.startMs else maxOf(s.startMs, endMs) - cut
-            val b = if (s.endMs <= startMs) s.endMs else maxOf(s.endMs, endMs) - cut
-            val kept = (minOf(s.endMs, startMs) - s.startMs).coerceAtLeast(0) + (s.endMs - maxOf(s.startMs, endMs)).coerceAtLeast(0)
-            if (kept <= 0 || b <= a) null else s.copy(startMs = a, endMs = b)
+        return moved(segments) { from, to ->
+            val a = if (from < startMs) from else maxOf(from, endMs) - cut
+            val b = if (to <= startMs) to else maxOf(to, endMs) - cut
+            val kept = (minOf(to, startMs) - from).coerceAtLeast(0) + (to - maxOf(from, endMs)).coerceAtLeast(0)
+            if (kept <= 0 || b <= a) null else a to b
         }
+    }
+
+    private fun moved(segments: List<Segment>, move: (Long, Long) -> Pair<Long, Long>?): List<Segment> = segments.mapNotNull { s ->
+        move(s.startMs, s.endMs)?.let { (a, b) -> s.copy(startMs = a, endMs = b, words = WordTimes.move(s, move)) }
     }
 
     fun keepFallback(fellBackAtMs: Long, startMs: Long, endMs: Long): Long = when {

@@ -168,6 +168,7 @@
     <string name="transcribe">Transkript oluştur</string>
     <string name="transcribing">Transkript oluşturuluyor</string>
     <string name="transcript_empty">Bu kayıtta konuşma bulunamadı.</string>
+    <string name="transcript_kept">Bu dilde (%1$s) konuşma bulunamadı. Transkriptiniz korundu.</string>
     <string name="transcript_failed">Transkript oluşturulamadı.</string>
     <string name="transcribe_needs_pack">Aramaların transkriptini oluşturmak için Ayarlar\'dan bir konuşma modeli indirin.</string>
     <string name="speaker_me">Ben</string>
@@ -297,7 +298,6 @@
     <string name="result_open_for_summary">Transkript hazır. Özetini almak için aramayı açın.</string>
     <string name="job_waiting">Bekliyor</string>
     <string name="job_downloading">İndiriliyor</string>
-    <string name="error_no_pack">İndirilmiş konuşma modeli yok. Ayarlar\'dan bir model indirin.</string>
     <string name="error_no_transcript">Önce aramanın transkriptini oluşturun.</string>
     <string name="error_empty_transcript">Transkript boş, bu yüzden özetlenecek bir şey yok.</string>
     <string name="error_interrupted">Android, bu işlem bitmeden ShizuTalk\'ı durdurdu. Tekrar deneyin.</string>

@@ -155,6 +155,7 @@
     <string name="transcribe">Buat transkrip</string>
     <string name="transcribing">Membuat transkrip</string>
     <string name="transcript_empty">Tidak ada ucapan yang ditemukan dalam rekaman ini.</string>
+    <string name="transcript_kept">Tidak ada ucapan yang ditemukan dalam bahasa ini (%1$s). Transkrip Anda tidak diubah.</string>
     <string name="transcript_failed">Transkrip tidak dapat dibuat.</string>
     <string name="transcribe_needs_pack">Download model ucapan di Setelan untuk membuat transkrip panggilan.</string>
     <string name="speaker_me">Saya</string>
@@ -283,7 +284,6 @@
     <string name="result_open_for_summary">Transkrip siap. Buka panggilan untuk mendapatkan ringkasannya.</string>
     <string name="job_waiting">Menunggu</string>
     <string name="job_downloading">Mendownload</string>
-    <string name="error_no_pack">Belum ada model ucapan yang didownload. Download model di Setelan.</string>
     <string name="error_no_transcript">Buat transkrip panggilan terlebih dahulu.</string>
     <string name="error_empty_transcript">Transkrip kosong, jadi tidak ada yang bisa diringkas.</string>
     <string name="error_interrupted">Android menghentikan ShizuTalk sebelum proses ini selesai. Coba lagi.</string>

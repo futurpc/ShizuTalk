@@ -8,6 +8,7 @@ import androidx.compose.runtime.key
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.material3.LocalContentColor
+import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.StarBorder
 import androidx.compose.material.icons.rounded.Star
 import androidx.compose.runtime.collectAsState
@@ -35,6 +36,10 @@ import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.Color
 import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.structuralEqualityPolicy
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.foundation.layout.height
@@ -155,7 +160,6 @@ fun CallScreen(
     job: Jobs.Progress?,
     packInstalled: Boolean,
     onBack: () -> Unit,
-    onTranscribe: () -> Unit,
     onSummarize: () -> Unit,
     onDelete: () -> Unit,
 ) {
@@ -293,6 +297,8 @@ fun CallScreen(
     LaunchedEffect(Unit) { nano = Summarizer.availability() }
     val player = rememberPlayer(call)
     PlayWhenAsked(call.id, player)
+    val words = remember(transcript, lines > 0, player) { PlayingWords(transcript?.segments.orEmpty().takeIf { lines > 0 }.orEmpty(), player) }
+    val following = remember(call.id, transcript?.createdAt) { Following() }
     var menu by remember { mutableStateOf(false) }
     var more by remember { mutableStateOf(false) }
     var renaming by remember { mutableStateOf(false) }
@@ -300,7 +306,7 @@ fun CallScreen(
     var moving by remember { mutableStateOf(false) }
     var converting by remember { mutableStateOf(false) }
     var removingCopy by remember { mutableStateOf(false) }
-    var confirmTranscribe by remember { mutableStateOf(false) }
+    var askTranscribe by rememberSaveable(call.id) { mutableStateOf(false) }
     val folders by CallStore.folders.collectAsState()
     if (converting) ConvertDialog(listOf(call.id)) { converting = false }
     val saveText = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument(CallText.MIME)) { uri ->
@@ -353,7 +359,7 @@ fun CallScreen(
     val listState = rememberLazyListState()
     val together = CallSides.together(call)?.takeIf { CallSides.hasUnnamedLines(transcript) }
     val linesFrom = 4 + (if (showEditTip(tipSeen, lines, call.inProgress, editMode)) 1 else 0) + (if (editMode && canEdit) 1 else 0) +
-        (if (together != null) 1 else 0) + (if (call.transcript == JobState.FAILED) 1 else 0)
+        (if (together != null) 1 else 0) + (if (hasTranscriptNote(call)) 1 else 0)
     val pickedItem = picked.singleOrNull()?.let { linesFrom + it }
     val docked by remember(picked.size, pickedItem) {
         derivedStateOf { picked.size > 1 || (pickedItem != null && listState.layoutInfo.visibleItemsInfo.none { it.index == pickedItem }) }
@@ -375,7 +381,12 @@ fun CallScreen(
         if (shown == null || shown.offset < top || shown.offset + shown.size > bottom) listState.animateScrollToItem(item)
         reveal = null
     }
+    FollowPlayingWords(words, following, listState, linesFrom, held = editMode || picked.isNotEmpty() || editing != null || adding != null || addingAt != null || rangeMode != null)
     val scrolled by remember { derivedStateOf { listState.firstVisibleItemIndex > 0 || listState.firstVisibleItemScrollOffset > 0 } }
+    val playBottom = with(LocalDensity.current) { PlayButtonBottom.toPx() }
+    val playerPassed by remember(playBottom) {
+        derivedStateOf { listState.firstVisibleItemIndex > PLAYER_ITEM || listState.firstVisibleItemIndex == PLAYER_ITEM && listState.firstVisibleItemScrollOffset > playBottom }
+    }
     val motion = MaterialTheme.motionScheme
     val barColor by animateColorAsState(if (scrolled) MaterialTheme.colorScheme.surfaceContainer else Color.Transparent, motion.defaultEffectsSpec(), label = "bar")
 
@@ -398,7 +409,7 @@ fun CallScreen(
                 }
                 TopAppBar(
                     colors = TopAppBarDefaults.topAppBarColors(containerColor = barColor, scrolledContainerColor = barColor),
-                    title = {},
+                    title = { PlayerInBar(player, visible = playerPassed) },
                     navigationIcon = {
                         IconButton(shapes = IconButtonDefaults.shapes(), onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.back)) }
                     },
@@ -518,7 +529,7 @@ fun CallScreen(
                     canEdit, editMode,
                     canTranscribeAgain = canTranscribeAgain(call, transcript, packInstalled, driveConnected),
                     transcribeEnabled = !busyJobs,
-                    onTranscribeAgain = { if (transcript != null && transcribeAgainAsks(transcript)) confirmTranscribe = true else onTranscribe() },
+                    onTranscribeAgain = { askTranscribe = true },
                     onAdd = { addingAt = player.position },
                 ) { markTipSeen(); editMode = !editMode }
             }
@@ -532,17 +543,26 @@ fun CallScreen(
                 call.transcript == JobState.RUNNING || call.transcript == JobState.QUEUED ->
                     item { Working(job?.takeIf { call.summaryState != JobState.RUNNING }?.fraction, stringResource(R.string.transcribing)) }
                 transcript != null && transcript.segments.isNotEmpty() -> {
-                    if (call.transcript == JobState.FAILED) item(key = "failed") { Hint(call.transcriptError ?: stringResource(R.string.transcript_failed)) }
+                    if (hasTranscriptNote(call)) item(key = "failed") { Hint(call.transcriptError ?: stringResource(R.string.transcript_failed)) }
                     if (together != null) item(key = "together") { TogetherNote(together) }
                     val keys = segmentKeys(transcript.segments)
                     itemsIndexed(transcript.segments, key = { i, _ -> keys[i] }) { i, s ->
                         Bubble(
-                            s, call, editMode,
+                            s, call, i, words, editMode,
                             selected = i in picked,
                             menu = lineMenu?.takeIf { picked.singleOrNull() == i },
                             onLongClick = { toggleLine(i) },
                             modifier = Modifier.animateItem(fadeInSpec = motion.defaultEffectsSpec(), placementSpec = motion.defaultSpatialSpec(), fadeOutSpec = motion.fastEffectsSpec()),
-                        ) { if (picked.isNotEmpty()) toggleLine(i) else if (editMode) editing = i else player.seekTo(s.startMs) }
+                        ) { at ->
+                            when {
+                                picked.isNotEmpty() -> toggleLine(i)
+                                editMode -> editing = i
+                                else -> {
+                                    following.start()
+                                    player.seekTo(at ?: s.startMs)
+                                }
+                            }
+                        }
                     }
                 }
                 transcript != null -> item {
@@ -558,7 +578,7 @@ fun CallScreen(
                         if (!audioReachable(call, driveConnected)) {
                             Unit
                         } else if (packInstalled) {
-                            FilledTonalButton(shapes = ButtonDefaults.shapes(), onClick = onTranscribe, enabled = !call.inProgress) { Text(stringResource(R.string.transcribe)) }
+                            FilledTonalButton(shapes = ButtonDefaults.shapes(), onClick = { askTranscribe = true }, enabled = !call.inProgress) { Text(stringResource(R.string.transcribe)) }
                         } else {
                             Hint(stringResource(R.string.transcribe_needs_pack))
                         }
@@ -596,15 +616,7 @@ fun CallScreen(
             }
         }, onDismiss = { removingCopy = false })
     }
-    if (confirmTranscribe) {
-        AlertDialog(
-            onDismissRequest = { confirmTranscribe = false },
-            title = { Text(stringResource(R.string.transcribe_again_title)) },
-            text = { Text(stringResource(R.string.transcribe_again_text)) },
-            confirmButton = { DialogConfirm(stringResource(R.string.transcribe_again), onClick = { confirmTranscribe = false; onTranscribe() }) },
-            dismissButton = { DialogCancel(onClick = { confirmTranscribe = false }) },
-        )
-    }
+    if (askTranscribe) TranscribeDialog(listOf(call.id), onStarted = { askTranscribe = false }, onDismiss = { askTranscribe = false })
 }
 
 @Composable
@@ -713,11 +725,12 @@ private fun SummaryCard(call: CallRecord, transcript: Transcript?, job: Jobs.Pro
                 call.summary != null -> {
                     SummaryBody(call.summary)
                     if (action == SummaryAction.UPDATE) {
+                        val earlier = call.summaryAt == TranscriptEdits.EARLIER_TRANSCRIPT
                         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(top = 6.dp)) {
-                            Icon(Icons.Rounded.Edit, contentDescription = null, tint = MaterialTheme.colorScheme.onPrimaryContainer, modifier = Modifier.size(16.dp))
+                            Icon(if (earlier) Icons.Rounded.History else Icons.Rounded.Edit, contentDescription = null, tint = MaterialTheme.colorScheme.onPrimaryContainer, modifier = Modifier.size(16.dp))
                             Spacer(Modifier.width(8.dp))
                             Text(
-                                stringResource(R.string.summary_outdated),
+                                stringResource(if (earlier) R.string.summary_earlier_transcript else R.string.summary_outdated),
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = MaterialTheme.colorScheme.onPrimaryContainer,
                             )
@@ -826,11 +839,30 @@ private fun shareText(context: android.content.Context, text: String) =
     context.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text), null))
 
 @Composable
-private fun Bubble(segment: Segment, call: CallRecord, editMode: Boolean, selected: Boolean, menu: LineMenu?, onLongClick: () -> Unit, modifier: Modifier = Modifier, onClick: () -> Unit) {
+private fun Bubble(
+    segment: Segment,
+    call: CallRecord,
+    line: Int,
+    words: PlayingWords,
+    editMode: Boolean,
+    selected: Boolean,
+    menu: LineMenu?,
+    onLongClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    onClick: (Long?) -> Unit,
+) {
     val context = LocalContext.current
     val mine = segment.speaker == Speaker.ME
     val unknown = segment.speaker == Speaker.UNKNOWN
     val textRtl = remember(segment.text) { isRtlContent(sequenceOf(segment.text)) }
+    val spoken by remember(words, line) { derivedStateOf(structuralEqualityPolicy()) { words.now.firstOrNull { it.line == line } } }
+    val touch = remember { LastTouch() }
+    val scheme = MaterialTheme.colorScheme
+    val layout = remember { LineLayout() }
+    DisposableEffect(words, line) {
+        words.show(line, layout)
+        onDispose { words.hide(line, layout) }
+    }
     Column(
         modifier.fillMaxWidth(),
         horizontalAlignment = if (mine) Alignment.End else Alignment.Start,
@@ -858,6 +890,7 @@ private fun Bubble(segment: Segment, call: CallRecord, editMode: Boolean, select
             else -> MaterialTheme.colorScheme.surfaceContainerHigh
         }
         val outline = CardDefaults.outlinedCardBorder()
+        val padding = with(LocalDensity.current) { Offset(BubblePaddingX.toPx(), BubblePaddingY.toPx()) }
         Box {
             LineActionsAbove(menu)
             Text(
@@ -870,6 +903,7 @@ private fun Bubble(segment: Segment, call: CallRecord, editMode: Boolean, select
                 modifier = Modifier
                     .then(if (unknown) Modifier.fillMaxWidth() else Modifier.widthIn(max = 320.dp))
                     .background(fill, shape)
+                    .spokenLine({ spoken }, shape, scheme.primary, barOnRight = mine)
                     .then(
                         when {
                             editMode || selected -> Modifier.border(if (selected) 3.dp else 1.5.dp, MaterialTheme.colorScheme.primary, shape)
@@ -878,13 +912,16 @@ private fun Bubble(segment: Segment, call: CallRecord, editMode: Boolean, select
                         },
                     )
                     .semantics { this.selected = selected }
+                    .rememberTouch(touch)
                     .combinedClickable(
-                        onClick = onClick,
+                        onClick = { onClick(touch.at?.let { words.startAt(line, it - padding) }) },
                         onClickLabel = if (editMode) stringResource(R.string.edit_line) else null,
                         onLongClick = onLongClick,
                         onLongClickLabel = stringResource(R.string.selection_more),
                     )
-                    .padding(horizontal = 16.dp, vertical = 10.dp),
+                    .padding(horizontal = BubblePaddingX, vertical = BubblePaddingY)
+                    .spokenWord({ spoken }, { layout.text }, segment.text, scheme.primary, scheme.onPrimary),
+                onTextLayout = { layout.text = it },
             )
         }
     }

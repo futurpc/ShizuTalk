@@ -168,6 +168,7 @@
     <string name="transcribe">Transkribieren</string>
     <string name="transcribing">Wird transkribiert</string>
     <string name="transcript_empty">In dieser Aufnahme wurde keine Sprache gefunden.</string>
+    <string name="transcript_kept">In dieser Sprache (%1$s) wurde nichts Gesprochenes gefunden. Dein Transkript wurde beibehalten.</string>
     <string name="transcript_failed">Das Transkript konnte nicht erstellt werden.</string>
     <string name="transcribe_needs_pack">Lade in den Einstellungen ein Sprachmodell herunter, um Anrufe zu transkribieren.</string>
     <string name="speaker_me">Ich</string>
@@ -297,7 +298,6 @@
     <string name="result_open_for_summary">Transkript fertig. Öffne den Anruf, um die Zusammenfassung zu erhalten.</string>
     <string name="job_waiting">Wartet</string>
     <string name="job_downloading">Wird heruntergeladen</string>
-    <string name="error_no_pack">Es ist kein Sprachmodell heruntergeladen. Lade eines in den Einstellungen herunter.</string>
     <string name="error_no_transcript">Transkribiere den Anruf zuerst.</string>
     <string name="error_empty_transcript">Das Transkript ist leer, es gibt also nichts zusammenzufassen.</string>
     <string name="error_interrupted">Android hat ShizuTalk beendet, bevor der Vorgang fertig war. Versuche es noch einmal.</string>

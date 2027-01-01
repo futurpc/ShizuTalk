@@ -168,6 +168,7 @@
     <string name="transcribe">Transcribe</string>
     <string name="transcribing">Transcribing</string>
     <string name="transcript_empty">No speech was found in this recording.</string>
+    <string name="transcript_kept">No speech was found in %1$s. Your transcript was kept.</string>
     <string name="transcript_failed">The transcript could not be made.</string>
     <string name="transcribe_needs_pack">Download a speech model in Settings to transcribe calls.</string>
     <string name="speaker_me">Me</string>
@@ -297,7 +298,6 @@
     <string name="result_open_for_summary">Transcript ready. Open the call to get its summary.</string>
     <string name="job_waiting">Waiting</string>
     <string name="job_downloading">Downloading</string>
-    <string name="error_no_pack">No speech model is downloaded. Download one in Settings.</string>
     <string name="error_no_transcript">Transcribe the call first.</string>
     <string name="error_empty_transcript">The transcript is empty, so there is nothing to summarize.</string>
     <string name="error_interrupted">Android stopped ShizuTalk before this finished. Try again.</string>

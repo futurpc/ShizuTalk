@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">Hasil edit Anda pada transkrip ini akan diganti dengan transkrip baru.</string>
     <string name="transcribe_again_skip_edited">Lewati yang diedit</string>
     <string name="transcribe_again_include_edited">Buat semua transkrip</string>
+    <string name="transcribe_language_each">Bahasa tiap panggilan</string>
+    <string name="transcribe_language_once">Hanya kali ini. Bahasa di Setelan tidak berubah (%1$s).</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="other">%d dari panggilan ini memiliki transkrip yang Anda edit. Membuat transkrip lagi akan mengganti hasil edit Anda.</item>
     </plurals>

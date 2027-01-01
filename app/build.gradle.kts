@@ -24,8 +24,8 @@ android {
 
         minSdk = 34
         targetSdk = 37
-        versionCode = 35
-        versionName = "2.19"
+        versionCode = 36
+        versionName = "2.20"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += "arm64-v8a" }
         externalNativeBuild {

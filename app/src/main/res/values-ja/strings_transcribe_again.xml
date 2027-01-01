@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">この文字起こしへの編集内容は、新しい文字起こしに置き換えられます。</string>
     <string name="transcribe_again_skip_edited">編集済みは除く</string>
     <string name="transcribe_again_include_edited">すべて文字起こし</string>
+    <string name="transcribe_language_each">通話ごとの言語</string>
+    <string name="transcribe_language_once">今回のみ。設定の言語（%1$s）は変わりません。</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="other">このうち %d 件の通話の文字起こしは編集されています。もう一度文字起こしすると、編集内容は置き換えられます。</item>
     </plurals>

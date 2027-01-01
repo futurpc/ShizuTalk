@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">इस ट्रांसक्रिप्ट में आपके बदलाव नए ट्रांसक्रिप्ट से बदल जाएंगे।</string>
     <string name="transcribe_again_skip_edited">बदले हुए छोड़ें</string>
     <string name="transcribe_again_include_edited">सभी ट्रांसक्राइब करें</string>
+    <string name="transcribe_language_each">हर कॉल की अपनी भाषा</string>
+    <string name="transcribe_language_once">सिर्फ़ इस बार। सेटिंग में चुनी गई भाषा नहीं बदलेगी (%1$s)।</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="one">इनमें से %d कॉल का ट्रांसक्रिप्ट आपने बदला है। फिर से ट्रांसक्राइब करने पर आपके बदलाव बदल जाएंगे।</item>
         <item quantity="other">इनमें से %d कॉल के ट्रांसक्रिप्ट आपने बदले हैं। फिर से ट्रांसक्राइब करने पर आपके बदलाव बदल जाएंगे।</item>

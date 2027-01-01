@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">Mettre à jour le résumé</string>
     <string name="summary_outdated">Vous avez modifié la transcription après ce résumé.</string>
+    <string name="summary_earlier_transcript">Ce résumé a été fait à partir de la transcription précédente.</string>
     <string name="add_description">Ajouter une description</string>
     <string name="section_appearance">Apparence</string>
     <string name="appearance_theme">Thème</string>

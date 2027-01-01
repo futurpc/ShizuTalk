@@ -1,6 +1,7 @@
 package app.shizutalk.ui
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.material3.ButtonGroupDefaults
@@ -35,6 +36,7 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.unit.dp
 
 enum class Segment { SINGLE, FIRST, MIDDLE, LAST }
@@ -110,6 +112,14 @@ fun DialogConfirm(text: String, onClick: () -> Unit, enabled: Boolean = true, da
             ButtonDefaults.buttonColors()
         },
     ) { Text(text) }
+}
+
+@Composable
+fun DialogChoices(risky: String, onRisky: () -> Unit, safe: String, onSafe: () -> Unit) {
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.End), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        DangerTextButton(risky, onClick = onRisky)
+        DialogConfirm(safe, onClick = onSafe)
+    }
 }
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)

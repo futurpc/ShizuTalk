@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">Deine Änderungen an diesem Transkript werden durch das neue Transkript ersetzt.</string>
     <string name="transcribe_again_skip_edited">Bearbeitete auslassen</string>
     <string name="transcribe_again_include_edited">Alle transkribieren</string>
+    <string name="transcribe_language_each">Sprache des jeweiligen Anrufs</string>
+    <string name="transcribe_language_once">Nur dieses Mal. Die Sprache in den Einstellungen ändert sich nicht (%1$s).</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="one">%d dieser Anrufe hat ein Transkript, das du bearbeitet hast. Beim erneuten Transkribieren werden deine Änderungen ersetzt.</item>
         <item quantity="other">%d dieser Anrufe haben Transkripte, die du bearbeitet hast. Beim erneuten Transkribieren werden deine Änderungen ersetzt.</item>

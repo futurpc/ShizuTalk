@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">השינויים שעשית בתמליל הזה יוחלפו בתמליל החדש.</string>
     <string name="transcribe_again_skip_edited">דילוג על הערוכים</string>
     <string name="transcribe_again_include_edited">תמלול הכול</string>
+    <string name="transcribe_language_each">השפה של כל שיחה</string>
+    <string name="transcribe_language_once">רק הפעם. השפה בהגדרות לא משתנה (%1$s).</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="one">%d מהשיחות שנבחרו כוללת תמליל שערכת. תמלול מחדש יחליף את השינויים שלך.</item>
         <item quantity="two">%d מהשיחות שנבחרו כוללות תמלילים שערכת. תמלול מחדש יחליף את השינויים שלך.</item>

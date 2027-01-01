@@ -155,6 +155,7 @@
     <string name="transcribe">文字起こしする</string>
     <string name="transcribing">文字起こし中</string>
     <string name="transcript_empty">この録音では話し声が検出されませんでした。</string>
+    <string name="transcript_kept">この言語（%1$s）では話し声が検出されませんでした。元の文字起こしはそのままです。</string>
     <string name="transcript_failed">文字起こしを作成できませんでした。</string>
     <string name="transcribe_needs_pack">通話を文字起こしするには、「設定」で音声モデルをダウンロードしてください。</string>
     <string name="speaker_me">自分</string>
@@ -283,7 +284,6 @@
     <string name="result_open_for_summary">文字起こしが完了しました。要約を作成するには通話を開いてください。</string>
     <string name="job_waiting">待機中</string>
     <string name="job_downloading">ダウンロード中</string>
-    <string name="error_no_pack">音声モデルがダウンロードされていません。「設定」でダウンロードしてください。</string>
     <string name="error_no_transcript">先に通話を文字起こししてください。</string>
     <string name="error_empty_transcript">文字起こしが空のため、要約する内容がありません。</string>
     <string name="error_interrupted">完了する前に Android が ShizuTalk を停止しました。もう一度お試しください。</string>

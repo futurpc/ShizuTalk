@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">البحث بالذكاء الاصطناعي</string>
+    <string name="ai_search_short">يعثر على المكالمات حسب الموضوع</string>
     <string name="ai_search_hint">يعثر على المكالمة من موضوعها، حتى إذا لم تتذكر الكلمات. يبقى كل شيء على هاتفك.</string>
     <string name="ai_search_offer">اعثر على المكالمة من موضوعها، حتى إذا لم تتذكر الكلمات. تنزيل واحد بحجم %1$s، ويبقى كل شيء على هاتفك.</string>
     <string name="ai_search_closest">أقرب المكالمات</string>

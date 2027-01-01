@@ -220,6 +220,7 @@
     <string name="transcribe">تحويل إلى نص</string>
     <string name="transcribing">جارٍ التحويل إلى نص</string>
     <string name="transcript_empty">لم يتم العثور على كلام في هذا التسجيل.</string>
+    <string name="transcript_kept">لم يتم العثور على كلام بهذه اللغة (%1$s). تم الإبقاء على النص السابق.</string>
     <string name="transcript_failed">تعذّر إنشاء النص.</string>
     <string name="transcribe_needs_pack">لتحويل المكالمات إلى نص، يجب تنزيل نموذج كلام من الإعدادات.</string>
     <string name="speaker_me">أنا</string>
@@ -353,7 +354,6 @@
     <string name="result_open_for_summary">النص جاهز. يمكنك فتح المكالمة للحصول على ملخّصها.</string>
     <string name="job_waiting">في الانتظار</string>
     <string name="job_downloading">جارٍ التنزيل</string>
-    <string name="error_no_pack">لم يتم تنزيل أي نموذج كلام. يمكنك تنزيل نموذج من الإعدادات.</string>
     <string name="error_no_transcript">يجب تحويل المكالمة إلى نص أولًا.</string>
     <string name="error_empty_transcript">النص فارغ، لذا لا يوجد ما يمكن تلخيصه.</string>
     <string name="error_interrupted">أوقف Android تطبيق ShizuTalk قبل انتهاء العملية. يُرجى إعادة المحاولة.</string>

@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">Ваши изменения в этой расшифровке будут заменены новой расшифровкой.</string>
     <string name="transcribe_again_skip_edited">Кроме изменённых</string>
     <string name="transcribe_again_include_edited">Расшифровать все</string>
+    <string name="transcribe_language_each">Язык каждого звонка</string>
+    <string name="transcribe_language_once">Только в этот раз. Язык в настройках не изменится (%1$s).</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="one">У %d из этих звонков есть расшифровка с вашими изменениями. Новая расшифровка заменит их.</item>
         <item quantity="few">У %d из этих звонков есть расшифровки с вашими изменениями. Новые расшифровки заменят их.</item>

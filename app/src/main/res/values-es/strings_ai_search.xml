@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">Búsqueda con IA</string>
+    <string name="ai_search_short">Encuentra llamadas por tema</string>
     <string name="ai_search_hint">Encuentra una llamada por el tema del que se habló, aunque no recuerdes las palabras. Todo se queda en tu teléfono.</string>
     <string name="ai_search_offer">Encuentra una llamada por el tema del que se habló, aunque no recuerdes las palabras. Es una sola descarga de %1$s y todo se queda en tu teléfono.</string>
     <string name="ai_search_closest">Llamadas más cercanas</string>

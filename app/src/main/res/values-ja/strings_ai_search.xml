@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">AI 検索</string>
+    <string name="ai_search_short">内容から通話を見つけます</string>
     <string name="ai_search_hint">話した言葉を覚えていなくても、内容から通話を見つけます。すべてスマートフォン内で処理されます。</string>
     <string name="ai_search_offer">話した言葉を覚えていなくても、内容から通話を見つけられます。%1$s を一度ダウンロードするだけで、すべてスマートフォン内で処理されます。</string>
     <string name="ai_search_closest">最も近い通話</string>

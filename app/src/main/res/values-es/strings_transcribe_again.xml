@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">Los cambios que hiciste en esta transcripción se reemplazarán por la nueva transcripción.</string>
     <string name="transcribe_again_skip_edited">Omitir editadas</string>
     <string name="transcribe_again_include_edited">Transcribir todas</string>
+    <string name="transcribe_language_each">El idioma de cada llamada</string>
+    <string name="transcribe_language_once">Solo esta vez. El idioma en Configuración no cambia (%1$s).</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="one">%d de estas llamadas tiene una transcripción que editaste. Si la vuelves a transcribir, se reemplazarán tus cambios.</item>
         <item quantity="many">%d de estas llamadas tienen transcripciones que editaste. Si las vuelves a transcribir, se reemplazarán tus cambios.</item>

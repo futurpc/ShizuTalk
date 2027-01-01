@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">As edições que você fez nesta transcrição serão substituídas pela nova transcrição.</string>
     <string name="transcribe_again_skip_edited">Pular editadas</string>
     <string name="transcribe_again_include_edited">Transcrever todas</string>
+    <string name="transcribe_language_each">O idioma de cada ligação</string>
+    <string name="transcribe_language_once">Só desta vez. O idioma nas Configurações não muda (%1$s).</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="one">%d destas ligações tem uma transcrição que você editou. Transcrever de novo substitui suas edições.</item>
         <item quantity="many">%d destas ligações têm transcrições que você editou. Transcrever de novo substitui suas edições.</item>

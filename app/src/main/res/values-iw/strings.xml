@@ -181,6 +181,7 @@
     <string name="transcribe">תמלול</string>
     <string name="transcribing">מתבצע תמלול</string>
     <string name="transcript_empty">לא נמצא דיבור בהקלטה הזו.</string>
+    <string name="transcript_kept">לא נמצא דיבור בשפה הזו (%1$s). התמליל הקודם נשאר.</string>
     <string name="transcript_failed">יצירת התמליל נכשלה.</string>
     <string name="transcribe_needs_pack">כדי לתמלל שיחות, צריך להוריד מודל דיבור בהגדרות.</string>
     <string name="speaker_me">אני</string>
@@ -311,7 +312,6 @@
     <string name="result_open_for_summary">התמליל מוכן. כדי לקבל סיכום, צריך לפתוח את השיחה.</string>
     <string name="job_waiting">בהמתנה</string>
     <string name="job_downloading">בהורדה</string>
-    <string name="error_no_pack">אין מודל דיבור מותקן. אפשר להוריד מודל בהגדרות.</string>
     <string name="error_no_transcript">קודם צריך לתמלל את השיחה.</string>
     <string name="error_empty_transcript">התמליל ריק, אז אין מה לסכם.</string>
     <string name="error_interrupted">Android עצר את ShizuTalk לפני שהפעולה הסתיימה. כדאי לנסות שוב.</string>

@@ -168,6 +168,7 @@
     <string name="transcribe">ट्रांसक्राइब करें</string>
     <string name="transcribing">ट्रांसक्रिप्ट बन रहा है</string>
     <string name="transcript_empty">इस रिकॉर्डिंग में कोई बातचीत नहीं मिली।</string>
+    <string name="transcript_kept">इस भाषा (%1$s) में कोई बातचीत नहीं मिली। आपका ट्रांसक्रिप्ट नहीं बदला गया।</string>
     <string name="transcript_failed">ट्रांसक्रिप्ट नहीं बन सका।</string>
     <string name="transcribe_needs_pack">कॉल ट्रांसक्राइब करने के लिए \"सेटिंग\" में कोई स्पीच मॉडल डाउनलोड करें।</string>
     <string name="speaker_me">मैं</string>
@@ -297,7 +298,6 @@
     <string name="result_open_for_summary">ट्रांसक्रिप्ट तैयार है। सारांश पाने के लिए कॉल खोलें।</string>
     <string name="job_waiting">इंतज़ार में</string>
     <string name="job_downloading">डाउनलोड हो रहा है</string>
-    <string name="error_no_pack">कोई स्पीच मॉडल डाउनलोड नहीं है। \"सेटिंग\" में जाकर एक डाउनलोड करें।</string>
     <string name="error_no_transcript">पहले कॉल को ट्रांसक्राइब करें।</string>
     <string name="error_empty_transcript">ट्रांसक्रिप्ट खाली है, इसलिए सारांश बनाने के लिए कुछ नहीं है।</string>
     <string name="error_interrupted">इसके पूरा होने से पहले Android ने ShizuTalk को रोक दिया। फिर से कोशिश करें।</string>
