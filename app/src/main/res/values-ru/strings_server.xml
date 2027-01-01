@@ -17,6 +17,10 @@
     <string name="server_problem_key">Сервер не принял ключ</string>
     <string name="server_problem_network">Не удалось связаться с сервером. Попытка повторится сама.</string>
     <string name="server_problem_refused">Сервер отклонил расшифровки</string>
+    <string name="server_alert_title">Расшифровки не доходят до вашего сервера</string>
+    <string name="server_alert_key">Сервер больше не принимает ключ. Сделайте новый ключ на сайте и введите его здесь. Звонки сохранены и отправятся после этого.</string>
+    <string name="server_alert_network">Сервер не отвечает уже сутки. Звонки сохранены и отправятся, когда он ответит.</string>
+    <string name="server_alert_refused">Сервер отклонил расшифровки. Звонки сохранены на этом телефоне.</string>
     <plurals name="server_sent">
         <item quantity="one">Отправлен %1$d звонок, последний раз %2$s</item>
         <item quantity="few">Отправлено %1$d звонка, последний раз %2$s</item>

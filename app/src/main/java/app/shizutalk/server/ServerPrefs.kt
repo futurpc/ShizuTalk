@@ -46,7 +46,13 @@ class ServerPrefs private constructor(private val prefs: SharedPreferences, priv
 
     var problem: ServerProblem?
         get() = prefs.getString("problem", null)?.let { name -> ServerProblem.entries.firstOrNull { it.name == name } }
-        set(v) { if (v != problem) { prefs.edit().putString("problem", v?.name).apply(); changed() } }
+        set(v) { if (v != problem) { prefs.edit().putString("problem", v?.name).putLong("problemSince", System.currentTimeMillis()).apply(); changed() } }
+
+    val problemSince: Long get() = prefs.getLong("problemSince", 0L)
+
+    var alertedAt: Long
+        get() = prefs.getLong("alertedAt", 0L)
+        set(v) { prefs.edit().putLong("alertedAt", v).apply() }
 
     val key: String?
         get() = prefs.getString("key", null)?.let { saved ->

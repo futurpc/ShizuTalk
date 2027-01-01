@@ -17,6 +17,10 @@
     <string name="server_problem_key">The server did not accept the key</string>
     <string name="server_problem_network">The server could not be reached. It is tried again by itself.</string>
     <string name="server_problem_refused">The server refused the transcripts</string>
+    <string name="server_alert_title">Transcripts are not reaching your server</string>
+    <string name="server_alert_key">The server no longer accepts the key. Make a new key on the site and enter it here. The calls are kept and sent after that.</string>
+    <string name="server_alert_network">The server could not be reached for a day. The calls are kept and sent when it answers.</string>
+    <string name="server_alert_refused">The server refused the transcripts. The calls are kept on this phone.</string>
     <plurals name="server_sent">
         <item quantity="one">%1$d call sent, last on %2$s</item>
         <item quantity="other">%1$d calls sent, last on %2$s</item>

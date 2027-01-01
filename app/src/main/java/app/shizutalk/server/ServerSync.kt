@@ -64,7 +64,13 @@ object ServerSync {
         else -> ServerProblem.REFUSED
     }
 
-    fun run(context: Context, stop: () -> Boolean): Boolean {
+    fun run(context: Context, stop: () -> Boolean): Boolean = try {
+        send(context, stop)
+    } finally {
+        ServerAlert.update(context)
+    }
+
+    private fun send(context: Context, stop: () -> Boolean): Boolean {
         val prefs = ServerPrefs.get(context)
         if (!prefs.active) return false
         val address = prefs.address ?: return false

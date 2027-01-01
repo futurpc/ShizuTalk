@@ -23,6 +23,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import app.shizutalk.R
+import app.shizutalk.server.ServerAlert
 import app.shizutalk.server.ServerPrefs
 import app.shizutalk.server.ServerProblem
 import app.shizutalk.server.ServerSync
@@ -76,6 +77,7 @@ fun ServerSection() {
                     leaving = false
                     ServerSync.cancel(context)
                     prefs.disconnect()
+                    ServerAlert.cancel(context)
                 }, danger = true)
             },
             dismissButton = { DialogCancel(onClick = { leaving = false }) },
@@ -131,6 +133,7 @@ private fun ServerDialog(prefs: ServerPrefs, onClose: () -> Unit) {
                         busy = false
                         if (problem == null) {
                             prefs.connect(goodAddress, goodKey)
+                            ServerAlert.cancel(context)
                             ServerSync.schedule(context, 0)
                             onClose()
                         }
