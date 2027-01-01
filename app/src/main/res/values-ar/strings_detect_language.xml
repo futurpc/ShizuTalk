@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detect_section">اللغة التلقائية</string>
+    <string name="detect_language">التعرّف على لغة كل مكالمة</string>
+    <string name="detect_language_hint">على هاتفك. يختار فقط من بين اللغات أدناه.</string>
+    <string name="detect_note">أوقف اللغات التي لا تتحدثها. اللغة التي اخترتها لمكالمة أو جهة اتصال لها الأولوية دائمًا. إذا لم يكن ShizuTalk متأكدًا، يستخدم اللغة المحددة أعلاه.</string>
+    <string name="detect_need_two">شغّل لغتين على الأقل.</string>
+    <string name="language_detected">%1$s · تم التعرّف عليها، %2$s</string>
+</resources>

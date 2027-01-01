@@ -109,7 +109,7 @@ val tinyasrPinned = tinyasrDir.resolve("src.commit")
 val fetchTinyasr = tasks.register<Exec>("fetchTinyasr") {
     outputs.dir(tinyasrSrc)
     outputs.upToDateWhen {
-        tinyasrSrc.resolve("Cargo.toml").isFile && tinyasrPinned.isFile && tinyasrPinned.readText().trim() == tinyasrCommit
+        tinyasrSrc.resolve("Cargo.toml").isFile && tinyasrSrc.resolve("models/tinylid.bin.gz").isFile && tinyasrPinned.isFile && tinyasrPinned.readText().trim() == tinyasrCommit
     }
     commandLine(
         "sh", "-c",
@@ -121,12 +121,33 @@ val fetchTinyasr = tasks.register<Exec>("fetchTinyasr") {
         git init -q
         git remote add origin https://github.com/dkaraush/tinyasr.git
         git fetch -q --depth 1 --filter=blob:none origin $tinyasrCommit
-        git sparse-checkout set --no-cone /Cargo.toml /LICENSE /src/ /include/
+        git sparse-checkout set --no-cone /Cargo.toml /LICENSE /src/ /include/ /models/tinylid.bin.gz
         git -c advice.detachedHead=false checkout -q FETCH_HEAD
         test "${'$'}(git rev-parse HEAD)" = $tinyasrCommit
         echo $tinyasrCommit > "$tinyasrPinned"
         """.trimIndent(),
     )
+}
+abstract class LanguageDetectorAsset : DefaultTask() {
+    @get:InputFile abstract val model: RegularFileProperty
+    @get:Input abstract val sha256: Property<String>
+    @get:OutputDirectory abstract val assets: DirectoryProperty
+
+    @TaskAction
+    fun copy() {
+        val bytes = model.get().asFile.readBytes()
+        val hash = java.security.MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
+        if (hash != sha256.get()) throw GradleException("The language detector does not match its SHA-256: $hash")
+        assets.get().file("tinylid.bin").asFile.writeBytes(bytes)
+    }
+}
+val languageDetector = tasks.register<LanguageDetectorAsset>("languageDetectorAsset") {
+    dependsOn(fetchTinyasr)
+    model.set(tinyasrSrc.resolve("models/tinylid.bin.gz"))
+    sha256.set("3c5a84e8ef21c8245f07a9fe1f3ea2c0bf1366b2a2db7ecc26668d491ecf8e79")
+}
+androidComponents {
+    onVariants { it.sources.assets?.addGeneratedSourceDirectory(languageDetector, LanguageDetectorAsset::assets) }
 }
 val home = System.getProperty("user.home")
 val cargo = providers.gradleProperty("cargo").orNull?.let(::File)

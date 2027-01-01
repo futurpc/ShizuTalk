@@ -17,7 +17,7 @@ https://boringssl.googlesource.com/boringssl
 Copyright (c) The OpenSSL Project Authors, Copyright (c) Google LLC and the BoringSSL authors
 Apache License 2.0
 
-tinyasr (runs the speech models)
+tinyasr (runs the speech models, and tells languages apart with its tinylid model)
 https://github.com/dkaraush/tinyasr
 Copyright (c) the tinyasr authors
 GNU General Public License, version 3 or later

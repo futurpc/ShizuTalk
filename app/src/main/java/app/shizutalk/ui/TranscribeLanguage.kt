@@ -18,6 +18,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import app.shizutalk.R
+import app.shizutalk.data.Transcript
 import app.shizutalk.transcription.SpeechPack
 
 @Composable
@@ -53,4 +54,11 @@ fun TranscribeLanguageDialog(
         confirmButton = { DialogConfirm(stringResource(R.string.transcribe_again), onClick = { pack?.let { onPick(it, remember) } }, enabled = enabled && pack != null) },
         dismissButton = { DialogCancel(onClick = onDismiss) },
     )
+}
+
+@Composable
+fun transcriptLanguage(transcript: Transcript): String? {
+    val title = packTitle(SpeechPack.byId(transcript.packId) ?: return null)
+    val sure = transcript.detected ?: return title
+    return stringResource(R.string.language_detected, title, formatPercent(sure))
 }

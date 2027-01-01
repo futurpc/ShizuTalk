@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detect_section">Bahasa otomatis</string>
+    <string name="detect_language">Deteksi bahasa setiap panggilan</string>
+    <string name="detect_language_hint">Di ponsel Anda. Hanya memilih di antara bahasa di bawah.</string>
+    <string name="detect_note">Nonaktifkan bahasa yang tidak Anda gunakan. Bahasa yang dipilih untuk panggilan atau kontak selalu didahulukan. Jika ShizuTalk tidak yakin, bahasa yang dipilih di atas akan digunakan.</string>
+    <string name="detect_need_two">Aktifkan minimal dua bahasa.</string>
+    <string name="language_detected">%1$s · terdeteksi, %2$s</string>
+</resources>

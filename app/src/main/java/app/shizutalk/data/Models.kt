@@ -120,6 +120,7 @@ data class Transcript(
     val editedAt: Long = 0,
     val silent: Boolean = false,
     val dropped: List<Segment> = emptyList(),
+    val detected: Float? = null,
 ) {
     val text: String get() = segments.joinToString(" ") { it.text }
     val labeled: Boolean get() = segments.any { it.speaker != Speaker.UNKNOWN }

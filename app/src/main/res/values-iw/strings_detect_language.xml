@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detect_section">שפה אוטומטית</string>
+    <string name="detect_language">זיהוי השפה של כל שיחה</string>
+    <string name="detect_language_hint">בטלפון שלך. הבחירה היא רק בין השפות שלמטה.</string>
+    <string name="detect_note">כדאי לכבות שפות שלא מדברים בהן. שפה שנבחרה לשיחה או לאיש קשר תמיד קודמת. אם ShizuTalk לא בטוח, הוא משתמש בשפה שנבחרה למעלה.</string>
+    <string name="detect_need_two">צריך להפעיל לפחות שתי שפות.</string>
+    <string name="language_detected">%1$s · זוהתה, %2$s</string>
+</resources>

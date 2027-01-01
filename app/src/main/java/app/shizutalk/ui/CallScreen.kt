@@ -523,6 +523,7 @@ fun CallScreen(
             item { SummaryCard(call, transcript, job, nano, TranscriptEdits.summaryOutdated(transcript, call.summary, call.summaryAt), onSummarize) }
             item {
                 TranscriptHeader(
+                    transcript?.takeIf { languages.size > 1 && !transcribing(call) }?.let { transcriptLanguage(it) },
                     canEdit, editMode,
                     canTranscribeAgain = canTranscribeAgain(call, transcript, packInstalled, driveConnected),
                     transcribeEnabled = !busyJobs,
@@ -619,7 +620,7 @@ fun CallScreen(
         val contacts = ContactLanguages.get(context)
         val number = call.number?.takeIf { it.isNotBlank() }
         TranscribeLanguageDialog(
-            current = Speech.pack(context, call),
+            current = transcript?.let { SpeechPack.byId(it.packId) }?.takeIf { it in languages } ?: Speech.pack(context, call),
             languages = languages,
             edited = transcript?.let(::transcribeAgainAsks) == true,
             enabled = !busyJobs,
@@ -944,6 +945,7 @@ private fun TogetherNote(together: CallSides.Together) {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun TranscriptHeader(
+    language: String?,
     canEdit: Boolean,
     editMode: Boolean,
     canTranscribeAgain: Boolean,
@@ -956,7 +958,10 @@ private fun TranscriptHeader(
 ) {
     val motion = MaterialTheme.motionScheme
     Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().padding(start = 4.dp, top = 12.dp)) {
-        Text(stringResource(R.string.transcript_title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+        Column(Modifier.weight(1f)) {
+            Text(stringResource(R.string.transcript_title), style = MaterialTheme.typography.titleLarge)
+            if (language != null) Text(language, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
         AnimatedVisibility(
             visible = canPickLanguage && !editMode,
             enter = fadeIn(motion.defaultEffectsSpec()) + expandHorizontally(motion.defaultSpatialSpec()),

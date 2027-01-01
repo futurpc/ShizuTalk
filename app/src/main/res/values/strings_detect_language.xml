@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detect_section">Automatic language</string>
+    <string name="detect_language">Detect the language of each call</string>
+    <string name="detect_language_hint">On your phone. It chooses only between the languages below.</string>
+    <string name="detect_note">Turn off the languages you don\'t speak. A language you chose for a call or a contact always comes first. If ShizuTalk isn\'t sure, it uses the language selected above.</string>
+    <string name="detect_need_two">Turn on at least two languages.</string>
+    <string name="language_detected">%1$s · detected, %2$s</string>
+</resources>

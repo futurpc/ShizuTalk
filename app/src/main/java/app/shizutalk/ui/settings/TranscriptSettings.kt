@@ -88,7 +88,28 @@ fun TranscriptsPage(jobs: Map<String, Jobs.Progress>, onChanged: () -> Unit) {
         ClickRow(stringResource(R.string.language_other), pluralStringResource(R.plurals.languages_title, count, count)) { picking = true }
     }
     Note(stringResource(R.string.language_packs_note))
+    DetectLanguageSection(tick, jobs)
     ContactLanguagesSection()
+}
+
+@Composable
+private fun DetectLanguageSection(tick: Int, jobs: Map<String, Jobs.Progress>) {
+    val context = LocalContext.current
+    val settings = observedSettings()
+    val installed = remember(tick, jobs.keys, settings.packId) { Speech.installed(context) }
+    val off = settings.detectOff
+    Section(stringResource(R.string.detect_section))
+    Group {
+        SwitchRow(stringResource(R.string.detect_language), stringResource(R.string.detect_language_hint), settings.detectLanguage) { settings.detectLanguage = it }
+        if (settings.detectLanguage) {
+            installed.forEach { pack ->
+                key(pack.id) {
+                    SwitchRow(packTitle(pack), null, pack.id !in off) { on -> settings.detectOff = if (on) off - pack.id else off + pack.id }
+                }
+            }
+        }
+    }
+    Note(stringResource(if (settings.detectLanguage && installed.count { it.id !in off } < 2) R.string.detect_need_two else R.string.detect_note))
 }
 
 @Composable

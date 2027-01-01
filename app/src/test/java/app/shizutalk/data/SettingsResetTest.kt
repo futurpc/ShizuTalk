@@ -30,7 +30,7 @@ class SettingsResetTest {
         s.storageFolder, s.storageFolderSince,
         s.lastUpdateCheck, s.skippedVersion, s.notifiedUpdate,
         s.onboardingDone, s.disclaimerAccepted, s.editTipSeen, s.pinTipSeen,
-        s.packId, s.usedPacks, s.packLostAt, s.appCall, s.summaryModel, s.useNano, s.aiSearchOfferDone,
+        s.packId, s.usedPacks, s.detectLanguage, s.detectOff, s.packLostAt, s.appCall, s.summaryModel, s.useNano, s.aiSearchOfferDone,
         s.lastPhoneState, s.ringingNumber, s.decisionPending, s.offhookNumber, s.callDirection, s.activeCallId,
         r.floatingButton, r.floatingRight, r.floatingY,
     )
@@ -80,6 +80,8 @@ class SettingsResetTest {
         settings.editTipSeen = true
         settings.pinTipSeen = true
         settings.packId = "whisper-base"
+        settings.detectLanguage = true
+        settings.detectOff = listOf("uk")
         settings.packLostAt = 1234L
         settings.summaryModel = SummaryModel.QWEN
         settings.useNano = false
