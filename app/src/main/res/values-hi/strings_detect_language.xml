@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detect_section">अपने-आप भाषा</string>
+    <string name="detect_language">हर कॉल की भाषा पहचानें</string>
+    <string name="detect_language_hint">आपके फ़ोन पर। सिर्फ़ नीचे दी गई भाषाओं में से चुना जाता है।</string>
+    <string name="detect_note">जो भाषाएं आप नहीं बोलते, उन्हें बंद करें। किसी कॉल या संपर्क के लिए चुनी गई भाषा हमेशा पहले आती है। पक्का न होने पर ShizuTalk ऊपर चुनी गई भाषा इस्तेमाल करता है।</string>
+    <string name="detect_need_two">कम से कम दो भाषाएं चालू करें।</string>
+    <string name="language_detected">%1$s · पहचानी गई, %2$s</string>
+</resources>

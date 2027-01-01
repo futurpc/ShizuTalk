@@ -12,7 +12,7 @@ class CallLanguageTest {
     @get:Rule val tmp = TemporaryFolder()
 
     private fun choose(vararg wanted: String?, installed: (SpeechPack) -> Boolean = { true }) =
-        Speech.choose(wanted.toList(), SpeechPack.ENGLISH, installed)
+        Speech.first(wanted.toList(), installed) ?: SpeechPack.ENGLISH
 
     private fun install(model: SpeechModel) = model.files.indices.forEach { i ->
         val f = File(model.path(tmp.root, i))

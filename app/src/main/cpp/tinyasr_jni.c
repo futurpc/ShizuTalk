@@ -8,6 +8,7 @@
 #include <zlib.h>
 #include <android/log.h>
 #include "tinyasr.h"
+#include "tinylid.h"
 
 #define LOGI(...) __android_log_print(ANDROID_LOG_INFO, "ShizuTalkSpeech", __VA_ARGS__)
 
@@ -175,4 +176,52 @@ JNIEXPORT jbyteArray JNICALL Java_app_shizutalk_transcription_TinyAsr_fileNext(J
 
 JNIEXPORT void JNICALL Java_app_shizutalk_transcription_TinyAsr_fileFree(JNIEnv *env, jclass cls, jlong f) {
     tinyasr_file_free((tinyasr_file *) (intptr_t) f);
+}
+
+JNIEXPORT jlong JNICALL Java_app_shizutalk_transcription_TinyAsr_lidNew(JNIEnv *env, jclass cls, jbyteArray model, jstring vadPath,
+                                                                       jint threads) {
+    const char *vp = (*env)->GetStringUTFChars(env, vadPath, NULL);
+    if (vp == NULL) return 0;
+    size_t vn = 0;
+    uint8_t *vad = inflate_file(vp, &vn);
+    (*env)->ReleaseStringUTFChars(env, vadPath, vp);
+    if (vad == NULL) {
+        throw_io(env, "Cannot read the voice detector");
+        return 0;
+    }
+    jsize n = (*env)->GetArrayLength(env, model);
+    jbyte *bytes = (*env)->GetByteArrayElements(env, model, NULL);
+    TinylidModel *m = bytes == NULL ? NULL : tinylid_load((const uint8_t *) bytes, (size_t) n);
+    if (bytes != NULL) (*env)->ReleaseByteArrayElements(env, model, bytes, JNI_ABORT);
+    if (m != NULL && tinylid_set_vad(m, vad, vn) != 0) {
+        tinylid_free(m);
+        m = NULL;
+    }
+    free(vad);
+    if (m == NULL) {
+        if (!(*env)->ExceptionCheck(env)) throw_io(env, "Cannot load the language detector");
+        return 0;
+    }
+    tinylid_set_threads(m, (uint32_t) (threads > 0 ? threads : 1));
+    return (jlong) (intptr_t) m;
+}
+
+JNIEXPORT jstring JNICALL Java_app_shizutalk_transcription_TinyAsr_lidDetect(JNIEnv *env, jclass cls, jlong m, jfloatArray pcm, jint n,
+                                                                           jstring candidates, jfloatArray sure) {
+    if (n <= 0 || n > (*env)->GetArrayLength(env, pcm) || (*env)->GetArrayLength(env, sure) < 1) return NULL;
+    const char *c = (*env)->GetStringUTFChars(env, candidates, NULL);
+    if (c == NULL) return NULL;
+    jfloat *x = (*env)->GetFloatArrayElements(env, pcm, NULL);
+    char lang[32] = {0};
+    jfloat p = 0;
+    int found = x != NULL && tinylid_detect((const TinylidModel *) (intptr_t) m, x, (size_t) n, c, lang, sizeof lang, &p) == 1;
+    if (x != NULL) (*env)->ReleaseFloatArrayElements(env, pcm, x, JNI_ABORT);
+    (*env)->ReleaseStringUTFChars(env, candidates, c);
+    if (!found) return NULL;
+    (*env)->SetFloatArrayRegion(env, sure, 0, 1, &p);
+    return (*env)->NewStringUTF(env, lang);
+}
+
+JNIEXPORT void JNICALL Java_app_shizutalk_transcription_TinyAsr_lidFree(JNIEnv *env, jclass cls, jlong m) {
+    tinylid_free((TinylidModel *) (intptr_t) m);
 }

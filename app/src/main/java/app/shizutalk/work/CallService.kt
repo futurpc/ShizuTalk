@@ -41,6 +41,7 @@ import kotlinx.coroutines.CancellationException
 import app.shizutalk.transcription.Resume
 import app.shizutalk.transcription.Speech
 import app.shizutalk.transcription.SpeechGate
+import app.shizutalk.transcription.LanguageDetector
 import app.shizutalk.transcription.SpeechPack
 import app.shizutalk.ui.packMissingText
 import kotlinx.coroutines.CoroutineScope
@@ -391,7 +392,10 @@ class CallService : Service() {
                 try {
                     audio = withContext(Dispatchers.IO) { if (record.onlyInDrive) driveAudio(record) else Recordings.local(this@CallService, record) }
                     if (audio == null) error(getString(R.string.storage_audio_unreadable))
-                    val made = transcribe(record, audio.file, pack)
+                    val heard = if (Speech.chosen(this, record) != null) null else withContext(Dispatchers.IO) {
+                        LanguageDetector.detect(this@CallService, audio.file, record.durationMs, Speech.detectable(this@CallService))
+                    }
+                    val made = transcribe(record, audio.file, heard?.pack ?: pack).copy(detected = heard?.sure)
                     val first = transcript == null
                     transcript = made
                     CallStore.saveTranscript(record.id, made)

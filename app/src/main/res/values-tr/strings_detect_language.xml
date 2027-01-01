@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detect_section">Otomatik dil</string>
+    <string name="detect_language">Her aramanın dilini algıla</string>
+    <string name="detect_language_hint">Telefonunuzda. Yalnızca aşağıdaki diller arasından seçer.</string>
+    <string name="detect_note">Konuşmadığınız dilleri kapatın. Bir arama veya kişi için seçtiğiniz dil her zaman önceliklidir. ShizuTalk emin değilse yukarıda seçili dili kullanır.</string>
+    <string name="detect_need_two">En az iki dili açın.</string>
+    <string name="language_detected">%1$s · algılandı, %2$s</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detect_section">Automatische Sprache</string>
+    <string name="detect_language">Sprache jedes Anrufs erkennen</string>
+    <string name="detect_language_hint">Auf deinem Telefon. Es wird nur zwischen den Sprachen unten gewählt.</string>
+    <string name="detect_note">Schalte Sprachen aus, die du nicht sprichst. Eine für einen Anruf oder Kontakt gewählte Sprache hat immer Vorrang. Ist ShizuTalk nicht sicher, gilt die oben ausgewählte Sprache.</string>
+    <string name="detect_need_two">Schalte mindestens zwei Sprachen ein.</string>
+    <string name="language_detected">%1$s · erkannt, %2$s</string>
+</resources>

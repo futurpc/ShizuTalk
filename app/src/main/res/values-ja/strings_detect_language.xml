@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detect_section">言語の自動検出</string>
+    <string name="detect_language">通話ごとに言語を検出</string>
+    <string name="detect_language_hint">スマートフォン上で処理します。下の言語の中からだけ選びます。</string>
+    <string name="detect_note">話さない言語はオフにしてください。通話や連絡先に選んだ言語が常に優先されます。確信が持てない場合は、上で選択した言語を使います。</string>
+    <string name="detect_need_two">2 つ以上の言語をオンにしてください。</string>
+    <string name="language_detected">%1$s · 検出、%2$s</string>
+</resources>

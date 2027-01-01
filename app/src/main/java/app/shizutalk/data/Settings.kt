@@ -226,6 +226,14 @@ class Settings internal constructor(private val prefs: SharedPreferences) {
     val usedPacks: List<String>
         get() = prefs.getString("usedPacks", null)?.split(',').orEmpty().filter { it.isNotEmpty() }
 
+    var detectLanguage: Boolean
+        get() = prefs.getBoolean("detectLanguage", false)
+        set(v) { prefs.edit().putBoolean("detectLanguage", v).apply(); changed() }
+
+    var detectOff: List<String>
+        get() = prefs.getString("detectOff", null)?.split(',').orEmpty().filter { it.isNotEmpty() }
+        set(v) { prefs.edit().putString("detectOff", v.distinct().joinToString(",")).apply(); changed() }
+
     var packLostAt: Long
         get() = prefs.getLong("packLostAt", 0L)
         set(v) { prefs.edit().putLong("packLostAt", v).apply() }

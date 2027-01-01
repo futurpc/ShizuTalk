@@ -27,4 +27,10 @@ final class TinyAsr {
     static native byte[] fileNext(long file);
 
     static native void fileFree(long file);
+
+    static native long lidNew(byte[] model, String vadPath, int threads) throws IOException;
+
+    static native String lidDetect(long lid, float[] pcm, int n, String candidates, float[] sure);
+
+    static native void lidFree(long lid);
 }

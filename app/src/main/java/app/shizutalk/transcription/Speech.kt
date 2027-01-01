@@ -25,10 +25,22 @@ object Speech {
     }
 
     fun pack(context: Context, call: CallRecord): SpeechPack =
-        choose(listOf(call.packId, ContactLanguages.get(context).of(call.number)), pack(context)) { isInstalled(context, it) }
+        chosen(context, call) ?: pack(context)
 
-    internal fun choose(wanted: List<String?>, main: SpeechPack, installed: (SpeechPack) -> Boolean): SpeechPack =
-        wanted.firstNotNullOfOrNull { id -> id?.let { SpeechPack.byId(it) }?.takeIf(installed) } ?: main
+    fun chosen(context: Context, call: CallRecord): SpeechPack? =
+        first(listOf(call.packId, ContactLanguages.get(context).of(call.number))) { isInstalled(context, it) }
+
+    internal fun first(wanted: List<String?>, installed: (SpeechPack) -> Boolean): SpeechPack? =
+        wanted.firstNotNullOfOrNull { id -> id?.let { SpeechPack.byId(it) }?.takeIf(installed) }
+
+    fun installed(context: Context): List<SpeechPack> = SpeechPack.installed(listOf(pack(context)), modelsRoot(context))
+
+    fun detectable(context: Context): List<SpeechPack> {
+        val settings = Settings.get(context)
+        if (!settings.detectLanguage) return emptyList()
+        val off = settings.detectOff
+        return installed(context).filter { it.id !in off }
+    }
 
     fun isInstalled(context: Context, pack: SpeechPack): Boolean = pack.isInstalled(modelsRoot(context))
 
