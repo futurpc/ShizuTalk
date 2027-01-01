@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="server_section">My server</string>
+    <string name="server_send">Send transcripts to my server</string>
+    <string name="server_nothing_sent">Nothing sent yet</string>
+    <string name="server_change">Change the address or key</string>
+    <string name="server_disconnect">Disconnect the server</string>
+    <string name="server_disconnect_text">The address and the key are removed from this phone. Calls that are already on the server stay there.</string>
+    <string name="server_connect">Connect my server</string>
+    <string name="server_connect_hint">Each transcript goes straight to your own server</string>
+    <string name="server_note">Only the text is sent: who, when, how long, the summary and the transcript. The recording stays on the phone. Imported calls are not sent.</string>
+    <string name="server_address">Server address</string>
+    <string name="server_key">Key</string>
+    <string name="server_key_hint">The key is kept encrypted on this phone.</string>
+    <string name="server_checking">Checking…</string>
+    <string name="server_connect_button">Connect</string>
+    <string name="server_problem_key">The server did not accept the key</string>
+    <string name="server_problem_network">The server could not be reached. It is tried again by itself.</string>
+    <string name="server_problem_refused">The server refused the transcripts</string>
+    <plurals name="server_sent">
+        <item quantity="one">%1$d call sent, last on %2$s</item>
+        <item quantity="other">%1$d calls sent, last on %2$s</item>
+    </plurals>
+</resources>

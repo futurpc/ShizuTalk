@@ -8,6 +8,7 @@ import app.shizutalk.data.CallRecord
 import app.shizutalk.data.CallStore
 import app.shizutalk.drive.DriveSync
 import app.shizutalk.search.AiSearch
+import app.shizutalk.server.ServerSync
 import app.shizutalk.transcription.Speech
 import app.shizutalk.update.UpdateNotice
 import app.shizutalk.widget.WidgetRefresh
@@ -24,6 +25,7 @@ class App : Application() {
         CallStore.init(this)
         DriveSync.install(this)
         AiSearch.install(this)
+        ServerSync.install(this)
         Notifications.createChannels(this)
         UpdateNotice.createChannel(this)
         UpdateNotice.schedule(this)

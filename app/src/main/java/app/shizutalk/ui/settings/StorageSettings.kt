@@ -67,6 +67,8 @@ fun StoragePage(onOpenBin: () -> Unit) {
 
     StorageLocationSection()
 
+    ServerSection()
+
     DriveSection()
 
     ImportSection()

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="server_section">Мой сервер</string>
+    <string name="server_send">Отправлять расшифровки на мой сервер</string>
+    <string name="server_nothing_sent">Пока ничего не отправлено</string>
+    <string name="server_change">Изменить адрес или ключ</string>
+    <string name="server_disconnect">Отключить сервер</string>
+    <string name="server_disconnect_text">Адрес и ключ будут удалены с этого телефона. Звонки, которые уже на сервере, останутся там.</string>
+    <string name="server_connect">Подключить мой сервер</string>
+    <string name="server_connect_hint">Каждая расшифровка идёт прямо на ваш сервер</string>
+    <string name="server_note">Отправляется только текст: кто, когда, сколько длился звонок, сводка и расшифровка. Запись остаётся на телефоне. Импортированные звонки не отправляются.</string>
+    <string name="server_address">Адрес сервера</string>
+    <string name="server_key">Ключ</string>
+    <string name="server_key_hint">Ключ хранится на этом телефоне в зашифрованном виде.</string>
+    <string name="server_checking">Проверяю…</string>
+    <string name="server_connect_button">Подключить</string>
+    <string name="server_problem_key">Сервер не принял ключ</string>
+    <string name="server_problem_network">Не удалось связаться с сервером. Попытка повторится сама.</string>
+    <string name="server_problem_refused">Сервер отклонил расшифровки</string>
+    <plurals name="server_sent">
+        <item quantity="one">Отправлен %1$d звонок, последний раз %2$s</item>
+        <item quantity="few">Отправлено %1$d звонка, последний раз %2$s</item>
+        <item quantity="many">Отправлено %1$d звонков, последний раз %2$s</item>
+        <item quantity="other">Отправлено %1$d звонка, последний раз %2$s</item>
+    </plurals>
+</resources>
