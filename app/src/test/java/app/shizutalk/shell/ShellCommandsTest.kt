@@ -15,8 +15,8 @@ class ShellCommandsTest {
     }
 
     @Test fun rightsAreOnlyGivenToThisApp() {
-        assertTrue(Regex("appops set --user 0 app\\.shizutalk(\\.debug)? SYSTEM_ALERT_WINDOW allow").matches(OwnRights.floatingButton(0)))
-        assertTrue(Regex("pm grant --user 10 app\\.shizutalk(\\.debug)? android\\.permission\\.WRITE_SECURE_SETTINGS").matches(OwnRights.secureSettings(10)))
+        assertTrue(Regex("appops set --user 0 app\\.shizutalk\\.futurpc(\\.debug)? SYSTEM_ALERT_WINDOW allow").matches(OwnRights.floatingButton(0)))
+        assertTrue(Regex("pm grant --user 10 app\\.shizutalk\\.futurpc(\\.debug)? android\\.permission\\.WRITE_SECURE_SETTINGS").matches(OwnRights.secureSettings(10)))
     }
 
     @Test fun outputAndFailuresAreHandled() {
