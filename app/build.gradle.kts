@@ -1,3 +1,4 @@
+import java.security.MessageDigest
 import java.util.Properties
 
 plugins {
@@ -136,7 +137,7 @@ abstract class LanguageDetectorAsset : DefaultTask() {
     @TaskAction
     fun copy() {
         val bytes = model.get().asFile.readBytes()
-        val hash = java.security.MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
+        val hash = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
         if (hash != sha256.get()) throw GradleException("The language detector does not match its SHA-256: $hash")
         assets.get().file("tinylid.bin").asFile.writeBytes(bytes)
     }
