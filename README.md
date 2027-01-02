@@ -25,7 +25,8 @@ No root, no account. Your calls stay on the phone unless you turn on Google Driv
 Android does not let regular apps hear calls, and built-in recorders announce themselves, work in few countries or keep transcripts for the newest phones. ShizuTalk takes another route:
 
 - **Both sides, on their own channels**, so the transcript knows who said what, and a reply shows where it was said, even when you talk at the same time.
-- **Offline transcripts** in 75 languages, from English, Spanish and Hebrew to Hindi, Chinese and Japanese.
+- **Offline transcripts** in 75 languages, from English, Spanish and Hebrew to Hindi, Chinese and Japanese. Pick another language for a single call when you transcribe it.
+- **Read along:** the word being said is marked while a call plays. Tap a word to play from there.
 - **Summaries on the phone:** one sentence with the key details, plus a few words in the call list.
 - **You choose which calls:** contacts, other numbers and hidden numbers, incoming and outgoing, with always and never exceptions, and which apps' calls (WhatsApp, Telegram, Signal, Meet and others) are recorded, separately for a work profile.
 - **Any other call** can be recorded from the notification or from an optional floating button, both on the lock screen too. The button is allowed in one tap.
@@ -149,7 +150,7 @@ In some places everyone on a call must agree to be recorded. Follow the law wher
 
 ## Status
 
-Version 2.19 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Three parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, Wi-Fi calls on Samsung phones, and calls in apps that do not report them to Android, such as Telegram. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
+Version 2.20 is tested on the Android 17 emulator in English and Hebrew. Call recording through Shizuku was tested on a Pixel 9 (Android 17). Three parts are not yet confirmed on a real phone: the built-in recording access, tested on Android 16 and 17 emulators, Wi-Fi calls on Samsung phones, and calls in apps that do not report them to Android, such as Telegram. If a call is not recorded, please [open an issue](../../issues/new/choose) with your phone model, Android version and the result of **Check now**.
 
 ## Building
 

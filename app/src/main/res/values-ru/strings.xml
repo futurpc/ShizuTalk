@@ -194,6 +194,7 @@
     <string name="transcribe">Расшифровать</string>
     <string name="transcribing">Идёт расшифровка</string>
     <string name="transcript_empty">В этой записи не найдено речи.</string>
+    <string name="transcript_kept">На этом языке речи не найдено (%1$s). Прежняя расшифровка осталась.</string>
     <string name="transcript_failed">Не удалось создать расшифровку.</string>
     <string name="transcribe_needs_pack">Чтобы расшифровывать звонки, скачайте речевую модель в настройках.</string>
     <string name="speaker_me">Я</string>
@@ -325,7 +326,6 @@
     <string name="result_open_for_summary">Расшифровка готова. Откройте звонок, чтобы получить сводку.</string>
     <string name="job_waiting">Ожидание</string>
     <string name="job_downloading">Скачивание</string>
-    <string name="error_no_pack">Речевая модель не скачана. Скачайте её в настройках.</string>
     <string name="error_no_transcript">Сначала расшифруйте звонок.</string>
     <string name="error_empty_transcript">Расшифровка пуста, поэтому составлять сводку не из чего.</string>
     <string name="error_interrupted">Android остановил ShizuTalk до завершения. Повторите попытку.</string>

@@ -6,4 +6,6 @@
     <string name="detect_note">話さない言語はオフにしてください。通話や連絡先に選んだ言語が常に優先されます。確信が持てない場合は、上で選択した言語を使います。</string>
     <string name="detect_need_two">2 つ以上の言語をオンにしてください。</string>
     <string name="language_detected">%1$s · 検出、%2$s</string>
+    <string name="detect_choice">自動で検出</string>
+    <string name="detect_language_hint_short">オンにした言語の中から選びます</string>
 </resources>

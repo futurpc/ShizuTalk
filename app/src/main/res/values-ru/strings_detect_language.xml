@@ -6,4 +6,6 @@
     <string name="detect_note">Выключите языки, на которых вы не говорите. Язык, выбранный для звонка или контакта, всегда важнее. Если ShizuTalk не уверен, он использует язык, выбранный выше.</string>
     <string name="detect_need_two">Включите хотя бы два языка.</string>
     <string name="language_detected">%1$s · определён автоматически, %2$s</string>
+    <string name="detect_choice">Определить автоматически</string>
+    <string name="detect_language_hint_short">Из языков, которые вы включили</string>
 </resources>

@@ -6,4 +6,6 @@
     <string name="detect_note">Nonaktifkan bahasa yang tidak Anda gunakan. Bahasa yang dipilih untuk panggilan atau kontak selalu didahulukan. Jika ShizuTalk tidak yakin, bahasa yang dipilih di atas akan digunakan.</string>
     <string name="detect_need_two">Aktifkan minimal dua bahasa.</string>
     <string name="language_detected">%1$s · terdeteksi, %2$s</string>
+    <string name="detect_choice">Deteksi otomatis</string>
+    <string name="detect_language_hint_short">Dari bahasa yang Anda aktifkan</string>
 </resources>

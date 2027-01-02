@@ -9,6 +9,7 @@ import app.shizutalk.data.Segment
 import app.shizutalk.data.Settings
 import app.shizutalk.data.Speaker
 import app.shizutalk.data.Transcript
+import app.shizutalk.data.WordTimes
 import java.io.File
 import java.util.Locale
 
@@ -24,11 +25,13 @@ object Speech {
         return Settings.get(context).packId?.let { SpeechPack.bySavedId(it, fallback) } ?: fallback
     }
 
-    fun pack(context: Context, call: CallRecord): SpeechPack =
-        chosen(context, call) ?: pack(context)
+    fun pack(context: Context, asked: String?): SpeechPack = asked?.let { SpeechPack.bySavedId(it, null) } ?: pack(context)
 
-    fun chosen(context: Context, call: CallRecord): SpeechPack? =
-        first(listOf(call.packId, ContactLanguages.get(context).of(call.number))) { isInstalled(context, it) }
+    fun contactPack(context: Context, call: CallRecord): SpeechPack? =
+        first(listOf(ContactLanguages.get(context).of(call.number))) { isInstalled(context, it) }
+
+    fun pack(context: Context, call: CallRecord, asked: String? = call.askedLanguage): SpeechPack =
+        asked?.let { SpeechPack.bySavedId(it, null) } ?: contactPack(context, call) ?: pack(context)
 
     internal fun first(wanted: List<String?>, installed: (SpeechPack) -> Boolean): SpeechPack? =
         wanted.firstNotNullOfOrNull { id -> id?.let { SpeechPack.byId(it) }?.takeIf(installed) }
@@ -41,6 +44,8 @@ object Speech {
         val off = settings.detectOff
         return installed(context).filter { it.id !in off }
     }
+
+    fun anyInstalled(context: Context): Boolean = SpeechPack.entries.any { it.isInstalled(modelsRoot(context)) }
 
     fun isInstalled(context: Context, pack: SpeechPack): Boolean = pack.isInstalled(modelsRoot(context))
 
@@ -163,5 +168,5 @@ object Speech {
     private fun voice(a: SpeechEngine.Analysis, leaked: BooleanArray) = MissedSpeech.voice(a.energy, a.frames, leaked)
 
     private fun SpeechEngine.Piece.toSegment(speaker: Speaker) =
-        Segment(from * 1000 / SpeechEngine.RATE, to * 1000 / SpeechEngine.RATE, speaker, text)
+        Segment(from * 1000 / SpeechEngine.RATE, to * 1000 / SpeechEngine.RATE, speaker, text, WordTimes.encode(words))
 }

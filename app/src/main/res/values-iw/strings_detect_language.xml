@@ -6,4 +6,6 @@
     <string name="detect_note">כדאי לכבות שפות שלא מדברים בהן. שפה שנבחרה לשיחה או לאיש קשר תמיד קודמת. אם ShizuTalk לא בטוח, הוא משתמש בשפה שנבחרה למעלה.</string>
     <string name="detect_need_two">צריך להפעיל לפחות שתי שפות.</string>
     <string name="language_detected">%1$s · זוהתה, %2$s</string>
+    <string name="detect_choice">זיהוי אוטומטי</string>
+    <string name="detect_language_hint_short">מתוך השפות שהפעלת</string>
 </resources>

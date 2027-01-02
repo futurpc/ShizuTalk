@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">تحديث الملخّص</string>
     <string name="summary_outdated">تم تعديل النص بعد إنشاء هذا الملخّص.</string>
+    <string name="summary_earlier_transcript">تم إنشاء هذا الملخّص من النص السابق.</string>
     <string name="add_description">إضافة وصف</string>
     <string name="section_appearance">المظهر</string>
     <string name="appearance_theme">السمة</string>

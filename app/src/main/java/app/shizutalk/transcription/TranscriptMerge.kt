@@ -1,6 +1,7 @@
 package app.shizutalk.transcription
 
 import app.shizutalk.data.Segment
+import app.shizutalk.data.WordTimes
 
 object TranscriptMerge {
     const val JOIN_GAP_MS = 2_500L
@@ -14,15 +15,18 @@ object TranscriptMerge {
 
     fun merge(vararg sides: List<Segment>): List<Segment> {
         val ordered = sides.flatMap { it }.filter { it.text.isNotBlank() }.sortedWith(compareBy({ it.startMs }, { it.endMs }))
-        val out = ArrayList<Segment>(ordered.size)
+        val turns = ArrayList<MutableList<Segment>>()
+        var end = 0L
         for (s in ordered) {
-            val last = out.lastOrNull()
-            if (last != null && last.speaker == s.speaker && s.startMs - last.endMs <= JOIN_GAP_MS) {
-                out[out.size - 1] = last.copy(endMs = maxOf(last.endMs, s.endMs), text = last.text + " " + s.text.trim())
+            val last = turns.lastOrNull()
+            if (last != null && last.first().speaker == s.speaker && s.startMs - end <= JOIN_GAP_MS) {
+                last += s
+                end = maxOf(end, s.endMs)
             } else {
-                out.add(s.copy(text = s.text.trim()))
+                turns += mutableListOf(s)
+                end = s.endMs
             }
         }
-        return out
+        return turns.map(WordTimes::join)
     }
 }

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">Penelusuran AI</string>
+    <string name="ai_search_short">Menemukan panggilan berdasarkan topik</string>
     <string name="ai_search_hint">Menemukan panggilan berdasarkan topiknya, meski Anda tidak ingat kata-katanya. Semuanya tetap berada di ponsel Anda.</string>
     <string name="ai_search_offer">Temukan panggilan berdasarkan topiknya, meski Anda tidak ingat kata-katanya. Cukup satu kali download sebesar %1$s, dan semuanya tetap berada di ponsel Anda.</string>
     <string name="ai_search_closest">Panggilan paling mirip</string>

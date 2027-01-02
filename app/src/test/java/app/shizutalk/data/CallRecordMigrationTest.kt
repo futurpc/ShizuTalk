@@ -41,6 +41,14 @@ class CallRecordMigrationTest {
     }
 
     @Test
+    fun theLanguageAskedForIsKeptWhileACallWaitsAndIsNotWrittenOtherwise() {
+        val call = json.decodeFromString(CallRecord.serializer(), stored13)
+        assertFalse(json.encodeToString(CallRecord.serializer(), call).contains("askedLanguage"))
+        val waiting = call.copy(transcript = JobState.QUEUED, askedLanguage = "es")
+        assertEquals(waiting, json.decodeFromString(CallRecord.serializer(), json.encodeToString(CallRecord.serializer(), waiting)))
+    }
+
+    @Test
     fun theDriveCopyRoundTrips() {
         val call = json.decodeFromString(CallRecord.serializer(), stored13)
             .copy(audioDeleted = true, audioUri = null, drive = DriveCopy("a1", 1234, "20261130-091500.ogg", "m1", "md5", keepLocal = true))

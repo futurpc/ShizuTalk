@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">עדכון הסיכום</string>
     <string name="summary_outdated">התמליל נערך אחרי שהסיכום הזה נוצר.</string>
+    <string name="summary_earlier_transcript">הסיכום הזה נוצר מהתמליל הקודם.</string>
     <string name="add_description">הוספת תיאור</string>
     <string name="section_appearance">מראה</string>
     <string name="appearance_theme">עיצוב</string>

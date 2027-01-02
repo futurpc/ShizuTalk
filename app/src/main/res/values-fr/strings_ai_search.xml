@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">Recherche par IA</string>
+    <string name="ai_search_short">Trouve les appels par sujet</string>
     <string name="ai_search_hint">Trouve un appel d\'après son sujet, même si vous ne vous souvenez pas des mots. Tout reste sur votre téléphone.</string>
     <string name="ai_search_offer">Trouvez un appel d\'après son sujet, même si vous ne vous souvenez pas des mots. Un seul téléchargement de %1$s, et tout reste sur votre téléphone.</string>
     <string name="ai_search_closest">Appels les plus proches</string>

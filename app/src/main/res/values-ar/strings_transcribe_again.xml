@@ -5,6 +5,8 @@
     <string name="transcribe_again_text">سيتم استبدال تعديلاتك على هذا النص بالنص الجديد.</string>
     <string name="transcribe_again_skip_edited">تخطي المعدّلة</string>
     <string name="transcribe_again_include_edited">تحويل الكل إلى نص</string>
+    <string name="transcribe_language_each">لغة كل مكالمة</string>
+    <string name="transcribe_language_once">هذه المرة فقط. لن تتغير اللغة في الإعدادات (%1$s).</string>
     <plurals name="transcribe_again_edited_some">
         <item quantity="zero">%d من هذه المكالمات لها نص عدّلته. إعادة التحويل إلى نص تستبدل تعديلاتك.</item>
         <item quantity="one">%d من هذه المكالمات لها نص عدّلته. إعادة التحويل إلى نص تستبدل تعديلاتك.</item>

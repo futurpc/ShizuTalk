@@ -25,6 +25,7 @@ import app.shizutalk.data.Recordings
 import app.shizutalk.data.Retention
 import app.shizutalk.data.Settings
 import app.shizutalk.data.Transcript
+import app.shizutalk.data.TranscriptEdits
 import app.shizutalk.drive.DriveFetch
 import app.shizutalk.drive.DriveSync
 import app.shizutalk.search.AiSearch
@@ -44,6 +45,7 @@ import app.shizutalk.transcription.SpeechGate
 import app.shizutalk.transcription.LanguageDetector
 import app.shizutalk.transcription.SpeechPack
 import app.shizutalk.ui.packMissingText
+import app.shizutalk.ui.packTitle
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -110,12 +112,15 @@ class CallService : Service() {
                 .putExtra(EXTRA_LOOKUP, decision.lookUp).putExtra(EXTRA_DISCARDABLE, decision.discardable).putExtra(EXTRA_TOKEN, decision.token),
         )
 
-        fun process(context: Context, id: String, transcribe: Boolean, summarize: Boolean, pack: SpeechPack? = null) {
-            if (pack != null) CallStore.update(id) { it.copy(packId = pack.id) }
-            send(
-                context,
-                Intent(ACTION_PROCESS).putExtra(EXTRA_ID, id).putExtra(EXTRA_TRANSCRIBE, transcribe).putExtra(EXTRA_SUMMARIZE, summarize),
-            )
+        fun process(context: Context, id: String, transcribe: Boolean, summarize: Boolean, pack: SpeechPack? = null) = send(
+            context,
+            Intent(ACTION_PROCESS).putExtra(EXTRA_ID, id).putExtra(EXTRA_TRANSCRIBE, transcribe).putExtra(EXTRA_SUMMARIZE, summarize).putExtra(EXTRA_PACK, pack?.id),
+        )
+
+        fun transcribe(context: Context, calls: List<Pair<String, SpeechPack>>) {
+            val settings = Settings.get(context)
+            settings.usePacks(calls.map { it.second.id })
+            calls.forEach { (id, pack) -> process(context, id, transcribe = true, summarize = settings.autoSummarize, pack = pack) }
         }
 
         fun headlines(context: Context, ids: List<String>) {
@@ -161,7 +166,7 @@ class CallService : Service() {
     }
 
     private sealed interface Work {
-        data class Process(val id: String, val transcribe: Boolean, val summarize: Boolean) : Work
+        data class Process(val id: String, val transcribe: Boolean, val summarize: Boolean, val language: String? = null) : Work
         data class Download(val pack: SpeechPack) : Work
         data class DownloadModel(val model: ModelFile) : Work
         data class Headlines(val ids: List<String>) : Work
@@ -302,7 +307,7 @@ class CallService : Service() {
                 val summarize = intent.getBooleanExtra(EXTRA_SUMMARIZE, false)
                 val stale = id != null && intent.getBooleanExtra(EXTRA_WAITING, false) && (handles(id) || CallStore.get(id)?.transcript != JobState.QUEUED)
                 if (id != null && !stale && (transcribe || id !in summaries)) {
-                    enqueue(Work.Process(id, transcribe, summarize))
+                    enqueue(Work.Process(id, transcribe, summarize, intent.getStringExtra(EXTRA_PACK)))
                 } else {
                     stopIfIdle()
                 }
@@ -334,7 +339,7 @@ class CallService : Service() {
         when (work) {
             is Work.Process -> {
                 inHand.merge(work.id, 1, Int::plus)
-                if (work.transcribe) CallStore.update(work.id) { it.copy(transcript = JobState.QUEUED) }
+                if (work.transcribe) CallStore.update(work.id) { it.copy(transcript = JobState.QUEUED, askedLanguage = work.language ?: it.askedLanguage) }
                 if (work.summarize) {
                     summaries.add(work.id)
                     CallStore.update(work.id) { it.copy(summaryState = JobState.QUEUED) }
@@ -381,10 +386,13 @@ class CallService : Service() {
         val record = CallStore.get(work.id) ?: return
         val readAt = System.currentTimeMillis()
         var transcript = CallStore.transcript(record.id)
+        var kept = false
+        var news: String? = null
         if (work.transcribe) {
-            val pack = Speech.pack(this, record)
+            val asked = work.language ?: record.askedLanguage
+            val pack = Speech.pack(this, record, asked)
             if (!Speech.isInstalled(this, pack)) {
-                CallStore.update(record.id) { it.copy(transcript = JobState.FAILED, transcriptError = getString(R.string.error_no_pack)) }
+                CallStore.update(record.id) { it.copy(transcript = JobState.FAILED, transcriptError = packMissingText(this, pack)) }
             } else {
                 CallStore.update(record.id) { it.copy(transcript = JobState.RUNNING, transcriptError = null) }
                 show(getString(R.string.notif_transcribing, record.title), 0f, record.id)
@@ -392,15 +400,24 @@ class CallService : Service() {
                 try {
                     audio = withContext(Dispatchers.IO) { if (record.onlyInDrive) driveAudio(record) else Recordings.local(this@CallService, record) }
                     if (audio == null) error(getString(R.string.storage_audio_unreadable))
-                    val heard = if (Speech.chosen(this, record) != null) null else withContext(Dispatchers.IO) {
+                    val heard = if (asked != null || Speech.contactPack(this, record) != null) null else withContext(Dispatchers.IO) {
                         LanguageDetector.detect(this@CallService, audio.file, record.durationMs, Speech.detectable(this@CallService))
                     }
-                    val made = transcribe(record, audio.file, heard?.pack ?: pack).copy(detected = heard?.sure)
-                    val first = transcript == null
-                    transcript = made
-                    CallStore.saveTranscript(record.id, made)
-                    CallStore.update(record.id) { it.copy(transcript = JobState.DONE, noSpeech = made.segments.isEmpty()) }
-                    if (first) CallStore.fileByWords(record.id, made)
+                    val used = heard?.pack ?: pack
+                    val made = transcribe(record, audio.file, used).copy(detected = heard?.sure)
+                    val before = transcript
+                    if (TranscriptEdits.keeps(before, made)) {
+                        val why = getString(R.string.transcript_kept, packTitle(this, used))
+                        kept = true
+                        news = why
+                        CallStore.update(record.id) { TranscriptEdits.kept(it, why) }
+                    } else {
+                        transcript = made
+                        CallStore.saveTranscript(record.id, made)
+                        CallStore.update(record.id) { TranscriptEdits.transcribed(it, before, made) }
+                        if (before == null) CallStore.fileByWords(record.id, made)
+                        news = getString(R.string.result_transcribed)
+                    }
                 } catch (t: Throwable) {
                     Log.w(TAG, "transcribing ${record.id} failed", t)
                     CallStore.update(record.id) { it.copy(transcript = JobState.FAILED, transcriptError = DriveSync.message(this@CallService, t)) }
@@ -414,7 +431,7 @@ class CallService : Service() {
         }
         var summary: String? = null
         var summaryWaits = false
-        if (work.summarize) {
+        if (work.summarize && !kept) {
             val t = transcript
             if (t == null || t.segments.isEmpty()) {
                 CallStore.update(record.id) {
@@ -483,7 +500,7 @@ class CallService : Service() {
         when {
             firstLine != null -> Notifications.result(this, record.id, record.title, firstLine, Notifications.Result.SUMMARY)
             summaryWaits -> Notifications.result(this, record.id, record.title, getString(R.string.result_open_for_summary), Notifications.Result.TRANSCRIPT)
-            transcript != null && work.transcribe -> Notifications.result(this, record.id, record.title, getString(R.string.result_transcribed), Notifications.Result.TRANSCRIPT)
+            news != null -> Notifications.result(this, record.id, record.title, news, Notifications.Result.TRANSCRIPT)
         }
     }
 

@@ -3,6 +3,8 @@ package app.shizutalk.transcription;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 
+import app.shizutalk.data.WordTime;
+
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
@@ -26,6 +28,8 @@ public class TimedWordsTest {
         assertEquals(Math.round(0.7 * RATE), out.get(0).from);
         assertEquals(Math.round(1.9 * RATE), out.get(0).to);
         assertEquals(Math.round(3.7 * RATE), out.get(1).from);
+        assertEquals(Arrays.asList(new WordTime(0, 2, 1000, 1200), new WordTime(3, 8, 1300, 1600)), out.get(0).words);
+        assertEquals(Arrays.asList(new WordTime(0, 4, 4000, 4300), new WordTime(5, 10, 4400, 4900)), out.get(1).words);
     }
 
     @Test
@@ -61,6 +65,7 @@ public class TimedWordsTest {
                 word("今日", 0.5, 0.9), new TimedWords.Word("は", 1.9, 2.0, true), word(" ", 2.0, 2.1)), 5 * RATE);
         assertEquals(1, out.size());
         assertEquals("今日は", out.get(0).text);
+        assertEquals(Arrays.asList(new WordTime(0, 2, 500, 900), new WordTime(2, 3, 1900, 2000)), out.get(0).words);
         assertTrue(TimedWords.pieces(Collections.emptyList(), RATE).isEmpty());
     }
 

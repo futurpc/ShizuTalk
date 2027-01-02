@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">Update summary</string>
     <string name="summary_outdated">You edited the transcript after this summary.</string>
+    <string name="summary_earlier_transcript">This summary was made from the earlier transcript.</string>
     <string name="add_description">Add description</string>
     <string name="section_appearance">Appearance</string>
     <string name="appearance_theme">Theme</string>

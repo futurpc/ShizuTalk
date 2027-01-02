@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">חיפוש AI</string>
+    <string name="ai_search_short">מוצא שיחות לפי נושא</string>
     <string name="ai_search_hint">מוצא שיחה לפי מה שדובר בה, גם כשלא זוכרים את המילים. הכול נשאר בטלפון. אפשר לכתוב כמו שמדברים, עם מי, מתי או כמה זמן: \"שיחה ארוכה עם אמא מהחודש שעבר על הרכב\".</string>
     <string name="ai_search_offer">אפשר למצוא שיחה לפי מה שדובר בה, גם כשלא זוכרים את המילים. זו הורדה אחת של %1$s, והכול נשאר בטלפון.</string>
     <string name="ai_search_closest">השיחות הכי קרובות</string>

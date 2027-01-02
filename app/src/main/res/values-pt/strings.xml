@@ -180,6 +180,7 @@
     <string name="transcribe">Transcrever</string>
     <string name="transcribing">Transcrevendo</string>
     <string name="transcript_empty">Nenhuma fala foi encontrada nesta gravação.</string>
+    <string name="transcript_kept">Nenhuma fala foi encontrada neste idioma (%1$s). Sua transcrição foi mantida.</string>
     <string name="transcript_failed">Não foi possível criar a transcrição.</string>
     <string name="transcribe_needs_pack">Baixe um modelo de voz em Configurações para transcrever ligações.</string>
     <string name="speaker_me">Eu</string>
@@ -310,7 +311,6 @@
     <string name="result_open_for_summary">Transcrição pronta. Abra a ligação para ver o resumo.</string>
     <string name="job_waiting">Aguardando</string>
     <string name="job_downloading">Baixando</string>
-    <string name="error_no_pack">Nenhum modelo de voz foi baixado. Baixe um em Configurações.</string>
     <string name="error_no_transcript">Transcreva a ligação primeiro.</string>
     <string name="error_empty_transcript">A transcrição está vazia, então não há nada para resumir.</string>
     <string name="error_interrupted">O Android interrompeu o ShizuTalk antes de terminar. Tente de novo.</string>

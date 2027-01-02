@@ -28,6 +28,7 @@ data class Readiness(
     val battery: Boolean,
     val pack: SpeechPack,
     val packInstalled: Boolean,
+    val anyPack: Boolean,
     val supportedPixel: Boolean,
 ) {
     val canRecord: Boolean get() = disclaimer && access == AccessStatus.READY && phone && notifications
@@ -53,6 +54,7 @@ fun readiness(context: Context): Readiness {
         battery = pm.isIgnoringBatteryOptimizations(context.packageName),
         pack = pack,
         packInstalled = Speech.isInstalled(context, pack),
+        anyPack = Speech.anyInstalled(context),
         supportedPixel = isSupportedPixel(),
     )
 }

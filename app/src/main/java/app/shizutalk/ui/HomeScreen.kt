@@ -273,22 +273,9 @@ fun HomeScreen(
             }
         }, onDismiss = { removingCopies = false })
     }
-    var askTranscribe by remember { mutableStateOf<TranscribePlan?>(null) }
-    fun startTranscribing(ids: List<String>) {
-        askTranscribe = null
-        selected = emptyList()
-        val summarize = Settings.get(context).autoSummarize
-        ids.forEach { CallService.process(context, it, transcribe = true, summarize = summarize) }
-    }
-    fun transcribeChosen() {
-        val ids = chosen.filter { canTranscribeMany(it, readiness.packInstalled, drive.connected) }.map { it.id }
-        scope.launch {
-            val plan = withContext(Dispatchers.IO) { transcribePlan(ids) { CallStore.transcript(it)?.edited == true } }
-            if (plan.edited.isEmpty()) startTranscribing(plan.plain) else askTranscribe = plan
-        }
-    }
-    askTranscribe?.let { plan ->
-        TranscribeManyDialog(plan, onStart = ::startTranscribing, onDismiss = { askTranscribe = null })
+    var askTranscribe by rememberSaveable { mutableStateOf(listOf<String>()) }
+    if (askTranscribe.isNotEmpty()) {
+        TranscribeDialog(askTranscribe, onStarted = { askTranscribe = emptyList(); selected = emptyList() }, onDismiss = { askTranscribe = emptyList() })
     }
     fun act(action: BarAction) {
         when (action) {
@@ -299,7 +286,7 @@ fun HomeScreen(
             BarAction.CATEGORY -> moving = true
             BarAction.CONVERT -> converting = true
             BarAction.REMOVE_COPY -> removingCopies = true
-            BarAction.TRANSCRIBE -> transcribeChosen()
+            BarAction.TRANSCRIBE -> askTranscribe = chosen.filter { canTranscribeMany(it, readiness.anyPack, drive.connected) }.map { it.id }
             BarAction.DELETE -> confirmDelete = true
         }
     }
@@ -316,10 +303,10 @@ fun HomeScreen(
                 title = { Text(pluralStringResource(R.plurals.delete_pinned_title, plan.pinned.size, plan.pinned.size)) },
                 text = { Text(pluralStringResource(R.plurals.delete_pinned_selected, n, n) + " " + pluralStringResource(R.plurals.delete_pinned_count, plan.pinned.size, plan.pinned.size) + " " + binText) },
                 confirmButton = {
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                        DangerTextButton(stringResource(R.string.delete_pinned_all), onClick = { delete(plan.unpinned + plan.pinned) })
-                        DialogConfirm(stringResource(R.string.delete_pinned_keep), onClick = { delete(plan.unpinned) })
-                    }
+                    DialogChoices(
+                        risky = stringResource(R.string.delete_pinned_all), onRisky = { delete(plan.unpinned + plan.pinned) },
+                        safe = stringResource(R.string.delete_pinned_keep), onSafe = { delete(plan.unpinned) },
+                    )
                 },
                 dismissButton = { DialogCancel(onClick = { confirmDelete = false }) },
             )
@@ -516,7 +503,7 @@ fun HomeScreen(
         if (picked == null) return@AnimatedContent
         val pinnedAll = picked.all { it.pinned }
         val canDownload = drive.connected && picked.any { it.onlyInDrive }
-        val transcribable = picked.filter { canTranscribeMany(it, readiness.packInstalled, drive.connected) }
+        val transcribable = picked.filter { canTranscribeMany(it, readiness.anyPack, drive.connected) }
         val again = transcribable.any { it.transcript == JobState.DONE }
         val bar = CallsView.selectionBar(
             backUp = drive.active, download = canDownload, convert = Converts.offered(picked, canDownload), share = CallsView.shareable(picked).isNotEmpty(),
@@ -550,32 +537,6 @@ fun HomeScreen(
         }
     }
     }
-}
-
-@Composable
-private fun TranscribeManyDialog(plan: TranscribePlan, onStart: (List<String>) -> Unit, onDismiss: () -> Unit) {
-    val edited = plan.edited.size
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = { Text(stringResource(R.string.transcribe_again_title)) },
-        text = {
-            Text(
-                if (plan.plain.isEmpty()) pluralStringResource(R.plurals.transcribe_again_edited_all, edited, edited)
-                else pluralStringResource(R.plurals.transcribe_again_edited_some, edited, edited),
-            )
-        },
-        confirmButton = {
-            if (plan.plain.isEmpty()) {
-                DialogConfirm(stringResource(R.string.transcribe_again), onClick = { onStart(plan.edited) })
-            } else {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                    DangerTextButton(stringResource(R.string.transcribe_again_include_edited), onClick = { onStart(plan.plain + plan.edited) })
-                    DialogConfirm(stringResource(R.string.transcribe_again_skip_edited), onClick = { onStart(plan.plain) })
-                }
-            }
-        },
-        dismissButton = { DialogCancel(onClick = onDismiss) },
-    )
 }
 
 private sealed interface HomeEntry {

@@ -82,12 +82,6 @@ class TranscriptEditingTest {
         assertTrue(audioReachable(call(drive = inDrive), driveConnected = false))
     }
 
-    @Test fun transcribeAgainAsksFirstOnlyWhenTheTranscriptHasEdits() {
-        assertFalse(transcribeAgainAsks(made))
-        assertTrue(transcribeAgainAsks(TranscriptEdits.replace(made, 0, "b", Speaker.ME, 5L)))
-        assertTrue(transcribeAgainAsks(TranscriptEdits.delete(made, 0, 5L)))
-    }
-
     @Test fun linesHideWhileATranscriptIsBeingMade() {
         assertEquals(1, shownLines(call(), made))
         assertEquals(0, shownLines(call(JobState.QUEUED), made))
@@ -131,10 +125,11 @@ class TranscriptEditingTest {
         assertTrue(canTranscribeMany(call().copy(durationMs = 0L), packInstalled = true, driveConnected = false))
     }
 
-    @Test fun editedTranscriptsAreKeptApartSoTheyAreNeverReplacedWithoutAsking() {
-        val plan = transcribePlan(listOf("a", "b", "c", "d")) { it == "b" || it == "d" }
-        assertEquals(listOf("a", "c"), plan.plain)
-        assertEquals(listOf("b", "d"), plan.edited)
-        assertEquals(TranscribePlan(listOf("a"), emptyList()), transcribePlan(listOf("a")) { false })
+    @Test fun theReasonIsShownAboveAKeptTranscriptButNotAboveANewOne() {
+        val done = CallRecord(id = "a", startedAt = 1L, endedAt = 2L, audioFile = "a.ogg", transcript = JobState.DONE)
+        assertFalse(hasTranscriptNote(done))
+        assertTrue(hasTranscriptNote(done.copy(transcriptError = "why")))
+        assertTrue(hasTranscriptNote(done.copy(transcript = JobState.FAILED)))
+        assertFalse(hasTranscriptNote(done.copy(transcript = JobState.RUNNING, transcriptError = "why")))
     }
 }

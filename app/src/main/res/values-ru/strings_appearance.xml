@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">Обновить сводку</string>
     <string name="summary_outdated">Вы изменили расшифровку после составления этой сводки.</string>
+    <string name="summary_earlier_transcript">Эта сводка составлена по предыдущей расшифровке.</string>
     <string name="add_description">Добавить описание</string>
     <string name="section_appearance">Оформление</string>
     <string name="appearance_theme">Тема</string>

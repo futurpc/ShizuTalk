@@ -180,6 +180,7 @@
     <string name="transcribe">Transcribir</string>
     <string name="transcribing">Transcribiendo</string>
     <string name="transcript_empty">No se detectó voz en esta grabación.</string>
+    <string name="transcript_kept">No se detectó voz en este idioma (%1$s). Se conservó tu transcripción.</string>
     <string name="transcript_failed">No se pudo crear la transcripción.</string>
     <string name="transcribe_needs_pack">Descarga un modelo de voz en Configuración para transcribir llamadas.</string>
     <string name="speaker_me">Yo</string>
@@ -310,7 +311,6 @@
     <string name="result_open_for_summary">Transcripción lista. Abre la llamada para obtener su resumen.</string>
     <string name="job_waiting">En espera</string>
     <string name="job_downloading">Descargando</string>
-    <string name="error_no_pack">No hay ningún modelo de voz descargado. Descarga uno en Configuración.</string>
     <string name="error_no_transcript">Primero transcribe la llamada.</string>
     <string name="error_empty_transcript">La transcripción está vacía, así que no hay nada que resumir.</string>
     <string name="error_interrupted">Android detuvo ShizuTalk antes de que terminara. Vuelve a intentarlo.</string>

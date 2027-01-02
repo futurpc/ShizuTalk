@@ -1,5 +1,7 @@
 package app.shizutalk.transcription;
 
+import app.shizutalk.data.WordTime;
+
 import java.io.File;
 import java.io.IOException;
 import java.util.Arrays;
@@ -18,11 +20,13 @@ final class SpeechEngine {
         final long from;
         final long to;
         final String text;
+        final List<WordTime> words;
 
-        Piece(long from, long to, String text) {
+        Piece(long from, long to, String text, List<WordTime> words) {
             this.from = from;
             this.to = to;
             this.text = text;
+            this.words = words;
         }
     }
 

@@ -6,4 +6,6 @@
     <string name="detect_note">Schalte Sprachen aus, die du nicht sprichst. Eine für einen Anruf oder Kontakt gewählte Sprache hat immer Vorrang. Ist ShizuTalk nicht sicher, gilt die oben ausgewählte Sprache.</string>
     <string name="detect_need_two">Schalte mindestens zwei Sprachen ein.</string>
     <string name="language_detected">%1$s · erkannt, %2$s</string>
+    <string name="detect_choice">Automatisch erkennen</string>
+    <string name="detect_language_hint_short">Aus den Sprachen, die du eingeschaltet hast</string>
 </resources>

@@ -86,11 +86,12 @@ fun aiSearchSummary(): String {
     val jobs by Jobs.running.collectAsState()
     val job = jobs[SearchModel.jobKey]
     val progress = preparing
-    return when {
-        job != null -> withPercent(LocalContext.current, job.label, job.fraction)
+    val state = when {
+        job != null -> return withPercent(LocalContext.current, job.label, job.fraction)
         !installed -> stringResource(R.string.ai_search_none)
         !settings.aiSearch -> stringResource(R.string.ai_search_off)
-        progress != null -> preparingText(progress)
+        progress != null -> return preparingText(progress)
         else -> stringResource(R.string.ai_search_on)
     }
+    return stringResource(R.string.ai_search_short) + " · " + state
 }

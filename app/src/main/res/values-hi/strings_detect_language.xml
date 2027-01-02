@@ -6,4 +6,6 @@
     <string name="detect_note">जो भाषाएं आप नहीं बोलते, उन्हें बंद करें। किसी कॉल या संपर्क के लिए चुनी गई भाषा हमेशा पहले आती है। पक्का न होने पर ShizuTalk ऊपर चुनी गई भाषा इस्तेमाल करता है।</string>
     <string name="detect_need_two">कम से कम दो भाषाएं चालू करें।</string>
     <string name="language_detected">%1$s · पहचानी गई, %2$s</string>
+    <string name="detect_choice">अपने-आप पहचानें</string>
+    <string name="detect_language_hint_short">आपकी चालू की हुई भाषाओं में से</string>
 </resources>

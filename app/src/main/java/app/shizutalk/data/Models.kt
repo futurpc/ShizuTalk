@@ -52,7 +52,7 @@ data class CallRecord(
     val appPackage: String? = null,
     val monoSetting: Boolean? = null,
     val wifiAtMs: Long = -1,
-    val packId: String? = null,
+    val askedLanguage: String? = null,
 ) {
     val inProgress: Boolean get() = endedAt == 0L && error == null
     val inDrive: Boolean get() = drive?.audioId != null
@@ -108,7 +108,7 @@ data class DriveCopy(
 enum class Speaker { ME, THEM, UNKNOWN }
 
 @Serializable
-data class Segment(val startMs: Long, val endMs: Long, val speaker: Speaker, val text: String)
+data class Segment(val startMs: Long, val endMs: Long, val speaker: Speaker, val text: String, val words: String? = null)
 
 @Serializable
 data class Transcript(

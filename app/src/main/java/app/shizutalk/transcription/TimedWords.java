@@ -1,5 +1,7 @@
 package app.shizutalk.transcription;
 
+import app.shizutalk.data.WordTime;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -54,6 +56,7 @@ final class TimedWords {
         List<SpeechEngine.Piece> out = new ArrayList<>();
         double[] runEnd = runEnds(words);
         StringBuilder text = new StringBuilder();
+        List<WordTime> spoken = new ArrayList<>();
         double start = 0, end = 0, lastStart = 0;
         for (int i = 0; i < words.size(); i++) {
             Word w = words.get(i);
@@ -61,8 +64,9 @@ final class TimedWords {
             if (t.isEmpty()) continue;
             if (text.length() > 0 && !w.join
                     && (w.start - end >= PAUSE || isFull(text, start, end) || interrupted(otherStarts, start, lastStart, w.start, runEnd[i]))) {
-                add(out, text, start, end, samples);
+                add(out, text, spoken, start, end, samples);
                 text.setLength(0);
+                spoken.clear();
             }
             if (!w.join) lastStart = w.start;
             if (text.length() == 0) {
@@ -71,10 +75,11 @@ final class TimedWords {
             } else if (!w.join) {
                 text.append(' ');
             }
+            spoken.add(new WordTime(text.length(), text.length() + t.length(), Math.round(w.start * 1000), Math.round(w.end * 1000)));
             text.append(t);
             end = Math.max(end, w.end);
         }
-        if (text.length() > 0) add(out, text, start, end, samples);
+        if (text.length() > 0) add(out, text, spoken, start, end, samples);
         return out;
     }
 
@@ -99,10 +104,10 @@ final class TimedWords {
         return length >= LONGEST || length >= LONG && SENTENCE_ENDS.indexOf(text.charAt(text.length() - 1)) >= 0;
     }
 
-    private static void add(List<SpeechEngine.Piece> out, StringBuilder text, double start, double end, long samples) {
+    private static void add(List<SpeechEngine.Piece> out, StringBuilder text, List<WordTime> spoken, double start, double end, long samples) {
         long before = out.isEmpty() ? 0 : out.get(out.size() - 1).to;
         long from = Math.min(Math.max(before, Math.round((start - MARGIN) * SpeechEngine.RATE)), Math.max(0, samples - 1));
         long to = Math.min(samples, Math.round((end + MARGIN) * SpeechEngine.RATE));
-        out.add(new SpeechEngine.Piece(from, Math.max(from + 1, to), text.toString()));
+        out.add(new SpeechEngine.Piece(from, Math.max(from + 1, to), text.toString(), new ArrayList<>(spoken)));
     }
 }

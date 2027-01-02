@@ -35,6 +35,16 @@ class TranscriptEditsTest {
         assertTrue(e.edited)
     }
 
+    @Test fun anEditKeepsTheTimesOfTheWordsThatStayed() {
+        val words = WordTimes.encode(listOf(WordTime(0, 4, 2_800, 3_000), WordTime(5, 7, 3_000, 3_200), WordTime(8, 12, 3_200, 3_600)))
+        val timed = t.copy(segments = t.segments.mapIndexed { i, s -> if (i == 1) s.copy(words = words) else s })
+        val e = TranscriptEdits.replace(timed, 1, "Yes, at two.", Speaker.ME, 50).segments[1]
+        assertEquals(listOf(2_800L, 3_000L, 3_200L), WordTimes.of(e).map { it.startMs })
+        assertEquals(words, TranscriptEdits.replace(timed, 1, "Yes, at ten.", Speaker.THEM, 50).segments[1].words)
+        assertEquals(null, TranscriptEdits.replace(timed, 1, "I will call you later", Speaker.ME, 50).segments[1].words)
+        assertEquals(null, TranscriptEdits.insertAfter(timed, 1, "Or eleven.", Speaker.ME, 50).segments[2].words)
+    }
+
     @Test fun unchangedIsNotAnEdit() {
         assertSame(t, TranscriptEdits.replace(t, 1, "Yes, at ten.", Speaker.ME, 50))
     }
@@ -72,9 +82,14 @@ class TranscriptEditsTest {
         assertEquals(1000L to 1001L, TranscriptEdits.slotAfter(tight, 0))
     }
 
-    @Test fun addedLineAfterTheLastRunsToTheEndOfTheCall() {
-        val e = TranscriptEdits.insertAfter(t, 2, "Bye.", Speaker.ME, 70, durationMs = 9000)
-        assertEquals(Segment(6000, 9000, Speaker.ME, "Bye."), e.segments.last())
+    @Test fun aLineAddedAtTheEndLastsAsLongAsItTakesToSayAndNotUntilTheCallEnds() {
+        val e = TranscriptEdits.insertAfter(t, 2, "Bye.", Speaker.ME, 70, durationMs = 900_000)
+        assertEquals(Segment(6000, 7500, Speaker.ME, "Bye."), e.segments.last())
+        assertEquals(Segment(6000, 6900, Speaker.ME, "Bye."), TranscriptEdits.insertAfter(t, 2, "Bye.", Speaker.ME, 70, durationMs = 6900).segments.last())
+        val said = "I will send you the address tonight and call you back tomorrow."
+        assertEquals(6000 + said.length * 90L, TranscriptEdits.insertAt(t, 6000, said, Speaker.ME, 70, durationMs = 900_000).segments.last().endMs)
+        val two = TranscriptEdits.insertAfter(e, 3, "Bye bye.", Speaker.THEM, 80, durationMs = 900_000)
+        assertEquals(Segment(7500, 9000, Speaker.THEM, "Bye bye."), two.segments.last())
         assertEquals(6000L to 6001L, TranscriptEdits.slotAfter(t.segments, 2))
     }
 
@@ -153,7 +168,7 @@ class TranscriptEditsTest {
     @Test fun aLineCanBeAddedToATranscriptWithNoLines() {
         val empty = t.copy(segments = emptyList(), silent = true)
         val e = TranscriptEdits.insertAt(empty, 12_000, "Hello?", Speaker.THEM, 70, durationMs = 30_000)
-        assertEquals(listOf(Segment(12_000, 30_000, Speaker.THEM, "Hello?")), e.segments)
+        assertEquals(listOf(Segment(12_000, 13_500, Speaker.THEM, "Hello?")), e.segments)
         assertTrue(e.edited)
         assertEquals(TranscriptEdits.Slot(0, 0, 30_000), TranscriptEdits.slotAt(emptyList(), 0, 30_000))
     }
@@ -197,6 +212,40 @@ class TranscriptEditsTest {
         assertTrue(TranscriptEdits.summaryOutdated(e, "s", 0))
         assertFalse(TranscriptEdits.summaryOutdated(e, "s", 300))
         assertFalse(TranscriptEdits.summaryOutdated(e, null, 0))
+    }
+
+    @Test fun summaryIsOutdatedOnceTheCallIsTranscribedInAnotherLanguage() {
+        val call = CallRecord(id = "a", startedAt = 1, endedAt = 2, audioFile = "a.ogg", transcript = JobState.RUNNING, summary = "s", summaryAt = 100, askedLanguage = "he")
+        val other = t.copy(packId = "he", language = "he", createdAt = 300)
+        val done = TranscriptEdits.transcribed(call, t, other)
+        assertEquals(JobState.DONE, done.transcript)
+        assertEquals(null, done.askedLanguage)
+        assertTrue(TranscriptEdits.summaryOutdated(other, done.summary, done.summaryAt))
+        assertFalse(TranscriptEdits.summaryOutdated(other, "new", 200))
+        assertEquals(100, TranscriptEdits.transcribed(call, t, t.copy(createdAt = 300)).summaryAt)
+        assertEquals(100, TranscriptEdits.transcribed(call, null, other).summaryAt)
+        assertEquals(0, TranscriptEdits.transcribed(call.copy(summary = null, summaryAt = 0), t, other).summaryAt)
+    }
+
+    @Test fun aTranscriptWithLinesIsNeverReplacedByAnEmptyOne() {
+        val empty = Transcript("he", "he", emptyList(), createdAt = 300)
+        val edited = TranscriptEdits.replace(t, 0, "Friday?", Speaker.THEM, 200)
+        assertTrue(TranscriptEdits.keeps(t, empty))
+        assertTrue(TranscriptEdits.keeps(edited, empty))
+        assertTrue(TranscriptEdits.keeps(t, empty.copy(packId = "pack", language = "en")))
+        assertFalse(TranscriptEdits.keeps(null, empty))
+        assertFalse(TranscriptEdits.keeps(empty, empty.copy(createdAt = 400)))
+        assertFalse(TranscriptEdits.keeps(t, t.copy(createdAt = 300)))
+        assertFalse(TranscriptEdits.keeps(empty, t))
+    }
+
+    @Test fun aKeptTranscriptLeavesTheCallAsItWasAndSaysWhy() {
+        val before = CallRecord(id = "a", startedAt = 1, endedAt = 2, audioFile = "a.ogg", transcript = JobState.DONE, summary = "s", summaryState = JobState.DONE, summaryAt = 100, headline = "h")
+        val running = before.copy(transcript = JobState.RUNNING, askedLanguage = "he")
+        assertEquals(before.copy(transcriptError = "why"), TranscriptEdits.kept(running, "why"))
+        assertEquals(before.copy(transcriptError = "why"), TranscriptEdits.kept(running.copy(summaryState = JobState.QUEUED), "why"))
+        val none = running.copy(summary = null, summaryAt = 0, summaryState = JobState.QUEUED)
+        assertEquals(JobState.NONE, TranscriptEdits.kept(none, "why").summaryState)
     }
 
     @Test fun summaryPromptUsesTheEditedText() {

@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">सारांश अपडेट करें</string>
     <string name="summary_outdated">यह सारांश बनने के बाद आपने ट्रांसक्रिप्ट में बदलाव किया है।</string>
+    <string name="summary_earlier_transcript">यह सारांश पिछली ट्रांसक्रिप्ट से बना है।</string>
     <string name="add_description">विवरण जोड़ें</string>
     <string name="section_appearance">दिखावट</string>
     <string name="appearance_theme">थीम</string>

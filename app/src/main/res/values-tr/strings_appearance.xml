@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">Özeti güncelle</string>
     <string name="summary_outdated">Transkripti bu özetten sonra düzenlediniz.</string>
+    <string name="summary_earlier_transcript">Bu özet önceki transkriptten oluşturuldu.</string>
     <string name="add_description">Açıklama ekle</string>
     <string name="section_appearance">Görünüm</string>
     <string name="appearance_theme">Tema</string>

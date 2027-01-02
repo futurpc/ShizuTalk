@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">AI search</string>
+    <string name="ai_search_short">Finds calls by topic</string>
     <string name="ai_search_hint">Finds a call by what it was about, even when you don\'t remember the words. Everything stays on your phone. Write it as you would say it, with who, when or how long: \"long call with Mom last month about the car\".</string>
     <string name="ai_search_offer">Find a call by what it was about, even when you don\'t remember the words. It is one download of %1$s, and everything stays on your phone.</string>
     <string name="ai_search_closest">Closest calls</string>

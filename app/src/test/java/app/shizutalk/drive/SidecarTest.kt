@@ -5,6 +5,8 @@ import app.shizutalk.data.Folder
 import app.shizutalk.data.JobState
 import app.shizutalk.data.Segment
 import app.shizutalk.data.Speaker
+import app.shizutalk.data.WordTime
+import app.shizutalk.data.WordTimes
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonObject
 import org.junit.Assert.assertArrayEquals
@@ -41,6 +43,20 @@ class SidecarTest {
         val restored = decoded.toRecord(audio, meta, Sidecar.md5(bytes), "f1")
         val again = Sidecar.encode(Sidecar.of(restored, decoded.transcript, folders))
         assertArrayEquals(bytes, again)
+    }
+
+    @Test
+    fun wordTimesGoToDriveAndBack() {
+        val words = WordTimes.encode(listOf(WordTime(0, 3, 100, 300), WordTime(4, 10, 300, 900)))
+        val t = Samples.transcript().let { it.copy(segments = it.segments.map { s -> s.copy(text = "The parcel", words = words) }) }
+        val bytes = Sidecar.encode(Sidecar.of(call, t, folders))
+        assertEquals(t, Sidecar.decode(bytes)!!.transcript)
+        assertEquals(t.segments.size, Regex("\"words\": \"3,10 6,20,60\"").findAll(bytes.decodeToString()).count())
+    }
+
+    @Test
+    fun aCallWithoutWordTimesIsNotUploadedAgain() {
+        assertTrue("words" !in Sidecar.encode(Sidecar.of(call, Samples.transcript(), folders)).decodeToString())
     }
 
     @Test

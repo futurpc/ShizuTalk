@@ -2,6 +2,7 @@
 <resources>
     <string name="summarize_update">要約を更新</string>
     <string name="summary_outdated">この要約の作成後に文字起こしが編集されました。</string>
+    <string name="summary_earlier_transcript">この要約は以前の文字起こしから作成されました。</string>
     <string name="add_description">説明を追加</string>
     <string name="section_appearance">外観</string>
     <string name="appearance_theme">テーマ</string>

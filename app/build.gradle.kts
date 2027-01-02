@@ -26,8 +26,8 @@ android {
         minSdk = 34
         targetSdk = 37
         val build = providers.gradleProperty("forkBuild").orNull?.toInt() ?: 0
-        versionCode = 35 * 100_000 + build
-        versionName = "2.19.$build"
+        versionCode = 36 * 100_000 + build
+        versionName = "2.20.$build"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += "arm64-v8a" }
         externalNativeBuild {

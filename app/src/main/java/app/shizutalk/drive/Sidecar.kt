@@ -139,6 +139,7 @@ data class Sidecar(
         internal const val MAX_DESCRIPTION = 1000
         internal const val MAX_SUMMARY = 20_000
         internal const val MAX_LINE = 10_000
+        internal const val MAX_WORDS = 200_000
         internal const val MAX_TRANSCRIPT = 500_000
 
         private fun Sidecar.bounded(): Sidecar = copy(
@@ -156,7 +157,11 @@ data class Sidecar(
             val out = ArrayList<Segment>(segments.size)
             var total = 0
             for (s in segments) {
-                val line = if (s.text.length > MAX_LINE) s.copy(text = s.text.take(MAX_LINE)) else s
+                val line = when {
+                    s.text.length > MAX_LINE -> s.copy(text = s.text.take(MAX_LINE), words = null)
+                    (s.words?.length ?: 0) > MAX_WORDS -> s.copy(words = null)
+                    else -> s
+                }
                 total += line.text.length + 1
                 if (total > MAX_TRANSCRIPT) break
                 out += line

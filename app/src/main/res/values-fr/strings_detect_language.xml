@@ -6,4 +6,6 @@
     <string name="detect_note">Désactivez les langues que vous ne parlez pas. La langue choisie pour un appel ou un contact est toujours prioritaire. En cas de doute, ShizuTalk utilise la langue sélectionnée plus haut.</string>
     <string name="detect_need_two">Activez au moins deux langues.</string>
     <string name="language_detected">%1$s · détectée, %2$s</string>
+    <string name="detect_choice">Détecter automatiquement</string>
+    <string name="detect_language_hint_short">Parmi les langues que vous avez activées</string>
 </resources>

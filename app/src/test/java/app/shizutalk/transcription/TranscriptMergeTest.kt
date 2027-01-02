@@ -2,6 +2,7 @@ package app.shizutalk.transcription
 
 import app.shizutalk.data.Segment
 import app.shizutalk.data.Speaker
+import app.shizutalk.data.WordTimes
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
@@ -34,7 +35,7 @@ class TranscriptMergeTest {
     private fun line(from: Double, words: Int, name: String) = (0 until words).map { TimedWords.Word("$name$it", from + it * 0.4, from + it * 0.4 + 0.3, false) }
 
     private fun segments(words: List<TimedWords.Word>, other: List<TimedWords.Word>, speaker: Speaker) =
-        TimedWords.pieces(words, 20L * SpeechEngine.RATE, TimedWords.starts(other)).map { Segment(it.from * 1000 / SpeechEngine.RATE, it.to * 1000 / SpeechEngine.RATE, speaker, it.text) }
+        TimedWords.pieces(words, 20L * SpeechEngine.RATE, TimedWords.starts(other)).map { Segment(it.from * 1000 / SpeechEngine.RATE, it.to * 1000 / SpeechEngine.RATE, speaker, it.text, WordTimes.encode(it.words)) }
 
     @Test fun aLineSplitWhereTheOtherSideStartsIsJoinedAgainWhenTheGateDropsThatLine() {
         val mine = line(1.0, 15, "w")
@@ -46,6 +47,7 @@ class TranscriptMergeTest {
         val shown = TranscriptMerge.shown(raw, kept)
         assertEquals(listOf(Speaker.ME), shown.segments.map { it.speaker })
         assertEquals((0 until 15).joinToString(" ") { "w$it" }, shown.segments[0].text)
+        assertEquals((0 until 15).map { "w$it" to 1_000L + it * 400 }, spoken(shown.segments[0]))
         assertEquals(listOf(Speaker.THEM), shown.dropped.map { it.speaker })
     }
 
@@ -56,5 +58,9 @@ class TranscriptMergeTest {
         val shown = TranscriptMerge.shown(raw, SpeechGate.clean(raw) { 30f })
         assertEquals(listOf(Speaker.ME, Speaker.THEM, Speaker.ME), shown.segments.map { it.speaker })
         assertEquals(emptyList<Segment>(), shown.dropped)
+        assertEquals((0 until 15).map { "w$it" to 1_000L + it * 400 }, spoken(shown.segments[0]) + spoken(shown.segments[2]))
+        assertEquals(listOf("yes0" to 3_500L, "yes1" to 3_900L), spoken(shown.segments[1]))
     }
+
+    private fun spoken(s: Segment) = WordTimes.of(s).map { s.text.substring(it.from, it.to) to it.startMs }
 }

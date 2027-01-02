@@ -319,9 +319,8 @@ private fun AppRoot(openCall: MutableState<String?>, openSetup: MutableState<Boo
                                 CallScreen(
                                     call = call,
                                     job = jobs[id],
-                                    packInstalled = readiness.packInstalled,
+                                    packInstalled = readiness.anyPack,
                                     onBack = { close(s) },
-                                    onTranscribe = { pack -> CallService.process(context, id, transcribe = true, summarize = settings.autoSummarize, pack = pack) },
                                     onSummarize = { CallService.process(context, id, transcribe = false, summarize = true) },
                                     onDelete = { CallStore.trash(listOf(id)); close(s) },
                                 )

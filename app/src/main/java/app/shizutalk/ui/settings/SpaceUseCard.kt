@@ -118,7 +118,12 @@ fun SpaceUseCard(use: SpaceUse?, calls: Int) {
                 use.parts.forEach { (kind, bytes) ->
                     Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically) {
                         Box(Modifier.size(12.dp).background(kind.color(), CircleShape))
-                        Text(kind.label(calls), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f).padding(horizontal = 12.dp))
+                        Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
+                            Text(kind.label(calls), style = MaterialTheme.typography.bodyMedium)
+                            if (kind == SpaceKind.SEARCH) {
+                                Text(stringResource(R.string.ai_search_short), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
                         Text(formatSize(bytes), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }

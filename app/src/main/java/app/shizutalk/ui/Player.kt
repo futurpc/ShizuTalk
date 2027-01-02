@@ -9,7 +9,10 @@ import androidx.compose.runtime.CompositionLocalProvider
 import android.content.Context
 import android.hardware.Sensor
 import android.hardware.SensorManager
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.material3.FilledIconToggleButton
 import androidx.compose.material3.LinearWavyProgressIndicator
@@ -25,6 +28,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.Pause
@@ -50,6 +54,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.mutableFloatStateOf
@@ -65,6 +70,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -100,6 +106,8 @@ class PlayerState(private val context: Context, var call: CallRecord) {
     var earpiece by mutableStateOf(settings.earpieceMode)
     var seekTarget by mutableStateOf<Long?>(null)
     var seekAt = 0L
+    var seeks = 0
+        private set
 
     fun play() = Playback.play(context, call)
     fun pause() = Playback.pause()
@@ -110,6 +118,7 @@ class PlayerState(private val context: Context, var call: CallRecord) {
     }
 
     fun seek(ms: Long) {
+        seeks++
         hold(ms)
         Playback.seek(context, call, ms)
     }
@@ -332,6 +341,27 @@ fun PlayerCard(call: CallRecord, player: PlayerState, onUnavailable: (() -> Unit
             PlaybackMenu(call, player)
         }
         footer?.invoke()
+    }
+}
+
+internal val PlayButtonBottom = 72.dp
+
+@Composable
+fun PlayerInBar(player: PlayerState, visible: Boolean) {
+    val motion = MaterialTheme.motionScheme
+    val started by remember(player) { derivedStateOf { player.ready && (player.playing || player.position > 0) } }
+    AnimatedVisibility(visible && started, enter = fadeIn(motion.defaultEffectsSpec()), exit = fadeOut(motion.fastEffectsSpec())) {
+        val time by remember(player) { derivedStateOf { formatDuration(player.position) } }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            IconButton(shapes = IconButtonDefaults.shapes(), onClick = { if (player.playing) player.pause() else player.play() }) {
+                Icon(
+                    if (player.playing) Icons.Rounded.Pause else Icons.Rounded.PlayArrow,
+                    contentDescription = stringResource(if (player.playing) R.string.pause else R.string.play),
+                )
+            }
+            val style = MaterialTheme.typography.titleMedium
+            Text(time, style = style, maxLines = 1, autoSize = TextAutoSize.StepBased(minFontSize = 10.sp, maxFontSize = style.fontSize))
+        }
     }
 }
 

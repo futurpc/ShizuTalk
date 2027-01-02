@@ -13,6 +13,9 @@ fun showEditTip(tipSeen: Boolean, lines: Int, inProgress: Boolean, editMode: Boo
 
 fun transcribing(call: CallRecord): Boolean = call.transcript == JobState.RUNNING || call.transcript == JobState.QUEUED
 
+fun hasTranscriptNote(call: CallRecord): Boolean =
+    call.transcript == JobState.FAILED || call.transcript == JobState.DONE && call.transcriptError != null
+
 fun shownLines(call: CallRecord, transcript: Transcript?): Int = if (transcribing(call)) 0 else transcript?.segments?.size ?: 0
 
 fun audioReachable(call: CallRecord, driveConnected: Boolean): Boolean =
@@ -21,17 +24,8 @@ fun audioReachable(call: CallRecord, driveConnected: Boolean): Boolean =
 fun canTranscribeAgain(call: CallRecord, transcript: Transcript?, packInstalled: Boolean, driveConnected: Boolean): Boolean =
     transcript != null && packInstalled && audioReachable(call, driveConnected) && !call.inProgress
 
-fun transcribeAgainAsks(transcript: Transcript): Boolean = transcript.edited
-
 fun canTranscribeMany(call: CallRecord, packInstalled: Boolean, driveConnected: Boolean): Boolean =
     packInstalled && audioReachable(call, driveConnected) && !call.inProgress && !transcribing(call)
-
-data class TranscribePlan(val plain: List<String>, val edited: List<String>)
-
-fun transcribePlan(ids: List<String>, edited: (String) -> Boolean): TranscribePlan {
-    val (mine, plain) = ids.partition(edited)
-    return TranscribePlan(plain, mine)
-}
 
 fun segmentKeys(segments: List<Segment>): List<String> {
     val seen = HashMap<Long, Int>()

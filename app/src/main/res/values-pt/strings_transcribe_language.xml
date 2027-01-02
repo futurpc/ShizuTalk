@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="transcribe_in_language">Transcrever em outro idioma</string>
-    <string name="transcribe_language_title">Idioma desta chamada</string>
     <string name="transcribe_language_remember">Usar nas próximas chamadas com %s</string>
     <string name="contact_languages">Idiomas por contato</string>
     <string name="contact_languages_note">As novas chamadas com esses contatos são transcritas no idioma que você escolheu, se ele estiver baixado.</string>

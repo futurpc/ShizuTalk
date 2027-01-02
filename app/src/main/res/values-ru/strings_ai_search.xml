@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ai_search_title">Поиск с ИИ</string>
+    <string name="ai_search_short">Находит звонки по теме</string>
     <string name="ai_search_hint">Находит звонок по теме разговора, даже если вы не помните слов. Всё остаётся на вашем телефоне.</string>
     <string name="ai_search_offer">Находите звонок по теме разговора, даже если не помните слов. Нужно один раз скачать %1$s, и всё остаётся на вашем телефоне.</string>
     <string name="ai_search_closest">Самые близкие звонки</string>
